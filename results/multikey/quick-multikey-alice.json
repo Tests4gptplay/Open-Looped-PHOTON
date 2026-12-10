@@ -1,0 +1,42 @@
+{
+  "key_scale": 2.0,
+  "tied": false,
+  "quick_fresh_far": {
+    "n": 128,
+    "accuracy": 1.0,
+    "both_original_and_target_correct": 1.0,
+    "target_flip_correct": 1.0,
+    "irrelevant_unchanged": 1.0,
+    "original_and_irrelevant_correct": 1.0,
+    "query_changed_correct": 1.0,
+    "all_keys_exact": 1.0,
+    "attention_correct": 1.0,
+    "no_kv": 0.1484375,
+    "ce": 0.0003277558134868741,
+    "accuracy_by_ordered_key": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "quick_fresh_unseen": {
+    "n": 128,
+    "accuracy": 0.5859375,
+    "both_original_and_target_correct": 0.515625,
+    "target_flip_correct": 0.6171875,
+    "irrelevant_unchanged": 0.78125,
+    "original_and_irrelevant_correct": 0.546875,
+    "query_changed_correct": 0.5859375,
+    "all_keys_exact": 0.0,
+    "attention_correct": 0.5,
+    "no_kv": 0.125,
+    "ce": 1.860212802886963,
+    "accuracy_by_ordered_key": [
+      1.0,
+      1.0,
+      0.125,
+      0.21875
+    ]
+  }
+}

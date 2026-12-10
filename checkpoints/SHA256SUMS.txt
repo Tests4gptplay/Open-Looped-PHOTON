@@ -4,3 +4,7 @@
 da91984e8f696200a8a26cd56b9c45ad9fe610d8c4f2535c7b9be4437eea872e  v08-oz-B-7407.pt
 a86b49c35cce8572d76931e07a3b82fc58f9e6eb51059338324d07a68830d36b  kv-repair/alice-independent.pt
 44475c4f16289071267fdad0deddd04235398fc55aeb6907139b2a837bc09369  kv-repair/oz-independent.pt
+0596cf4569913a69a6437d26bdc377288217eb66b98d7dc7f1357aaed3ecbe5b  multikey/multikey-alice-k2.pt
+d67165fad64a781d13cadc7c48f0668f8a99cd4bb13558713cc4a13452e44789  multikey/multikey-oz-k2.pt
+3610b5f21a95a19acddc7bec8cf3ea4ec91eacd61f80d72742a8e9f7b22dfa22  multikey/multikey-tied-alice-k2.pt
+5f0407630442d9253254653d4e67fc44465114273fea77a6aa041cbd5b39b1ed  multikey/multikey-tied-oz-k2.pt

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-10 — Multikey RecGen retrieval (experimental)
+
+- Added a completed-group key residual and a query-conditioned reader, with the original value-only writer as a matched control.
+- Added randomized four-key tests, fixed-cache query changes, target-only and irrelevant-slot replacements, no-KV controls, and an unseen-key split. Kept the learned-attention transfer failure and the tied-embedding result side by side.
+- Published [the multikey report](docs/KV_MULTIKEY.md), raw runs, reproducible checks, and four seed-1501 adapters. No changes to default generation, cache width, or licensing.
+
 ## 2026-12-10 — RecGen KV regression across tasks
 
 - Reproduced legacy bulk-prefill binding results and all six native Alice/Oz runs; added matched streaming interventions so both records actually exercise the changed writer.

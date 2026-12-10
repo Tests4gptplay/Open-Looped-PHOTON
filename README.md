@@ -44,6 +44,10 @@ The candidate writes the last accepted character into the current value slot and
 
 [Older-task regression and paired book retraining](docs/KV_REGRESSION.md): the new reader recovered single-key retrieval, but two-key interference remained and Alice/Oz did not improve. Next: test multiple queried addresses and independent values before changing the default model.
 
+### Multikey readout (experimental)
+
+On structured four-key records, the tied token matcher retrieved both trained and held-out keys. It also followed target-slot swaps without changing predictions when unrelated slots were swapped. [Multikey report, controls, and runnable adapters](docs/KV_MULTIKEY.md). The default language model is unchanged.
+
 ## License
 
 The original code and from-scratch checkpoints distributed in this repository are licensed under [Apache-2.0](LICENSE). Open Looped-PHOTON is an independent research project, not a Qwen release, and these checkpoints contain no Qwen weights. Third-party dependencies, referenced papers, and training texts are not licensed by this repository; their own terms apply.

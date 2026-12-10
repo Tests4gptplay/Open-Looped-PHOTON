@@ -44,6 +44,10 @@ python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --ch
 
 [旧任务与文本配对复训](docs/KV_REGRESSION.md)显示单键读取改善，但双键仍会串键，Alice / Oz 未改善。下一步验证多个查询键和独立取值，再决定是否更新默认模型。
 
+### 多键读取（实验）
+
+四键合成任务中，共享 token 嵌入的匹配方式能读取未参与训练的键；只换目标槽，答案随值更新，换无关槽则保持不变。[多键报告、对照和权重](docs/KV_MULTIKEY.md)。默认语言模型未变。
+
 ## 许可证
 
 本库发布的自研代码和从头训练的模型权重采用 [Apache-2.0](LICENSE)。Open Looped-PHOTON 是独立研究项目，不是 Qwen 的发行版本，当前权重不包含 Qwen 权重。第三方依赖、引用论文和训练文本不由本库授权，适用各自的许可或使用条款。
