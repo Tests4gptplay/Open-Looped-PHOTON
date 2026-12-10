@@ -1,0 +1,8 @@
+# Field rearrangement: locked feasibility protocol
+
+Use the previous eight-record synthetic task and its paired familiar/unseen layouts, holding semantic records, answers and slot positions constant. Do not add Top-K, change dtype or update the default model.
+
+- Compare equally parameterized experimental one-slot readers with order-sensitive flattening versus permutation-invariant pooling, using same frozen v0.8-B embeddings, width, seeds, optimizer, data, and training losses. Supply true target slots **only in training** for a matched dense-routing auxiliary; no oracle slot at greedy inference. Both probes are outside the default F2 projection path, with separate shadow writes from completed observed groups. Do not compare this as a pure architecture change against the previous unsupervised-routing baseline.
+- In addition to original/donor/irrelevant swaps, score record-only and query-only rearrangements, their joint shift, a correct-block-only coarse read, a separately trained position-invariant raw-token reader (all blocks and oracle correct block), and an oracle identity/data sanity control where applicable. No KV is a negative control.
+- Confirm actual stream acceptance emits no extra shadow slot before a block is complete, and that previous shadow slots do not change. Use full-vocabulary greedy answer accuracy and report both correct predictions on target substitution. Invariance alone is not success if the answer is wrong.
+- Include a limitation test: a pure unordered record encoding collapses ordered key reversals such as AB versus BA with the same other tokens. This is a structured task with distinct role vocabularies; passing does not validate general language or order-sensitive key retrieval.
