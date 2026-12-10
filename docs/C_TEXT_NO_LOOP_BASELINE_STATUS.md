@@ -35,6 +35,14 @@ The 6,144-update manifest has been regenerated and checked: the first 1,024
 training windows, source hashes, and all holdouts are identical. It is a
 prepared budget, not a claim that those updates have been trained.
 
+### Workspace availability update
+
+A later workspace attachment returned the older sealed update-176 checkpoint,
+not the previously verified update-1,024 or update-1,040 restorable files.
+Their measurements and digests are historical and remain valid; those files
+are not currently accessible. The same no-Loop schedule restarted from the
+available update-176 checkpoint. No off-workspace backup was confirmed.
+
 ### Matched comparison at 1,024 updates
 
 On the identical 64 frozen windows (8,128 scored token IDs), scratch Text C had
