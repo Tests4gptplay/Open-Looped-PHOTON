@@ -45,6 +45,8 @@ The prior answer-pair test had no direct slot supervision anywhere; here the den
 
 The causal interventions and short append-only stream audit test the *shadow sidecar*: its entries are appended after native RecGen accepts a group. Maximum batch-vs-stream logit difference was 5.73e-6 across student runs. The native F2 path does not consume the sidecar. There is no full-resolution token reread in this revision. A useful follow-up would include same-type distractors and changed role assignments, a teacher trained without gold slot labels, and a real fine-grained reread from selected blocks. Keep experiments opt-in.
 
+Follow-up: [paired stress test with confusable slots](SLOT_INDEX_HARD_NEGATIVES.md).
+
 ## Reproduce
 
 From the repository root with CPU PyTorch 2.10:

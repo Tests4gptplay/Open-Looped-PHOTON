@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Slot-index hard-negative evaluation
+
+- Stress-tested unchanged answer-only and distilled Top-2 indexers on fresh contexts with up to 24 controlled decoy slots. Under the primary mixed condition, Top-1 was 100.00% without and 100.00% with distillation. [Protocol, per-seed results and paired counts](docs/SLOT_INDEX_HARD_NEGATIVES.md). No default-model change.
+
 ## 2026-12-10 — Decoupled dense-to-sparse slot training
 
 - Trained an independent coarse slot index with a quality-gated dense reader, matched answer-only and KL-distilled controls, and Top-2 adaptation. All six runs per arm passed the synthetic shuffle test; distillation sharpened scores without improving measured accuracy.
