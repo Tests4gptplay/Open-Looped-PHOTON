@@ -11,12 +11,12 @@ from kv_bc_matched_reader import (
 )
 
 
-def run(root):
+def run(root, ids=IDS, read_book=read):
     torch.set_num_threads(1)
     tr=[read(root,i) for i in (11,174)]
     held={}
-    for i in IDS:
-        book=read(root,i)
+    for i in ids:
+        book=read_book(root,i)
         for w in (40,64):
             x=carrier_rows(book,HELD_SIZE,w,831889+37*i+w,tr)
             xx, yy, near, hard=fixtures(x,torch.Generator().manual_seed(191479+11*i+w),3,True)
@@ -47,4 +47,12 @@ def run(root):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('data',type=Path)
-    print(json.dumps(run(p.parse_args().data),indent=2,allow_nan=False))
+    p.add_argument('--continuation',action='store_true')
+    args=p.parse_args()
+    if args.continuation:
+        from kv_anchor_suffix_tune import novel
+        from kv_bc_matched_reader_extension import HELD
+        out=run(args.data,ids=tuple(HELD),read_book=lambda root,i:novel(root/f'{i}.txt',HELD[i]))
+    else:
+        out=run(args.data)
+    print(json.dumps(out,indent=2,allow_nan=False))

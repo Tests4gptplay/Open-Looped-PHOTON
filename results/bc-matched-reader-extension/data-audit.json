@@ -1,0 +1,64 @@
+{
+  "train": {
+    "8441": {
+      "ordered_dataset_sha": "140913ee163c87d4ca67be3f56a3b2d5bcfaa6e9ed5f2831a9abd3db80732ca7",
+      "exact_rendered_overlap": {
+        "2554/40": 0,
+        "2554/64": 0,
+        "2600/40": 0,
+        "2600/64": 0
+      },
+      "unique_train": 1536
+    },
+    "8461": {
+      "ordered_dataset_sha": "531ba6188a0cf54c5c1d7944186652dd08e2e57ba424c50d47df0a04e4874cc9",
+      "exact_rendered_overlap": {
+        "2554/40": 0,
+        "2554/64": 0,
+        "2600/40": 0,
+        "2600/64": 0
+      },
+      "unique_train": 1536
+    },
+    "8489": {
+      "ordered_dataset_sha": "dd0ed7589e5c4ce1d471bbd0b3ea8c55b0af5e5118d69ad24f501af597c775c7",
+      "exact_rendered_overlap": {
+        "2554/40": 0,
+        "2554/64": 0,
+        "2600/40": 0,
+        "2600/64": 0
+      },
+      "unique_train": 1536
+    }
+  },
+  "held": {
+    "2554/40": {
+      "fixture_sha": "73164561b740f9c7129d5468471ca71047cb9c26965fe6afffb104e5d354f3e1",
+      "near": 64,
+      "far": 64,
+      "hard": 62,
+      "rows": 896
+    },
+    "2554/64": {
+      "fixture_sha": "43ba39698d5e7db42a75085cb809c64dc74df56923234508af70919ea24b8192",
+      "near": 64,
+      "far": 64,
+      "hard": 62,
+      "rows": 896
+    },
+    "2600/40": {
+      "fixture_sha": "4ada5d075061b0fe067a6e8815640ea532bd78cf16f3b41da715f47c45f45126",
+      "near": 64,
+      "far": 64,
+      "hard": 62,
+      "rows": 896
+    },
+    "2600/64": {
+      "fixture_sha": "dac843f679c516006b15cbbd968ef5b29a9039af6a2d6e0fb9aadebb2ba35d29",
+      "near": 64,
+      "far": 64,
+      "hard": 65,
+      "rows": 896
+    }
+  }
+}
