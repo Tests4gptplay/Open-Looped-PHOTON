@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Wider full-alphabet Top-2 experiment
+
+- Trained 15,872- and 80,480-parameter readers on identical natural examples using one frozen 43,001-parameter base. Wider fits training better but misses held width-advancement gates. [Analysis, three seeds and two experimental checkpoints](docs/TOP2_WIDTH.md). No default change.
+
 ## 2026-12-10 — Natural readout vs width controls
 
 - Forced exact and foil slots on a natural lexical panel, then compared two v0.8-B widths under matched training data. Wider improves held character prediction, but neither study establishes useful distant-memory readout. [Protocol, interpretation, and raw runs](docs/NATURAL_SLOT_CAPACITY.md). Default unchanged.

@@ -76,6 +76,8 @@ B 还可以用 `--recgen-write accepted-blend --recgen-reader PATH` 启用可选
 
 冻结经监督训练的读出器后，独立的 Top-2 索引在合成数据的留出字段重排测试上，无论是否加 KL 蒸馏，准确率均为 100%。[训练方法、结果和局限](docs/DISTILLED_SLOT_INDEX.md)。默认模型没有改动。
 
+在同一个冻结的 43,001 参数底座上，对比 15,872 和 80,480 参数的全字符表 Top-2 读头。[实测结果与实验模型](docs/TOP2_WIDTH.md)。默认模型不变。
+
 ## 许可证
 
 本库发布的自研代码和从头训练的模型权重采用 [Apache-2.0](LICENSE)。Open Looped-PHOTON 是独立研究项目，不是 Qwen 的发行版本，当前权重不包含 Qwen 权重。第三方依赖、引用论文和训练文本不由本库授权，适用各自的许可或使用条款。
