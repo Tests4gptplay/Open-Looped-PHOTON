@@ -1,0 +1,364 @@
+{
+  "dev": {
+    "40": {
+      "B": [
+        {
+          "far": {
+            "exact": 0.020833333333333332,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          },
+          "near": {
+            "exact": 0.041666666666666664,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          }
+        },
+        {
+          "far": {
+            "exact": 0.03125,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          },
+          "near": {
+            "exact": 0.052083333333333336,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          }
+        },
+        {
+          "far": {
+            "exact": 0,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": null
+          },
+          "near": {
+            "exact": 0,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": null
+          }
+        }
+      ],
+      "C": [
+        {
+          "far": {
+            "exact": 0.020833333333333332,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          },
+          "near": {
+            "exact": 0.041666666666666664,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          }
+        },
+        {
+          "far": {
+            "exact": 0.010416666666666666,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          },
+          "near": {
+            "exact": 0.0625,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          }
+        },
+        {
+          "far": {
+            "exact": 0.020833333333333332,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          },
+          "near": {
+            "exact": 0.010416666666666666,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          }
+        }
+      ]
+    },
+    "64": {
+      "B": [
+        {
+          "far": {
+            "exact": 0.03125,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          },
+          "near": {
+            "exact": 0.020833333333333332,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          }
+        },
+        {
+          "far": {
+            "exact": 0.03125,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          },
+          "near": {
+            "exact": 0.010416666666666666,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          }
+        },
+        {
+          "far": {
+            "exact": 0.010416666666666666,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          },
+          "near": {
+            "exact": 0,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": null
+          }
+        }
+      ],
+      "C": [
+        {
+          "far": {
+            "exact": 0.03125,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          },
+          "near": {
+            "exact": 0.020833333333333332,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          }
+        },
+        {
+          "far": {
+            "exact": 0,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": null
+          },
+          "near": {
+            "exact": 0.020833333333333332,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          }
+        },
+        {
+          "far": {
+            "exact": 0,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": null
+          },
+          "near": {
+            "exact": 0.020833333333333332,
+            "all_edits_and_query": 0,
+            "query_pair": 0,
+            "missing_stop": 0,
+            "decoy_unchanged": 1,
+            "single_field_pairs": [
+              0,
+              0,
+              0
+            ],
+            "decoy_retention_given_correct": 1
+          }
+        }
+      ]
+    }
+  },
+  "gate": false,
+  "gate_passing_seeds": {
+    "B": [],
+    "C": []
+  },
+  "matched_ordered_batch_sha256": [
+    "30f829bfa01ca7783b3421189ec8272658abc1f1895d0e16ffa5209a228f69aa",
+    "10dd1c2b6be039e70566e8c76da07bcfb5b4aca37a464b713187d861c858af22",
+    "e7ab5fb90d3bed4413279a25907f6176eb9ab8bd3c6166ebfa19108b1f6a0174"
+  ],
+  "confirm": null,
+  "candidate": null
+}

@@ -1,0 +1,283 @@
+{
+  "arm": "C",
+  "seed": 8441,
+  "checkpoint_sha": "3a2c5edde2c0a5a70e516496a3dab24ff67703a75bc19e1b6fb5cfc339a3b3f2",
+  "widths": {
+    "40": {
+      "far": {
+        "teacher_prefix_per_token_accuracy": [
+          0.17708333333333334,
+          0.2604166666666667,
+          0.21875,
+          1.0
+        ],
+        "greedy_prefix_per_token_accuracy": [
+          0.17708333333333334,
+          0.2916666666666667,
+          0.15625,
+          1.0
+        ],
+        "whole_value_greedy": 0.020833333333333332,
+        "gold_prefix_nll": [
+          1.5470315019289653,
+          1.3984100172917049,
+          1.411895112444957,
+          0.0079132270620903
+        ],
+        "changed_query_nll_minus_same_query": [
+          1.7501413822174072e-05,
+          -0.00010491907596588135,
+          0.00011302282412846883,
+          2.0839458253855505e-06
+        ],
+        "effects_per_field": [
+          {
+            "first_source_slot_changed": 1.0,
+            "second_source_slot_changed": 1.0,
+            "any_other_slot_changed": 1.0,
+            "whole_output_changed": 0.0,
+            "all_kv_output_changed": 0.0,
+            "source_kv_output_changed": 0.0,
+            "other_kv_output_changed": 0.0,
+            "whole_exact_pair": 0.0,
+            "all_kv_exact_pair": 0.0,
+            "source_kv_exact_pair": 0.0,
+            "other_kv_exact_pair": 0.0
+          },
+          {
+            "first_source_slot_changed": 0.0,
+            "second_source_slot_changed": 1.0,
+            "any_other_slot_changed": 1.0,
+            "whole_output_changed": 0.0,
+            "all_kv_output_changed": 0.0,
+            "source_kv_output_changed": 0.0,
+            "other_kv_output_changed": 0.0,
+            "whole_exact_pair": 0.0,
+            "all_kv_exact_pair": 0.0,
+            "source_kv_exact_pair": 0.0,
+            "other_kv_exact_pair": 0.0
+          },
+          {
+            "first_source_slot_changed": 0.0,
+            "second_source_slot_changed": 1.0,
+            "any_other_slot_changed": 1.0,
+            "whole_output_changed": 0.0,
+            "all_kv_output_changed": 0.0,
+            "source_kv_output_changed": 0.0,
+            "other_kv_output_changed": 0.0,
+            "whole_exact_pair": 0.0,
+            "all_kv_exact_pair": 0.0,
+            "source_kv_exact_pair": 0.0,
+            "other_kv_exact_pair": 0.0
+          }
+        ]
+      },
+      "near": {
+        "teacher_prefix_per_token_accuracy": [
+          0.2604166666666667,
+          0.2604166666666667,
+          0.3125,
+          1.0
+        ],
+        "greedy_prefix_per_token_accuracy": [
+          0.2604166666666667,
+          0.2708333333333333,
+          0.34375,
+          1.0
+        ],
+        "whole_value_greedy": 0.041666666666666664,
+        "gold_prefix_nll": [
+          1.5495457177360852,
+          1.401154987514019,
+          1.3901472439368565,
+          0.00775024064447886
+        ],
+        "changed_query_nll_minus_same_query": [
+          1.6751388708750408e-05,
+          -4.0868918100992836e-05,
+          -1.4582027991612753e-05,
+          2.263104155038794e-06
+        ],
+        "effects_per_field": [
+          {
+            "first_source_slot_changed": 1.0,
+            "second_source_slot_changed": 1.0,
+            "any_other_slot_changed": 1.0,
+            "whole_output_changed": 0.0,
+            "all_kv_output_changed": 0.0,
+            "source_kv_output_changed": 0.0,
+            "other_kv_output_changed": 0.0,
+            "whole_exact_pair": 0.0,
+            "all_kv_exact_pair": 0.0,
+            "source_kv_exact_pair": 0.0,
+            "other_kv_exact_pair": 0.0
+          },
+          {
+            "first_source_slot_changed": 0.0,
+            "second_source_slot_changed": 1.0,
+            "any_other_slot_changed": 1.0,
+            "whole_output_changed": 0.0,
+            "all_kv_output_changed": 0.0,
+            "source_kv_output_changed": 0.0,
+            "other_kv_output_changed": 0.0,
+            "whole_exact_pair": 0.0,
+            "all_kv_exact_pair": 0.0,
+            "source_kv_exact_pair": 0.0,
+            "other_kv_exact_pair": 0.0
+          },
+          {
+            "first_source_slot_changed": 0.0,
+            "second_source_slot_changed": 1.0,
+            "any_other_slot_changed": 1.0,
+            "whole_output_changed": 0.0,
+            "all_kv_output_changed": 0.0,
+            "source_kv_output_changed": 0.0,
+            "other_kv_output_changed": 0.0,
+            "whole_exact_pair": 0.0,
+            "all_kv_exact_pair": 0.0,
+            "source_kv_exact_pair": 0.0,
+            "other_kv_exact_pair": 0.0
+          }
+        ]
+      }
+    },
+    "64": {
+      "far": {
+        "teacher_prefix_per_token_accuracy": [
+          0.25,
+          0.22916666666666666,
+          0.3020833333333333,
+          1.0
+        ],
+        "greedy_prefix_per_token_accuracy": [
+          0.25,
+          0.2708333333333333,
+          0.2604166666666667,
+          1.0
+        ],
+        "whole_value_greedy": 0.03125,
+        "gold_prefix_nll": [
+          1.5364090204238892,
+          1.4222705935438473,
+          1.383433682223161,
+          0.007831008939926202
+        ],
+        "changed_query_nll_minus_same_query": [
+          -7.160877188046773e-05,
+          3.865982095400492e-05,
+          -6.49280846118927e-05,
+          -1.0310856547827523e-06
+        ],
+        "effects_per_field": [
+          {
+            "first_source_slot_changed": 1.0,
+            "second_source_slot_changed": 1.0,
+            "any_other_slot_changed": 1.0,
+            "whole_output_changed": 0.0,
+            "all_kv_output_changed": 0.0,
+            "source_kv_output_changed": 0.0,
+            "other_kv_output_changed": 0.0,
+            "whole_exact_pair": 0.0,
+            "all_kv_exact_pair": 0.0,
+            "source_kv_exact_pair": 0.0,
+            "other_kv_exact_pair": 0.0
+          },
+          {
+            "first_source_slot_changed": 0.0,
+            "second_source_slot_changed": 1.0,
+            "any_other_slot_changed": 1.0,
+            "whole_output_changed": 0.0,
+            "all_kv_output_changed": 0.0,
+            "source_kv_output_changed": 0.0,
+            "other_kv_output_changed": 0.0,
+            "whole_exact_pair": 0.0,
+            "all_kv_exact_pair": 0.0,
+            "source_kv_exact_pair": 0.0,
+            "other_kv_exact_pair": 0.0
+          },
+          {
+            "first_source_slot_changed": 0.0,
+            "second_source_slot_changed": 1.0,
+            "any_other_slot_changed": 1.0,
+            "whole_output_changed": 0.0,
+            "all_kv_output_changed": 0.0,
+            "source_kv_output_changed": 0.0,
+            "other_kv_output_changed": 0.0,
+            "whole_exact_pair": 0.0,
+            "all_kv_exact_pair": 0.0,
+            "source_kv_exact_pair": 0.0,
+            "other_kv_exact_pair": 0.0
+          }
+        ]
+      },
+      "near": {
+        "teacher_prefix_per_token_accuracy": [
+          0.22916666666666666,
+          0.20833333333333334,
+          0.23958333333333334,
+          1.0
+        ],
+        "greedy_prefix_per_token_accuracy": [
+          0.22916666666666666,
+          0.2604166666666667,
+          0.3333333333333333,
+          1.0
+        ],
+        "whole_value_greedy": 0.020833333333333332,
+        "gold_prefix_nll": [
+          1.543685618788004,
+          1.4046721495687962,
+          1.4093262180685997,
+          0.007832275208784267
+        ],
+        "changed_query_nll_minus_same_query": [
+          -0.00017417843143145242,
+          -7.691855231920879e-05,
+          5.612770716349284e-06,
+          2.883059399512907e-06
+        ],
+        "effects_per_field": [
+          {
+            "first_source_slot_changed": 1.0,
+            "second_source_slot_changed": 1.0,
+            "any_other_slot_changed": 1.0,
+            "whole_output_changed": 0.0,
+            "all_kv_output_changed": 0.0,
+            "source_kv_output_changed": 0.0,
+            "other_kv_output_changed": 0.0,
+            "whole_exact_pair": 0.0,
+            "all_kv_exact_pair": 0.0,
+            "source_kv_exact_pair": 0.0,
+            "other_kv_exact_pair": 0.0
+          },
+          {
+            "first_source_slot_changed": 0.0,
+            "second_source_slot_changed": 1.0,
+            "any_other_slot_changed": 1.0,
+            "whole_output_changed": 0.0,
+            "all_kv_output_changed": 0.0,
+            "source_kv_output_changed": 0.0,
+            "other_kv_output_changed": 0.0,
+            "whole_exact_pair": 0.0,
+            "all_kv_exact_pair": 0.0,
+            "source_kv_exact_pair": 0.0,
+            "other_kv_exact_pair": 0.0
+          },
+          {
+            "first_source_slot_changed": 0.0,
+            "second_source_slot_changed": 1.0,
+            "any_other_slot_changed": 1.0,
+            "whole_output_changed": 0.0,
+            "all_kv_output_changed": 0.0,
+            "source_kv_output_changed": 0.0,
+            "other_kv_output_changed": 0.0,
+            "whole_exact_pair": 0.0,
+            "all_kv_exact_pair": 0.0,
+            "source_kv_exact_pair": 0.0,
+            "other_kv_exact_pair": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

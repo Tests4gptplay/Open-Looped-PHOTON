@@ -1,0 +1,51 @@
+{
+  "dev": {
+    "40": {
+      "near": 96,
+      "far": 96,
+      "deliberately_confusable": 93,
+      "distinct_prompts": 1344
+    },
+    "64": {
+      "near": 96,
+      "far": 96,
+      "deliberately_confusable": 98,
+      "distinct_prompts": 1344
+    }
+  },
+  "train": {
+    "8441": {
+      "target_chars": 37498,
+      "prompt_chars": 342848,
+      "coded_rows": 8400,
+      "train_width40_rows": 2128,
+      "ordered_batch_sha256": "30f829bfa01ca7783b3421189ec8272658abc1f1895d0e16ffa5209a228f69aa",
+      "exact_prompt_overlap": {
+        "40": 0,
+        "64": 0
+      }
+    },
+    "8461": {
+      "target_chars": 37439,
+      "prompt_chars": 342848,
+      "coded_rows": 8400,
+      "train_width40_rows": 2128,
+      "ordered_batch_sha256": "10dd1c2b6be039e70566e8c76da07bcfb5b4aca37a464b713187d861c858af22",
+      "exact_prompt_overlap": {
+        "40": 0,
+        "64": 0
+      }
+    },
+    "8489": {
+      "target_chars": 37647,
+      "prompt_chars": 342848,
+      "coded_rows": 8400,
+      "train_width40_rows": 2128,
+      "ordered_batch_sha256": "e7ab5fb90d3bed4413279a25907f6176eb9ab8bd3c6166ebfa19108b1f6a0174",
+      "exact_prompt_overlap": {
+        "40": 0,
+        "64": 0
+      }
+    }
+  }
+}

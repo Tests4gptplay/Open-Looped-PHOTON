@@ -1,0 +1,77 @@
+# Can the native B/C writers recall complete values without a reader?
+
+[Frozen protocol](BC_AUTONOMOUS_PROTOCOL.md), committed as `4b9837df565e1851a4916a5240af27102d1909a3`.
+
+**Readiness not met.** No independent confirmation scores were run and no winner was named. The two new books were not scored.
+
+### Development holdout (The War of the Worlds)
+
+Per cell: 96 distinct families, averaged equally across the three fixed train seeds (one arm run for unadapted). A joint pass requires the original, all three distinct one-field edits and the key-flipped request to be exactly correct, including the period. The decoy column is conditional on an originally correct response; the missing column requires an immediate period.
+
+| Writer | Context | Source | Original exact | Joint exact | Query-pair exact | Decoy retention | Missing stop |
+|---|---:|---|---:|---:|---:|---:|---:|
+| B unadapted | 40 | far | 0.0% | 0.0% | 0.0% | n/a | 0.0% |
+| B unadapted | 40 | near | 0.0% | 0.0% | 0.0% | n/a | 0.0% |
+| B unadapted | 64 | far | 0.0% | 0.0% | 0.0% | n/a | 0.0% |
+| B unadapted | 64 | near | 0.0% | 0.0% | 0.0% | n/a | 0.0% |
+| C unadapted | 40 | far | 0.0% | 0.0% | 0.0% | n/a | 0.0% |
+| C unadapted | 40 | near | 0.0% | 0.0% | 0.0% | n/a | 0.0% |
+| C unadapted | 64 | far | 0.0% | 0.0% | 0.0% | n/a | 0.0% |
+| C unadapted | 64 | near | 0.0% | 0.0% | 0.0% | n/a | 0.0% |
+| B | 40 | far | 1.7% | 0.0% | 0.0% | 100.0% | 0.0% |
+| B | 40 | near | 3.1% | 0.0% | 0.0% | 100.0% | 0.0% |
+| B | 64 | far | 2.4% | 0.0% | 0.0% | 100.0% | 0.0% |
+| B | 64 | near | 1.0% | 0.0% | 0.0% | 100.0% | 0.0% |
+| C | 40 | far | 1.7% | 0.0% | 0.0% | 100.0% | 0.0% |
+| C | 40 | near | 3.8% | 0.0% | 0.0% | 100.0% | 0.0% |
+| C | 64 | far | 1.0% | 0.0% | 0.0% | 100.0% | 0.0% |
+| C | 64 | near | 2.1% | 0.0% | 0.0% | 100.0% | 0.0% |
+
+Passing 40-character seeds: B: none; C: none.
+
+### Did the output use the requested key?
+
+At 40 characters, the most frequent first response per seed and how often the response stayed identical after the query key was flipped (both keys are present):
+
+- **B-8441:** `ooo.` on 192/192; unchanged on 100.0% of query flips.
+- **B-8461:** `ooo.` on 138/192; unchanged on 54.7% of query flips.
+- **B-8489:** `oaa.` on 191/192; unchanged on 99.5% of query flips.
+- **C-8441:** `ooo.` on 192/192; unchanged on 100.0% of query flips.
+- **C-8461:** `aoo.` on 192/192; unchanged on 100.0% of query flips.
+- **C-8489:** `aaa.` on 192/192; unchanged on 100.0% of query flips.
+
+### Did prose survive the curriculum?
+
+- **B:** plain-prose first-character NLL 2.7157 → 2.7074; greedy exact prefix 0.375 → 0.375 characters out of eight.
+- **C:** plain-prose first-character NLL 2.7158 → 2.6820; greedy exact prefix 0.380 → 0.340 characters out of eight.
+
+The objective deliberately concentrates on marked recall; the prose control is not a tuning target. The unadapted and adapted tests use identical windows. Marked retrieval is not ordinary or semantic language-model behavior.
+
+### Exploratory diagnostics (seed 8441, development only)
+
+- **B far:** third character accuracy with the true prefix 21.9% versus free decoding 15.6%; full-value greedy 2.1%. Editing only the boundary field changed the first source slot in 0.0% of rows and its following slot in 100.0%. Swapping all K/V alone changed 0.0% of the greedy strings while swapping only the source pair changed 0.0%; exact paired rates 0.0% and 0.0%.
+- **B near:** third character accuracy with the true prefix 29.2% versus free decoding 34.4%; full-value greedy 4.2%. Editing only the boundary field changed the first source slot in 0.0% of rows and its following slot in 100.0%. Swapping all K/V alone changed 0.0% of the greedy strings while swapping only the source pair changed 0.0%; exact paired rates 0.0% and 0.0%.
+- **C far:** third character accuracy with the true prefix 21.9% versus free decoding 15.6%; full-value greedy 2.1%. Editing only the boundary field changed the first source slot in 100.0% of rows and its following slot in 100.0%. Swapping all K/V alone changed 0.0% of the greedy strings while swapping only the source pair changed 0.0%; exact paired rates 0.0% and 0.0%.
+- **C near:** third character accuracy with the true prefix 31.2% versus free decoding 34.4%; full-value greedy 4.2%. Editing only the boundary field changed the first source slot in 100.0% of rows and its following slot in 100.0%. Swapping all K/V alone changed 0.0% of the greedy strings while swapping only the source pair changed 0.0%; exact paired rates 0.0% and 0.0%.
+
+Forced-label and donor-slot diagnostics are not a generation score or part of the gate. A changed cached state need not be read usefully; a changed string need not be correct. B can still convey some boundary information via the next commit. These are same-example interventions, not proof of a unique causal mechanism across corpus and seed.
+
+### Audit and reproduction
+
+- At each seed, the ordered UTF-8-independent packed token/mask bytes independently regenerated by the fixture audit match both arms byte-for-byte by SHA-256. No exact rendered recall prompt overlaps training and the 40/64-character development families. Each arm sees 8,400 coded prompts + 1,200 unmarked prose prompts per seed. Structural replays and the future-token check passed for all runs.
+- The report independently recalculates every exact/paired/decoy/missing boolean from the archived greedy strings and expected strings. Extract `results/bc-autonomous/run-rows.tar.gz` and run the aggregator from the protocol on that directory. `summary.json` includes every seed and both widths. Six experimental checkpoints are kept, with the same base checkpoint and no published stable weight or default config replaced.
+- Reloading the archived B-8441 and C-8441 checkpoints reproduced every 40/64-character and prose row exactly. The archived raw rows regenerate the summary byte-for-byte. Runs used CPU PyTorch 2.10.0+cpu, one PyTorch thread per training process on an Intel Xeon Platinum 8573C cloud VM. Concurrent wall-clock times are retained per seed for reproducibility, not as a fair speed benchmark.
+- GPU, scratch training, larger models, natural lexical transfer, equal-wall-clock efficiency, and different Loop depths were not tested in this run.
+
+| Checkpoint | SHA-256 |
+|---|---|
+| `B-8441.pt` | `9a6093c2719808a8d49bc18484395002969de29592bfc4fcc0d44c51d16a7525` |
+| `B-8461.pt` | `8345e94556be5dbca55cf6a2494145871c91497408f1ef7f2765cd7d52952d4c` |
+| `B-8489.pt` | `9e8bebbf4c5c55fda9a21480f43775c93b196cad080e2f749f71c66c5327663f` |
+| `C-8441.pt` | `3a2c5edde2c0a5a70e516496a3dab24ff67703a75bc19e1b6fb5cfc339a3b3f2` |
+| `C-8461.pt` | `33aaaf00832a1a7dd1c7ae28afb13d827341a407f7a1f8cc24228cd1e86f683d` |
+| `C-8489.pt` | `6664ffb08a072b4814e01d82da22cb9767d45026007bc33c2fff701997909cdf` |
+
+### Next experiment
+
+Do not spend the next budget re-scoring more books with these same checkpoints or increasing Loop depth. First isolate the visible-key → committed-record → next-character path with equal-strength B/C readouts. Train an auxiliary query-to-record signal and a separate value reconstruction signal; only inference from the observed key and stored state counts. Report correct-slot retrieval, correct-slot versus wrong-slot value decoding, end-to-end exact generation and missing-key false reads separately. Then require the same unassisted joint check on a fresh holdout. A readout trained this way is a new experimental arm, not evidence that the native generator passed here.
