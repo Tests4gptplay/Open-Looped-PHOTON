@@ -1,0 +1,9 @@
+# Locked composite-key feasibility protocol
+
+This protocol is recorded before scoring. Failure is a result, not a reason to move the test split. The default model is out of scope.
+
+- Synthetic records contain a visible delimiter, an ordered two-token key, and a one-token value. The four-token record rotates as a unit; positions, values, and locations are randomized, independently of the query. Keys and values come from the same alphabet. Reader inputs do not include dataset slot IDs, expected labels, or rotation IDs. A deterministic delimiter grammar is allowed in the marked arm and must be described as such.
+- Each prompt contains reversal pairs and shared-prefix keys. Split full ordered compositions before training while keeping every individual token present on both sides. Train on rotations 0/1/2 with a short delay; test fresh examples in-distribution, unseen compositions, held-out rotation 3 with a longer delay, and a marker-removed stress test. No fitting on held-out data.
+- Use the same frozen Alice/Oz v0.8-B bases, FP32, matched reader initialization, steps and data across three arms: fixed position, delimiter-aware but order-insensitive, and delimiter-aware with ordered keys. Test multiple readout seeds; save the preselected first seed only.
+- Score full-vocabulary greedy accuracy, reversed-query accuracy when the two values differ, whether changing only a target slot updates the answer correctly, and whether changing an unrelated slot leaves a correct answer intact. Include a no-KV control. Verify unchanged cache width/slot count and one append per completed group.
+- If delimiter-aware lookup works while the marker-removed arm fails, claim only structured-record feasibility with an explicit boundary, not learned role discovery or natural-language retrieval. Publish negative controls and implementation deviations.
