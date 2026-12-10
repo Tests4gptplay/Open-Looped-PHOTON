@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Slot lookup under a changing schema
+
+- Tested identical record/query pairs with different valid headers and contrasting answers. Published [held-out schema results, controls and weights](docs/SLOT_SCHEMA_SWAP.md). The default model is unchanged.
+
 ## 2026-12-10 — Slot-index hard-negative evaluation
 
 - Stress-tested unchanged answer-only and distilled Top-2 indexers on fresh contexts with up to 24 controlled decoy slots. Under the primary mixed condition, Top-1 was 100.00% without and 100.00% with distillation. [Protocol, per-seed results and paired counts](docs/SLOT_INDEX_HARD_NEGATIVES.md). No default-model change.

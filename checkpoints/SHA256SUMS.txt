@@ -20,3 +20,5 @@ b8bbfca47b1bdb8385dc5e492ebfa0269fa24d464acd5f6881a75fb079bc6c9d  answer-pairs/p
 77ed63e541ce4b1bc442560b67c2f1d5f8888030c8b4d76b95e78480520e5103  answer-pairs/paired-oz.pt
 ab927bddc48035c7814d5aa645f0262c3b6e49a01997a361e6a4f34dc1053a4a  distilled-slot-index/alice-1501.pt
 4385eaa5a638310b4e53a1813f9ba1e821d54bed031446436de1e8d2908bfbc7  distilled-slot-index/oz-1501.pt
+7d3acee2362519e5bfbace01b73bcfed54d94fe542a50a300b5e5e042fadaa56  schema-swap/alice-1501.pt
+0dfc92e23b5cbb7d8ffaee1d34585ae4696bbf1f05b96756b71b80336bf3591e  schema-swap/oz-1501.pt

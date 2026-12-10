@@ -33,6 +33,8 @@ The extra records replace suffix fillers but do not change any original record, 
 
 The same contexts are used across seeds; summed paired outcomes are descriptive, not independent statistical observations. This test keeps the original typed vocabulary and tests denser confusable records, not unseen role semantics, longer native context, or runtime performance. No architecture defaults or weights changed.
 
+Follow-up: [swap field roles on identical inputs](SLOT_SCHEMA_SWAP.md).
+
 ## Reproduce
 
 From the repository root with CPU PyTorch 2.10:

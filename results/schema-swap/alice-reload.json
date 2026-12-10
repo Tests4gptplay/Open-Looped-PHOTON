@@ -1,0 +1,15 @@
+{
+  "answer": 1.0,
+  "top1": 1.0,
+  "top2": 1.0,
+  "both_schemas": 1.0,
+  "wrong_header": 0.0,
+  "wrong_header_opposite": 1.0,
+  "no_header": 0.16796875,
+  "no_header_both": 0.0,
+  "oracle_parser": 1.0,
+  "oracle_block": 1.0,
+  "parser": 1.0,
+  "target_pair": 1.0,
+  "unrelated_unchanged": 1.0
+}
