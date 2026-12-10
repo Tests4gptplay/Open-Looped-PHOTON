@@ -52,6 +52,10 @@ On structured four-key records, the tied token matcher retrieved both trained an
 
 Two-token keys worked on unseen compositions and a held-out record rotation **with a visible delimiter**. Fixed-position and order-insensitive controls failed, and removing the marker put the candidate near chance. [Protocol, results and reproduction](docs/KV_COMPOSITE_KEYS.md).
 
+### Context-conditioned field roles (experimental)
+
+An unmarked synthetic record can be parsed from an observed schema header after supervised role training. Removing or swapping that header signal breaks retrieval. [Results and reproduction](docs/CONTEXT_ROLES.md). This does not establish natural-language role induction.
+
 ## License
 
 The original code and from-scratch checkpoints distributed in this repository are licensed under [Apache-2.0](LICENSE). Open Looped-PHOTON is an independent research project, not a Qwen release, and these checkpoints contain no Qwen weights. Third-party dependencies, referenced papers, and training texts are not licensed by this repository; their own terms apply.

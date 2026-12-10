@@ -1,0 +1,114 @@
+{
+  "base_sha256": "4c2db4d10667370d4efdcdfeec78232fecdf0d0e63c37693c144bd0093ecb9ca",
+  "torch_version": "2.10.0+cpu",
+  "train_assignments": 384,
+  "test_assignments": 96,
+  "results": {
+    "oracle": {
+      "n": 384,
+      "answer": 0.9895833134651184,
+      "all_four": 0.9791666865348816,
+      "target_pair_correct": 0.9791666865348816,
+      "irrelevant_unchanged": 1.0,
+      "irrelevant_and_correct": 0.9895833134651184,
+      "no_kv": 0.0677083358168602,
+      "attention_target": 0.9921875
+    },
+    "match_parse_across_seeds": [
+      {
+        "seed": 1501,
+        "tokens": 1.0,
+        "all_fields": 1.0
+      },
+      {
+        "seed": 1517,
+        "tokens": 1.0,
+        "all_fields": 1.0
+      },
+      {
+        "seed": 1531,
+        "tokens": 1.0,
+        "all_fields": 1.0
+      }
+    ],
+    "match": {
+      "n": 384,
+      "answer": 0.9895833134651184,
+      "all_four": 0.9791666865348816,
+      "target_pair_correct": 0.9791666865348816,
+      "irrelevant_unchanged": 1.0,
+      "irrelevant_and_correct": 0.9895833134651184,
+      "no_kv": 0.0677083358168602,
+      "attention_target": 0.9921875
+    },
+    "soft_parse_across_seeds": [
+      {
+        "seed": 1501,
+        "tokens": 0.96044921875,
+        "all_fields": 0.923828125
+      },
+      {
+        "seed": 1517,
+        "tokens": 0.95751953125,
+        "all_fields": 0.919921875
+      },
+      {
+        "seed": 1531,
+        "tokens": 0.9484049677848816,
+        "all_fields": 0.9029948115348816
+      }
+    ],
+    "soft": {
+      "n": 384,
+      "answer": 0.9088541865348816,
+      "all_four": 0.7083333134651184,
+      "target_pair_correct": 0.859375,
+      "irrelevant_unchanged": 1.0,
+      "irrelevant_and_correct": 0.9088541865348816,
+      "no_kv": 0.0677083358168602,
+      "attention_target": 0.953125
+    },
+    "blind_parse_across_seeds": [
+      {
+        "seed": 1501,
+        "tokens": 0.26171875,
+        "all_fields": 0.05078125
+      },
+      {
+        "seed": 1517,
+        "tokens": 0.2527669370174408,
+        "all_fields": 0.0475260429084301
+      },
+      {
+        "seed": 1531,
+        "tokens": 0.2664388120174408,
+        "all_fields": 0.05078125
+      }
+    ],
+    "blind": {
+      "n": 384,
+      "answer": 0.1015625,
+      "all_four": 0.0,
+      "target_pair_correct": 0.0234375,
+      "irrelevant_unchanged": 0.9088541865348816,
+      "irrelevant_and_correct": 0.0911458358168602,
+      "no_kv": 0.0677083358168602,
+      "attention_target": 0.2291666716337204
+    },
+    "wrong_schema_parse": {
+      "tokens": 0.2529296875,
+      "all_fields": 0.0403645820915699
+    },
+    "wrong_schema": {
+      "n": 384,
+      "answer": 0.125,
+      "all_four": 0.0,
+      "target_pair_correct": 0.02864583395421505,
+      "irrelevant_unchanged": 0.8984375,
+      "irrelevant_and_correct": 0.1145833358168602,
+      "no_kv": 0.0677083358168602,
+      "attention_target": 0.1979166716337204
+    }
+  },
+  "checkpoint_sha256": "31cf95622f1fcf16bbcd664565c981d4af8ca227c140a101d4c83f7cfdec205c"
+}

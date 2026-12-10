@@ -52,6 +52,10 @@ python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --ch
 
 在**有分隔符**的合成记录中，未见过的双 token 键组合和字段位置都能检索。固定位置、忽略顺序的对照不通过；拿掉分隔符则接近随机。[事前协议、结果及复现](docs/KV_COMPOSITE_KEYS.md)。
 
+### 从上下文识别字段（实验）
+
+记录内部没有分隔符；经过合成字段标签训练后，解析器能用前文提供的格式例子认出键和值。遮掉或换错前文线索后，检索准确率明显下降。[对照结果与复现](docs/CONTEXT_ROLES.md)。
+
 ## 许可证
 
 本库发布的自研代码和从头训练的模型权重采用 [Apache-2.0](LICENSE)。Open Looped-PHOTON 是独立研究项目，不是 Qwen 的发行版本，当前权重不包含 Qwen 权重。第三方依赖、引用论文和训练文本不由本库授权，适用各自的许可或使用条款。

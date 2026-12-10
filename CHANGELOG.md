@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 — Context-conditioned role parsing (experimental)
+
+- Tested delimiter-free records on unseen role assignments and field permutations using an observed schema header and supervised field labels.
+- Added fixed-reader controls: hand-coded oracle, embedding similarities without exact equality, no parser context, wrong schema, and no KV. [Results and limits](docs/CONTEXT_ROLES.md), protocol, raw metrics and two reproducible adapters are available. No change to default generation.
+
 ## 2026-12-10 — Composite keys and variable fields (experimental)
 
 - Locked the [feasibility protocol](docs/COMPOSITE_KEY_PROTOCOL.md) before scoring; added unseen ordered key pairs, held-out field rotation, reversal collisions, and a marker-removal test.

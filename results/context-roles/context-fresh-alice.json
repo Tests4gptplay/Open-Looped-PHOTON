@@ -1,0 +1,16 @@
+{
+  "parse": {
+    "tokens": 1.0,
+    "all_fields": 1.0
+  },
+  "retrieval": {
+    "n": 96,
+    "answer": 0.9895833134651184,
+    "all_four": 0.9583333134651184,
+    "target_pair_correct": 0.9791666865348816,
+    "irrelevant_unchanged": 1.0,
+    "irrelevant_and_correct": 0.9895833134651184,
+    "no_kv": 0.03125,
+    "attention_target": 1.0
+  }
+}
