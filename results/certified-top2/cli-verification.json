@@ -1,0 +1,24 @@
+{
+  "alice": {
+    "case_count": 4,
+    "greedy_cli_and_direct_match": true,
+    "correct_first_character": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "overlap_carriers": 2
+  },
+  "oz": {
+    "case_count": 4,
+    "greedy_cli_and_direct_match": true,
+    "correct_first_character": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "overlap_carriers": 0
+  }
+}

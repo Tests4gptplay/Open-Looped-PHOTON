@@ -36,6 +36,8 @@ python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --ch
 
 For B checkpoints, `--recgen-write accepted-blend` enables an experimental writer that re-encodes the whole accepted block, including its final character. The default is unchanged; the [ablation and runtime checks](docs/ACCEPT_WRITE_FACTORIZATION.md) do not establish a language-quality gain.
 
+An opt-in B reader is available with `--recgen-write accepted-blend --recgen-reader PATH`. See [matched checkpoints and limits](docs/CERTIFIED_TOP2.md); the controlled retrieval tests are not evidence of general text gains.
+
 Use `--greedy` for greedy decoding. The [checkpoints](checkpoints/) include the first preselected seed for both A/B arms on Alice and Oz. See [the research and reproduction notes](docs/RESEARCH.md) for the dataset hashes, experiments and limits.
 
 ## Experimental RecGen KV repair

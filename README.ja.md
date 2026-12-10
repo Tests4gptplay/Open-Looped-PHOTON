@@ -36,6 +36,8 @@ python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --ch
 
 B チェックポイントでは `--recgen-write accepted-blend` を指定すると、最後の文字を含む受理済みブロック全体を再符号化する実験的な書き込み方式を使えます。既定の動作は変更していません。[比較実験と動作確認](docs/ACCEPT_WRITE_FACTORIZATION.md) は自然文の生成品質向上を示すものではありません。
 
+B 用の実験的な読み出し器は `--recgen-write accepted-blend --recgen-reader PATH` で有効にできます。[対応するチェックポイントと制約](docs/CERTIFIED_TOP2.md) を参照してください。自然文の品質向上は確認していません。
+
 貪欲法で生成する場合は `--greedy` を指定します。[チェックポイント](checkpoints/)には、2冊それぞれの A/B 両条件について、事前に決めた最初のシードの重みを収録しています。データのハッシュ、再現手順、検証の範囲は [研究メモ](docs/RESEARCH.md) を参照してください。
 
 ## RecGen KV の修正候補（実験）

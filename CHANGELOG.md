@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Top-2 with learned key agreement
+
+- Gate the extra value read on matching decoded keys. The controlled and replay tests pass; the failed first gate remains documented. Added a base-matched opt-in reader without changing defaults. [Results, remaining misses and scope](docs/CERTIFIED_TOP2.md).
+
 ## 2026-12-10 — Targeted Top-2 failure record
 
 - Targeted ranking and counterfactual readouts worked in the controlled task, but a soft retrieval gate often fired when the query key was absent. Preserved [all seeds, failure cases and diagnostics](docs/TARGETED_TOP2.md); no CLI promotion.

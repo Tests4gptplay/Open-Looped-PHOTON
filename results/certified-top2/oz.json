@@ -1,0 +1,255 @@
+{
+  "book": "oz",
+  "base_sha256": "da91984e8f696200a8a26cd56b9c45ad9fe610d8c4f2535c7b9be4437eea872e",
+  "prior_sha256": "6e73b76d652f9e890611d8d4b5576d6b830960c38d02a9785d44e9a6604a489f",
+  "torch_version": "2.10.0+cpu",
+  "smoke": false,
+  "runs": [
+    {
+      "seed": 1501,
+      "trace": [
+        {
+          "step": 100,
+          "loss": 1.7098947763442993
+        },
+        {
+          "step": 200,
+          "loss": 0.9380866289138794
+        },
+        {
+          "step": 250,
+          "loss": 0.6982940435409546
+        },
+        {
+          "step": 300,
+          "loss": 0.5857377052307129
+        },
+        {
+          "step": 400,
+          "loss": 0.502878725528717
+        },
+        {
+          "step": 450,
+          "loss": 0.35859736800193787
+        }
+      ],
+      "phase": {
+        "first": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 0.984375,
+          "single": 0.9921875,
+          "gate_activation": 1.0,
+          "top2_hit": 1.0,
+          "active_and_hit": 1.0,
+          "target_only_pair": 0.984375,
+          "native_source_swap_accuracy": 0.0078125,
+          "unrelated_unchanged_correct": 0.9921875,
+          "absent_activation": 0.0390625,
+          "post_activation": 0.0,
+          "tag_accuracy": 0.9971354007720947,
+          "query_accuracy": 1.0,
+          "missing_query_accuracy": 1.0
+        },
+        "last": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 1.0,
+          "single": 1.0,
+          "gate_activation": 1.0,
+          "top2_hit": 1.0,
+          "active_and_hit": 1.0,
+          "target_only_pair": 1.0,
+          "native_source_swap_accuracy": 0.0078125,
+          "unrelated_unchanged_correct": 1.0,
+          "absent_activation": 0.0390625,
+          "post_activation": 0.0,
+          "tag_accuracy": 0.9971354007720947,
+          "query_accuracy": 1.0,
+          "missing_query_accuracy": 1.0
+        }
+      },
+      "ordinary": {
+        "count": 256,
+        "activation": 0.0,
+        "base_ce": 2.5352671146392822,
+        "gated_ce": 2.5352671146392822,
+        "delta": 0.0
+      },
+      "contract": {
+        "replay_delta": 0.0,
+        "future_leak": 0.0,
+        "stale_rejected": true,
+        "old_slots_immutable": true,
+        "actual_logits_delta": 54.07847595214844,
+        "live_capture_delta": 0.0,
+        "active_rows": 4,
+        "generated_commits": 2
+      }
+    },
+    {
+      "seed": 1517,
+      "trace": [
+        {
+          "step": 100,
+          "loss": 1.525719165802002
+        },
+        {
+          "step": 200,
+          "loss": 0.9845215678215027
+        },
+        {
+          "step": 250,
+          "loss": 0.588038980960846
+        },
+        {
+          "step": 300,
+          "loss": 0.460430383682251
+        },
+        {
+          "step": 400,
+          "loss": 0.4420225918292999
+        },
+        {
+          "step": 450,
+          "loss": 0.4287835359573364
+        }
+      ],
+      "phase": {
+        "first": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 0.984375,
+          "single": 0.9921875,
+          "gate_activation": 1.0,
+          "top2_hit": 1.0,
+          "active_and_hit": 1.0,
+          "target_only_pair": 0.984375,
+          "native_source_swap_accuracy": 0.0078125,
+          "unrelated_unchanged_correct": 0.9921875,
+          "absent_activation": 0.03125,
+          "post_activation": 0.0,
+          "tag_accuracy": 0.9973958134651184,
+          "query_accuracy": 1.0,
+          "missing_query_accuracy": 1.0
+        },
+        "last": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 1.0,
+          "single": 1.0,
+          "gate_activation": 1.0,
+          "top2_hit": 1.0,
+          "active_and_hit": 1.0,
+          "target_only_pair": 1.0,
+          "native_source_swap_accuracy": 0.0078125,
+          "unrelated_unchanged_correct": 1.0,
+          "absent_activation": 0.03125,
+          "post_activation": 0.0,
+          "tag_accuracy": 0.9973090291023254,
+          "query_accuracy": 1.0,
+          "missing_query_accuracy": 1.0
+        }
+      },
+      "ordinary": {
+        "count": 256,
+        "activation": 0.0,
+        "base_ce": 2.5352671146392822,
+        "gated_ce": 2.5352671146392822,
+        "delta": 0.0
+      },
+      "contract": {
+        "replay_delta": 0.0,
+        "future_leak": 0.0,
+        "stale_rejected": true,
+        "old_slots_immutable": true,
+        "actual_logits_delta": 57.676239013671875,
+        "live_capture_delta": 0.0,
+        "active_rows": 4,
+        "generated_commits": 2
+      }
+    },
+    {
+      "seed": 1531,
+      "trace": [
+        {
+          "step": 100,
+          "loss": 1.5314863920211792
+        },
+        {
+          "step": 200,
+          "loss": 0.826638400554657
+        },
+        {
+          "step": 250,
+          "loss": 0.6330611109733582
+        },
+        {
+          "step": 300,
+          "loss": 0.7274863719940186
+        },
+        {
+          "step": 400,
+          "loss": 0.390447199344635
+        },
+        {
+          "step": 450,
+          "loss": 0.35111457109451294
+        }
+      ],
+      "phase": {
+        "first": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 1.0,
+          "single": 1.0,
+          "gate_activation": 1.0,
+          "top2_hit": 1.0,
+          "active_and_hit": 1.0,
+          "target_only_pair": 1.0,
+          "native_source_swap_accuracy": 0.0,
+          "unrelated_unchanged_correct": 1.0,
+          "absent_activation": 0.03125,
+          "post_activation": 0.0,
+          "tag_accuracy": 0.9979166388511658,
+          "query_accuracy": 1.0,
+          "missing_query_accuracy": 1.0
+        },
+        "last": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 1.0,
+          "single": 1.0,
+          "gate_activation": 1.0,
+          "top2_hit": 1.0,
+          "active_and_hit": 1.0,
+          "target_only_pair": 1.0,
+          "native_source_swap_accuracy": 0.0,
+          "unrelated_unchanged_correct": 1.0,
+          "absent_activation": 0.03125,
+          "post_activation": 0.0,
+          "tag_accuracy": 0.9979166388511658,
+          "query_accuracy": 1.0,
+          "missing_query_accuracy": 1.0
+        }
+      },
+      "ordinary": {
+        "count": 256,
+        "activation": 0.0,
+        "base_ce": 2.5352671146392822,
+        "gated_ce": 2.5352671146392822,
+        "delta": 0.0
+      },
+      "contract": {
+        "replay_delta": 0.0,
+        "future_leak": 0.0,
+        "stale_rejected": true,
+        "old_slots_immutable": true,
+        "actual_logits_delta": 55.623573303222656,
+        "live_capture_delta": 0.0,
+        "active_rows": 4,
+        "generated_commits": 2
+      }
+    }
+  ]
+}

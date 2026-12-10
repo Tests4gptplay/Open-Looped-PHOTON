@@ -15,6 +15,8 @@ We kept the projected Q/K, two-candidate weighted V read, and additive output pa
 - The largest failure is **absence detection**. Missing-key cases activate the reader on 32.73–44.01% of held cases (book/phase means), despite strong raw source ranking on present cases. An ordinal high score is not a reliable identity match. Some clean phases also fail the accuracy gate, and acceptance suppression contributes. Both ordinary-prose and post-answer negative sets had zero activation; this does not justify using the model on missing keys.
 - The next experiment addresses the identified failure with two independently decoded identities (observed query key and stored slot key), refusing an extra read when no identity agrees. The original Top-2 selection remains inside the set of agreeing slots. See the separately preregistered [follow-up protocol](CERTIFIED_TOP2_PROTOCOL.md).
 
+Follow-up result: [learned key agreement with a separate opt-in reader](CERTIFIED_TOP2.md).
+
 ## Reproduce
 
 Use the pinned Gutenberg files `alice.txt` and `oz.txt`.

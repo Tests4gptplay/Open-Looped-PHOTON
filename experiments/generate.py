@@ -22,7 +22,10 @@ def main():
     p.add_argument("--greedy",action="store_true")
     p.add_argument("--recgen-write",choices=("native","accepted-blend"),default="native",
                    help="opt-in B-only accepted-block re-encoding; native is unchanged")
+    p.add_argument("--recgen-reader",help="opt-in certified Top-2 reader matched to this checkpoint")
     args=p.parse_args()
+    if args.recgen_reader and args.recgen_write!="accepted-blend":
+        p.error("--recgen-reader requires --recgen-write accepted-blend")
     if not 1 <= args.characters <= 256:
         p.error("--characters must be within 1–256")
     torch.set_num_threads(1)
@@ -37,11 +40,28 @@ def main():
     if args.recgen_write=="accepted-blend":
         if info["arm"]!="B":
             p.error("--recgen-write accepted-blend requires a B checkpoint")
-        from recgen_commit_write import CommitWriteBridge
-        model=CommitWriteBridge(policy="blend",**info["config"]).eval()
+        if args.recgen_reader:
+            from kv_targeted_top2 import TargetedBridge
+            model=TargetedBridge(**info["config"]).eval()
+        else:
+            from recgen_commit_write import CommitWriteBridge
+            model=CommitWriteBridge(policy="blend",**info["config"]).eval()
     else:
         model=cls(**info["config"]).eval()
     model.load_state_dict(info["state_dict"],strict=True)
+    if args.recgen_reader:
+        from kv_certified_top2 import CertifiedTop2
+        from kv_targeted_top2 import weight_sha
+        saved=torch.load(args.recgen_reader,weights_only=True,map_location="cpu")
+        if saved.get("mode")!="certified-top2-v2":
+            p.error("--recgen-reader requires a certified-top2-v2 reader")
+        if saved.get("base_sha256")!=weight_sha(args.checkpoint):
+            p.error("reader was trained for a different base checkpoint")
+        dims=(model.core.d0,model.core.d2,4*model.core.d0)
+        if tuple(saved.get(k) for k in ("hidden","width","observation"))!=dims:
+            p.error("reader dimensions do not match this checkpoint")
+        model.targeted=CertifiedTop2(*dims).eval()
+        model.targeted.load_state_dict(saved["state_dict"],strict=True)
     generator=torch.Generator().manual_seed(args.seed)
     result=[]
     with torch.no_grad():
