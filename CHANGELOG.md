@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Accepted-blend natural-text promotion test
+
+- Matched the native and repaired writer fine-tunes on Alice/Oz; the candidate does not clear the default-promotion gate. [Preregistered decision, measurements and raw runs](docs/ACCEPT_BLEND_PROMOTION.md).
+
 ## 2026-12-10 — Opt-in accepted-block writer
 
 - Factored accepted-block re-encoding from the direct-tail V residual. Only the re-encoding is needed to clear the controlled gates. Added the B-checkpoint-only `--recgen-write accepted-blend` switch, with the default path unchanged. [Ablation and runtime checks](docs/ACCEPT_WRITE_FACTORIZATION.md).

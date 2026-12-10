@@ -29,6 +29,8 @@ python experiments/generate.py checkpoints/v08-B-7407.pt "once more the" --chara
 
 Omitting the flag is identical to `--recgen-write native`. The opt-in accepts B checkpoints only. A/B default behavior was checked on both books under greedy and seeded sampling against the previous public CLI; all eight output comparisons matched exactly. For an opt-in B checkpoint, actual greedy CLI output matches direct stream generation. The [contract outputs](../results/accept-write-factorization/) additionally check stale rejection, read-only prediction, partial accept, one full commit, old-slot immutability, paired last-token change, causality, prompt routing and greedy replay.
 
+Follow-up: [same-budget natural-text promotion test](ACCEPT_BLEND_PROMOTION.md).
+
 ## Reproduce the controlled matrix
 
 Use the same chapter files as [the oracle study](ORACLE_SLOT.md).
