@@ -10,7 +10,13 @@ Checkpoint hashes and metrics may appear here; model and optimizer files never d
 | 20-step initial CPU pilot | 620 scored training tokens; historical held NLL 10.7156 and 10.7790 on its two-book probe | Rebuilt on 2026-12-10, with exact sample, loss, gradient and held-score replay. [Verification](../results/c-text-corpus-scale/pilot-replay-verification.json). |
 | 256-update expanded corpus | 32,512 scored training tokens; four-book held NLL 7.5393 | Published raw measurements; this run did not retain weights. [Results](C_TEXT_CORPUS_SCALE_RESULTS.md). |
 | 384-update interrupted continuation | 48,768 scored training tokens; last observed four-book held NLL 7.3902 | Local checkpoint was validated before workspace restart but is not currently recoverable. [Incident and replay boundary](C_TEXT_0P6B_WORKSPACE_RECOVERY.md). |
-| 1,024-update replay | Running from the verified rebuilt pilot with frozen ordering; target 130,048 scored tokens | New checkpoint and Qwen comparison pending, no claim of parity. |
+| 16-update recovery checkpoint | 2,032 scored expansion tokens after the 20-step pilot; four-book held NLL 9.8345 | Independently reopened with optimizer step 36; 2,421,543,903 bytes; SHA-256 `1a8392fe37057f2e905503257c7a48d918e5c69fb7925d9f5124f997e7ac43fd`. Local only; no off-machine backup. |
+| 1,024-update replay | Continuing with frozen ordering; target 130,048 scored expansion tokens | Qwen comparison pending; no claim of parity. |
+
+The first persistent replay stopped with 40 updates in the trace and no new
+weights; the underlying interruption cause is unverified. The restart seals every
+16 updates through update 64, then uses 64-update intervals. This changes
+checkpoint cadence, not the model, sample order, optimizer, or learning rate.
 
 Update this page only at a verified meaningful checkpoint or comparison. Keep
 observed-but-unrecoverable milestones separate from the current live line.
