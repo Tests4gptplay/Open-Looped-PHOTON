@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Oracle-slot attribution
+
+- Separated routing from exact-source write loss on prose-carried causal pairs. Final-token edits do not change the native source slot; the accept-time writer restores readout in this controlled task. Forcing the previous prose reader onto the source groups did not establish a natural-language benefit. [Protocol and results](docs/ORACLE_SLOT.md).
+
 ## 2026-12-10 — Natural remote-mention counterfactual
 
 - Preregistered two lexical diagnostics and held the last 40 characters fixed. The samples fell below the minimum and did not establish an incremental Top-2 advantage. [Results and exploratory slot check](docs/REMOTE_MENTION.md). Default model unchanged.

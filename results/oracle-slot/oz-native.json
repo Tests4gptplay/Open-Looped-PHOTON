@@ -1,0 +1,393 @@
+{
+  "book": "oz",
+  "writer": "native",
+  "base_sha256": "da91984e8f696200a8a26cd56b9c45ad9fe610d8c4f2535c7b9be4437eea872e",
+  "corpus_sha256": "969bffab7740d4d8a0bac332d78bd0152ad4a40a2efc52f06c74a9bb6120be75",
+  "torch_version": "2.10.0+cpu",
+  "train_pairs_per_phase": 256,
+  "test_pairs_per_phase": 128,
+  "outcomes": [
+    {
+      "phase": "first",
+      "runs": [
+        {
+          "seed": 1501,
+          "metrics": {
+            "native": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "oracle": {
+              "acc": 0.90625,
+              "both": 0.8125,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.875
+            },
+            "top1": {
+              "acc": 0.78515625,
+              "both": 0.5703125,
+              "irrelevant_stable": 0.921875,
+              "irrelevant_stable_and_correct": 0.7109375
+            },
+            "top2": {
+              "acc": 0.7734375,
+              "both": 0.5546875,
+              "irrelevant_stable": 0.9140625,
+              "irrelevant_stable_and_correct": 0.7109375
+            },
+            "following": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 0.9375,
+              "irrelevant_stable_and_correct": 0.40625
+            },
+            "early": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5
+            },
+            "no_kv": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            }
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 0.8075017333030701,
+            "top1_hit": 0.66015625,
+            "top2_hit": 0.79296875
+          }
+        },
+        {
+          "seed": 1517,
+          "metrics": {
+            "native": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "oracle": {
+              "acc": 0.90625,
+              "both": 0.8125,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.875
+            },
+            "top1": {
+              "acc": 0.78515625,
+              "both": 0.5703125,
+              "irrelevant_stable": 0.9375,
+              "irrelevant_stable_and_correct": 0.734375
+            },
+            "top2": {
+              "acc": 0.76953125,
+              "both": 0.5390625,
+              "irrelevant_stable": 0.890625,
+              "irrelevant_stable_and_correct": 0.671875
+            },
+            "following": {
+              "acc": 0.5078125,
+              "both": 0.015625,
+              "irrelevant_stable": 0.9375,
+              "irrelevant_stable_and_correct": 0.4296875
+            },
+            "early": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.484375
+            },
+            "no_kv": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            }
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 0.8075017333030701,
+            "top1_hit": 0.66796875,
+            "top2_hit": 0.81640625
+          }
+        },
+        {
+          "seed": 1531,
+          "metrics": {
+            "native": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "oracle": {
+              "acc": 0.90625,
+              "both": 0.8125,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.8828125
+            },
+            "top1": {
+              "acc": 0.796875,
+              "both": 0.59375,
+              "irrelevant_stable": 0.9453125,
+              "irrelevant_stable_and_correct": 0.7421875
+            },
+            "top2": {
+              "acc": 0.76953125,
+              "both": 0.546875,
+              "irrelevant_stable": 0.875,
+              "irrelevant_stable_and_correct": 0.6796875
+            },
+            "following": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 0.9453125,
+              "irrelevant_stable_and_correct": 0.421875
+            },
+            "early": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5
+            },
+            "no_kv": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            }
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 0.8075017333030701,
+            "top1_hit": 0.671875,
+            "top2_hit": 0.80078125
+          }
+        }
+      ]
+    },
+    {
+      "phase": "last",
+      "runs": [
+        {
+          "seed": 1501,
+          "metrics": {
+            "native": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "oracle": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4921875
+            },
+            "top1": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4921875
+            },
+            "top2": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4921875
+            },
+            "following": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4921875
+            },
+            "early": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4921875
+            },
+            "no_kv": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4921875
+            }
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 128,
+            "oracle_max_kv_delta": 0.0,
+            "top1_hit": 0.58203125,
+            "top2_hit": 0.80859375
+          }
+        },
+        {
+          "seed": 1517,
+          "metrics": {
+            "native": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "oracle": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 0.9921875,
+              "irrelevant_stable_and_correct": 0.4453125
+            },
+            "top1": {
+              "acc": 0.50390625,
+              "both": 0.0078125,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5
+            },
+            "top2": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4921875
+            },
+            "following": {
+              "acc": 0.515625,
+              "both": 0.0390625,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.46875
+            },
+            "early": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4765625
+            },
+            "no_kv": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            }
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 128,
+            "oracle_max_kv_delta": 0.0,
+            "top1_hit": 0.58984375,
+            "top2_hit": 0.828125
+          }
+        },
+        {
+          "seed": 1531,
+          "metrics": {
+            "native": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "oracle": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "top1": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "top2": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "following": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "early": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "no_kv": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            }
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 128,
+            "oracle_max_kv_delta": 0.0,
+            "top1_hit": 0.59375,
+            "top2_hit": 0.84375
+          }
+        }
+      ]
+    }
+  ],
+  "natural": {
+    "names": {
+      "top2": {
+        "n": 1,
+        "paired_margin": -7.092952728271484e-06,
+        "both_preferred": 0.0,
+        "original_preferred": 0.0,
+        "edit_prefers_foil": 1.0,
+        "original_first_char_ce": 3.2355404650849082
+      },
+      "forced_source": {
+        "n": 1,
+        "paired_margin": -0.0014421939849853516,
+        "both_preferred": 0.0,
+        "original_preferred": 0.0,
+        "edit_prefers_foil": 1.0,
+        "original_first_char_ce": 3.3734131179594047
+      },
+      "forced_other": {
+        "n": 1,
+        "paired_margin": -2.384185791015625e-05,
+        "both_preferred": 0.0,
+        "original_preferred": 0.0,
+        "edit_prefers_foil": 1.0,
+        "original_first_char_ce": 3.2514917645018926
+      }
+    },
+    "lexical": {
+      "top2": {
+        "n": 17,
+        "paired_margin": 9.897877188302928e-06,
+        "both_preferred": 0.0,
+        "original_preferred": 0.23529411764705882,
+        "edit_prefers_foil": 0.7647058823529411,
+        "original_first_char_ce": 3.2201507179806197
+      },
+      "forced_source": {
+        "n": 17,
+        "paired_margin": -0.002508550882339471,
+        "both_preferred": 0.0,
+        "original_preferred": 0.29411764705882354,
+        "edit_prefers_foil": 0.7058823529411765,
+        "original_first_char_ce": 3.1644796376091384
+      },
+      "forced_other": {
+        "n": 17,
+        "paired_margin": 3.0687626670323308e-06,
+        "both_preferred": 0.0,
+        "original_preferred": 0.29411764705882354,
+        "edit_prefers_foil": 0.7058823529411765,
+        "original_first_char_ce": 3.13896408534573
+      }
+    }
+  }
+}

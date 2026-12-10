@@ -1,0 +1,674 @@
+{
+  "alice": {
+    "native": {
+      "first": {
+        "metrics": {
+          "native": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "oracle": {
+            "acc": 0.9830729166666666,
+            "both": 0.9661458333333334,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.9791666666666666
+          },
+          "top1": {
+            "acc": 0.7838541666666666,
+            "both": 0.5677083333333334,
+            "irrelevant_stable": 0.9375,
+            "irrelevant_stable_and_correct": 0.7552083333333334
+          },
+          "top2": {
+            "acc": 0.7760416666666666,
+            "both": 0.5520833333333334,
+            "irrelevant_stable": 0.921875,
+            "irrelevant_stable_and_correct": 0.7447916666666666
+          },
+          "following": {
+            "acc": 0.4934895833333333,
+            "both": 0.0078125,
+            "irrelevant_stable": 0.90625,
+            "irrelevant_stable_and_correct": 0.453125
+          },
+          "early": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.484375
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4921875
+          }
+        },
+        "route": {
+          "oracle_exact_equal_pairs": 0,
+          "oracle_max_kv_delta": 2.8615918159484863,
+          "top1_hit": 0.5703125,
+          "top2_hit": 0.7213541666666666
+        },
+        "passes": {
+          "1501": {
+            "oracle_pass": true,
+            "top1": false,
+            "top2": false
+          },
+          "1517": {
+            "oracle_pass": true,
+            "top1": false,
+            "top2": false
+          },
+          "1531": {
+            "oracle_pass": true,
+            "top1": false,
+            "top2": false
+          }
+        }
+      },
+      "last": {
+        "metrics": {
+          "native": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "oracle": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4557291666666667
+          },
+          "top1": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4557291666666667
+          },
+          "top2": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4557291666666667
+          },
+          "following": {
+            "acc": 0.51171875,
+            "both": 0.0234375,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5104166666666666
+          },
+          "early": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4791666666666667
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5026041666666666
+          }
+        },
+        "route": {
+          "oracle_exact_equal_pairs": 128,
+          "oracle_max_kv_delta": 0.0,
+          "top1_hit": 0.7903645833333334,
+          "top2_hit": 0.9635416666666666
+        },
+        "passes": {
+          "1501": {
+            "oracle_pass": false,
+            "top1": false,
+            "top2": false
+          },
+          "1517": {
+            "oracle_pass": false,
+            "top1": false,
+            "top2": false
+          },
+          "1531": {
+            "oracle_pass": false,
+            "top1": false,
+            "top2": false
+          }
+        }
+      },
+      "natural": {
+        "names": {
+          "top2": {
+            "n": 10,
+            "paired_margin": -0.002190303057432219,
+            "both_preferred": 0.0,
+            "original_preferred": 0.5,
+            "edit_prefers_foil": 0.5,
+            "original_first_char_ce": 3.621302938208231
+          },
+          "forced_source": {
+            "n": 10,
+            "paired_margin": 0.006235929578542731,
+            "both_preferred": 0.0,
+            "original_preferred": 0.5,
+            "edit_prefers_foil": 0.5,
+            "original_first_char_ce": 3.6188812123850242
+          },
+          "forced_other": {
+            "n": 10,
+            "paired_margin": 6.63846731185913e-07,
+            "both_preferred": 0.0,
+            "original_preferred": 0.5,
+            "edit_prefers_foil": 0.5,
+            "original_first_char_ce": 3.580699712621891
+          }
+        },
+        "lexical": {
+          "top2": {
+            "n": 7,
+            "paired_margin": 0.001816072634288243,
+            "both_preferred": 0.0,
+            "original_preferred": 0.7142857142857143,
+            "edit_prefers_foil": 0.2857142857142857,
+            "original_first_char_ce": 2.753326081324548
+          },
+          "forced_source": {
+            "n": 7,
+            "paired_margin": -0.0003050480570111956,
+            "both_preferred": 0.0,
+            "original_preferred": 0.7142857142857143,
+            "edit_prefers_foil": 0.2857142857142857,
+            "original_first_char_ce": 2.646366248377841
+          },
+          "forced_other": {
+            "n": 7,
+            "paired_margin": -4.679816109803043e-05,
+            "both_preferred": 0.0,
+            "original_preferred": 0.7142857142857143,
+            "edit_prefers_foil": 0.2857142857142857,
+            "original_first_char_ce": 2.5933305483414517
+          }
+        }
+      }
+    },
+    "accepted": {
+      "first": {
+        "metrics": {
+          "native": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 0.9973958333333334,
+            "both": 0.9947916666666666,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top2": {
+            "acc": 0.9973958333333334,
+            "both": 0.9947916666666666,
+            "irrelevant_stable": 0.9947916666666666,
+            "irrelevant_stable_and_correct": 0.9947916666666666
+          },
+          "following": {
+            "acc": 0.5,
+            "both": 0.0026041666666666665,
+            "irrelevant_stable": 0.90625,
+            "irrelevant_stable_and_correct": 0.4296875
+          },
+          "early": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5130208333333334
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5026041666666666
+          }
+        },
+        "route": {
+          "oracle_exact_equal_pairs": 0,
+          "oracle_max_kv_delta": 2.5959548950195312,
+          "top1_hit": 0.9934895833333334,
+          "top2_hit": 1.0
+        },
+        "passes": {
+          "1501": {
+            "oracle_pass": true,
+            "top1": true,
+            "top2": true
+          },
+          "1517": {
+            "oracle_pass": true,
+            "top1": true,
+            "top2": true
+          },
+          "1531": {
+            "oracle_pass": true,
+            "top1": true,
+            "top2": true
+          }
+        }
+      },
+      "last": {
+        "metrics": {
+          "native": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top2": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "following": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 0.90625,
+            "irrelevant_stable_and_correct": 0.5052083333333334
+          },
+          "early": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5104166666666666
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          }
+        },
+        "route": {
+          "oracle_exact_equal_pairs": 0,
+          "oracle_max_kv_delta": 6.511536598205566,
+          "top1_hit": 1.0,
+          "top2_hit": 1.0
+        },
+        "passes": {
+          "1501": {
+            "oracle_pass": true,
+            "top1": true,
+            "top2": true
+          },
+          "1517": {
+            "oracle_pass": true,
+            "top1": true,
+            "top2": true
+          },
+          "1531": {
+            "oracle_pass": true,
+            "top1": true,
+            "top2": true
+          }
+        }
+      }
+    }
+  },
+  "oz": {
+    "native": {
+      "first": {
+        "metrics": {
+          "native": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "oracle": {
+            "acc": 0.90625,
+            "both": 0.8125,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.8776041666666666
+          },
+          "top1": {
+            "acc": 0.7890625,
+            "both": 0.578125,
+            "irrelevant_stable": 0.9348958333333334,
+            "irrelevant_stable_and_correct": 0.7291666666666666
+          },
+          "top2": {
+            "acc": 0.7708333333333334,
+            "both": 0.546875,
+            "irrelevant_stable": 0.8932291666666666,
+            "irrelevant_stable_and_correct": 0.6875
+          },
+          "following": {
+            "acc": 0.5026041666666666,
+            "both": 0.005208333333333333,
+            "irrelevant_stable": 0.9401041666666666,
+            "irrelevant_stable_and_correct": 0.4192708333333333
+          },
+          "early": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4947916666666667
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          }
+        },
+        "route": {
+          "oracle_exact_equal_pairs": 0,
+          "oracle_max_kv_delta": 0.8075017333030701,
+          "top1_hit": 0.6666666666666666,
+          "top2_hit": 0.8033854166666666
+        },
+        "passes": {
+          "1501": {
+            "oracle_pass": false,
+            "top1": false,
+            "top2": false
+          },
+          "1517": {
+            "oracle_pass": false,
+            "top1": false,
+            "top2": false
+          },
+          "1531": {
+            "oracle_pass": false,
+            "top1": false,
+            "top2": false
+          }
+        }
+      },
+      "last": {
+        "metrics": {
+          "native": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "oracle": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 0.9973958333333334,
+            "irrelevant_stable_and_correct": 0.4817708333333333
+          },
+          "top1": {
+            "acc": 0.5013020833333334,
+            "both": 0.0026041666666666665,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5
+          },
+          "top2": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4973958333333333
+          },
+          "following": {
+            "acc": 0.5052083333333334,
+            "both": 0.013020833333333334,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4895833333333333
+          },
+          "early": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4921875
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5026041666666666
+          }
+        },
+        "route": {
+          "oracle_exact_equal_pairs": 128,
+          "oracle_max_kv_delta": 0.0,
+          "top1_hit": 0.5885416666666666,
+          "top2_hit": 0.8268229166666666
+        },
+        "passes": {
+          "1501": {
+            "oracle_pass": false,
+            "top1": false,
+            "top2": false
+          },
+          "1517": {
+            "oracle_pass": false,
+            "top1": false,
+            "top2": false
+          },
+          "1531": {
+            "oracle_pass": false,
+            "top1": false,
+            "top2": false
+          }
+        }
+      },
+      "natural": {
+        "names": {
+          "top2": {
+            "n": 1,
+            "paired_margin": -7.092952728271484e-06,
+            "both_preferred": 0.0,
+            "original_preferred": 0.0,
+            "edit_prefers_foil": 1.0,
+            "original_first_char_ce": 3.2355404650849082
+          },
+          "forced_source": {
+            "n": 1,
+            "paired_margin": -0.0014421939849853516,
+            "both_preferred": 0.0,
+            "original_preferred": 0.0,
+            "edit_prefers_foil": 1.0,
+            "original_first_char_ce": 3.3734131179594047
+          },
+          "forced_other": {
+            "n": 1,
+            "paired_margin": -2.384185791015625e-05,
+            "both_preferred": 0.0,
+            "original_preferred": 0.0,
+            "edit_prefers_foil": 1.0,
+            "original_first_char_ce": 3.2514917645018926
+          }
+        },
+        "lexical": {
+          "top2": {
+            "n": 17,
+            "paired_margin": 9.897877188302928e-06,
+            "both_preferred": 0.0,
+            "original_preferred": 0.23529411764705882,
+            "edit_prefers_foil": 0.7647058823529411,
+            "original_first_char_ce": 3.2201507179806197
+          },
+          "forced_source": {
+            "n": 17,
+            "paired_margin": -0.002508550882339471,
+            "both_preferred": 0.0,
+            "original_preferred": 0.29411764705882354,
+            "edit_prefers_foil": 0.7058823529411765,
+            "original_first_char_ce": 3.1644796376091384
+          },
+          "forced_other": {
+            "n": 17,
+            "paired_margin": 3.0687626670323308e-06,
+            "both_preferred": 0.0,
+            "original_preferred": 0.29411764705882354,
+            "edit_prefers_foil": 0.7058823529411765,
+            "original_first_char_ce": 3.13896408534573
+          }
+        }
+      }
+    },
+    "accepted": {
+      "first": {
+        "metrics": {
+          "native": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top2": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "following": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 0.90625,
+            "irrelevant_stable_and_correct": 0.3880208333333333
+          },
+          "early": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5208333333333334
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4973958333333333
+          }
+        },
+        "route": {
+          "oracle_exact_equal_pairs": 0,
+          "oracle_max_kv_delta": 0.9265800714492798,
+          "top1_hit": 1.0,
+          "top2_hit": 1.0
+        },
+        "passes": {
+          "1501": {
+            "oracle_pass": true,
+            "top1": true,
+            "top2": true
+          },
+          "1517": {
+            "oracle_pass": true,
+            "top1": true,
+            "top2": true
+          },
+          "1531": {
+            "oracle_pass": true,
+            "top1": true,
+            "top2": true
+          }
+        }
+      },
+      "last": {
+        "metrics": {
+          "native": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 0.9934895833333334,
+            "both": 0.9921875,
+            "irrelevant_stable": 0.9921875,
+            "irrelevant_stable_and_correct": 0.9921875
+          },
+          "top2": {
+            "acc": 0.9947916666666666,
+            "both": 0.9921875,
+            "irrelevant_stable": 0.9921875,
+            "irrelevant_stable_and_correct": 0.9921875
+          },
+          "following": {
+            "acc": 0.5013020833333334,
+            "both": 0.0026041666666666665,
+            "irrelevant_stable": 0.90625,
+            "irrelevant_stable_and_correct": 0.4635416666666667
+          },
+          "early": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5026041666666666
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          }
+        },
+        "route": {
+          "oracle_exact_equal_pairs": 0,
+          "oracle_max_kv_delta": 6.92512321472168,
+          "top1_hit": 0.9908854166666666,
+          "top2_hit": 0.9921875
+        },
+        "passes": {
+          "1501": {
+            "oracle_pass": true,
+            "top1": true,
+            "top2": true
+          },
+          "1517": {
+            "oracle_pass": true,
+            "top1": true,
+            "top2": true
+          },
+          "1531": {
+            "oracle_pass": true,
+            "top1": true,
+            "top2": true
+          }
+        }
+      }
+    }
+  }
+}

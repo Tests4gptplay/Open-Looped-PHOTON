@@ -25,6 +25,8 @@ Across the 35 study cases, including any overlap, 35 had a measurable native V c
 
 The previous default decision stands; this experiment does not establish that distant evidence is useless.
 
+Follow-up: [force the source slot and test the accepted-write intervention](ORACLE_SLOT.md).
+
 ## Reproduce
 
 Use the repo's pinned Gutenberg edition files `alice.txt` and `oz.txt`, then run:
