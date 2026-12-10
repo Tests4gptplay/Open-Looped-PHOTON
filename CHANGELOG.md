@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Native-stream candidate readout
+
+- Added an opt-in read over committed RecGen KV with live-output, causal-cache and replay contracts. In a matched Alice/Oz book test the Top-2 adapter did not beat local readout consistently. [Results and promotion decision](docs/NATIVE_STREAM_READOUT.md). Default v0.8-B stays unchanged.
+
 ## 2026-12-10 — Cue binding and complementary evidence
 
 - Attached polarity cues to shape mentions and intersected candidate layout sets. The controlled sidecar passes the clean and conflict gates. A simple clause rule matched the trained relation scorer. [Results and remaining integration gate](docs/CUE_BINDING.md). No default-model changes.

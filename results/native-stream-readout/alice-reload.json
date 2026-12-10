@@ -1,0 +1,94 @@
+{
+  "contract": {
+    "future_leak": 0.0,
+    "greedy_replay_delta": 0.0,
+    "captured_vs_live_delta": 1.9073486328125e-06,
+    "cache_after_same_accepts_matches_native": true,
+    "adapter_logit_delta": 7.617497444152832,
+    "greedy_commit_trace": [
+      [
+        16,
+        16,
+        4,
+        1
+      ],
+      [
+        16,
+        16,
+        4,
+        2
+      ],
+      [
+        16,
+        16,
+        4,
+        3
+      ],
+      [
+        17,
+        17,
+        4,
+        0
+      ],
+      [
+        17,
+        17,
+        4,
+        1
+      ],
+      [
+        17,
+        17,
+        4,
+        2
+      ],
+      [
+        17,
+        17,
+        4,
+        3
+      ],
+      [
+        18,
+        18,
+        4,
+        0
+      ],
+      [
+        18,
+        18,
+        4,
+        1
+      ],
+      [
+        18,
+        18,
+        4,
+        2
+      ],
+      [
+        18,
+        18,
+        4,
+        3
+      ],
+      [
+        19,
+        19,
+        4,
+        0
+      ]
+    ],
+    "selected_value_delta": 2.4133453369140625,
+    "unselected_value_delta": 0.0,
+    "native_kv_bytes_per_group": 128,
+    "extra_persistent_kv_bytes": 0
+  },
+  "cpu_batch1_ms_per_char": {
+    "native": 5.292332775002251,
+    "local": 5.6366125625004315,
+    "dense": 5.366278175000616,
+    "top2": 5.513276887501206,
+    "shifted": 5.3306596374966375
+  }
+}

@@ -25,6 +25,8 @@ The controlled-sidecar gate specified at least 95% correct on clean single and c
 
 The remaining prototype gate is an opt-in native streaming integration followed by a matched natural-text A/B. Keep v0.8-B as baseline, audit commit-only writes and prefix/step parity, and compare equal-budget runs on held-out Alice and Oz. Keep the same causal inputs across arms; label any structured side information. Report per-seed character cross-entropy and cache/compute overhead. Include a null or shuffled retrieval control and inspect causal slot swaps. If the adapter cannot help under a fair test, record the negative result and keep it optional. This is a decision gate, not a promised quality gain or a claim about a general LLM.
 
+Follow-up: [native streaming integration and matched natural-text results](NATIVE_STREAM_READOUT.md).
+
 ## Reproduce
 
 ```bash
