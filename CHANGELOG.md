@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Natural write held fixed: routing and utility gate
+
+- Replayed and froze the previous readouts. Recalibrating the old gate turns off all contributions; utility gating is rarely useful and the reranker fails to improve held source selection. [Analysis, calibration and raw controls](docs/NATURAL_ROUTING_GUARD.md). Default unchanged.
+
 ## 2026-12-10 — Accepted-blend natural KV transfer
 
 - In unchanged natural prose, swapping only the true historical pair from the accepted-blend writer improves exact-source readout; learned selection and abstention remain insufficient on held controls. [Analysis, protocol and raw results](docs/NATURAL_BLEND_TRANSFER.md). Default unchanged.
