@@ -13,6 +13,7 @@ Checkpoint hashes and metrics may appear here; model and optimizer files never d
 | 16-update recovery checkpoint | 2,032 scored expansion tokens after the 20-step pilot; four-book held NLL 9.8345 | Independently reopened with optimizer step 36; 2,421,543,903 bytes; SHA-256 `1a8392fe37057f2e905503257c7a48d918e5c69fb7925d9f5124f997e7ac43fd`. Local only; no off-machine backup. |
 | 64-update recovery checkpoint | 8,128 scored expansion tokens after the pilot; held NLL 8.4408 on the same four books | Verified and used to resume training; SHA-256 `2f582ad6f185f9b4a662b8fe35812531773d4fa12b16c4087c18b3cc1c67761b`. Local only; no off-machine backup. |
 | 96-update recovery checkpoint | 12,192 scored expansion tokens; four-book held NLL 7.9296 | Reopened independently and optimizer cursor matched. SHA-256 `0f3e03fa80e50e67db0bedb19579068d9f40019b77b02db665b157c7e5915f7b`. No off-machine backup. |
+| 128-update recovery checkpoint | 16,256 scored expansion tokens; four-book held NLL 7.7844 | Digest and reload checked by the training runner; SHA-256 `62c6b9a9f0f8ad564f3c052e3150fbb8041d384fe1d1eada5a6f762d738aa0b2`. Local only. |
 | 1,024-update replay | Continuing with frozen ordering; target 130,048 scored expansion tokens | Qwen comparison pending; no claim of parity. |
 
 The first persistent replay stopped with 40 updates in the trace and no new
