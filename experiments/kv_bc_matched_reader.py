@@ -130,14 +130,15 @@ def training_pool(m, tr, seed, n):
     return train, sha.hexdigest()
 
 
-def fit(net, dataset, seed, smoke):
+def fit(net, dataset, seed, smoke, *, max_steps=STEPS, step_check=None):
     g = torch.Generator().manual_seed(seed+500333)
     opt = torch.optim.AdamW(net.parameters(),lr=.002)
     wts = torch.tensor([1.,1.,1.,1.,.2])
     sha = hashlib.sha256()
     trace=[]
     start = time.monotonic()
-    for j in range(6 if smoke else STEPS):
+    steps = 6 if smoke else max_steps
+    for j in range(steps):
         z = dataset[j % len(dataset)]
         ix = torch.randint(len(z[0]),(BATCH,),generator=g)
         sha.update(b''.join(i.to_bytes(4,'little') for i in ix.tolist()))
@@ -160,10 +161,12 @@ def fit(net, dataset, seed, smoke):
         loss.backward()
         torch.nn.utils.clip_grad_norm_(net.parameters(),3.,error_if_nonfinite=True)
         opt.step()
-        if j==0 or (j+1)%100==0 or j+1==(6 if smoke else STEPS):
+        if step_check is not None:
+            step_check(j+1,net)
+        if j==0 or (j+1)%100==0 or j+1==steps:
             trace.append([j+1, *[float(x.detach()) for x in (slot,select,value,absence,first)]])
             print(trace[-1],file=sys.stderr,flush=True)
-    return dict(steps=6 if smoke else STEPS,training_seconds=time.monotonic()-start,updates_sha=sha.hexdigest(),loss=trace)
+    return dict(steps=steps,training_seconds=time.monotonic()-start,updates_sha=sha.hexdigest(),loss=trace)
 
 
 @torch.no_grad()
