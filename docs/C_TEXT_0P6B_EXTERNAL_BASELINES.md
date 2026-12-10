@@ -42,3 +42,31 @@ The running scratch-trained Text C arm targets 130,048 new scored tokens.
 Matching parameter count does not match training maturity. Use the same
 harness for an actual OpenPHOTON checkpoint if the authors release one;
 keep Qwen results named as Qwen, never as an OpenPHOTON stand-in result.
+
+## Stage gate before a hierarchical Loop experiment
+
+1. Train **no Loop** first. The primary checkpoint is the official
+   [Qwen3-0.6B-Base revision](https://huggingface.co/Qwen/Qwen3-0.6B-Base/tree/da87bfb608c14b7cf20ba1ce41287e8de496c0cd).
+   Its tokenizer file and the pinned Text C file have different byte hashes,
+   but their encoded IDs were verified identical on all four original held-out
+   books (637,757 tokens total, no special tokens). Scoring position alignment
+   was unit-checked with a known-answer sequence. An engineering readiness
+   threshold, not an equivalence claim: on the fixed four-book probe, pooled
+   perplexity ratio (Text C / Base) at most 1.10, and at most 1.15 on at least
+   three books. A pass still needs confirmation on a separate untouched
+   holdout and a fixed free-generation probe. Report resource performance
+   separately. Do not define a win by adjusting the threshold after seeing
+   results.
+2. Only after that gate, lock the Loop design and evaluation: compare local,
+   chain, and nested feedback, varying placement, rounds, and feedback
+   strengths one at a time. Preserve causal scoring and do not let an
+   internal refinement append history. Keep a no-Loop control and compare
+   under both fixed token exposure and fixed measured compute.
+3. Train the selected Looped variant, using matched initialization and data
+   so training effects can be separated from extra inference passes.
+   Report actual updates, held metrics, and CPU/memory; a smoke pass is not
+   a quality gain.
+
+The upcoming exposure tier increases to 6,144 unique windows (780,288 scored
+tokens cumulative), preserving the first 1,024 windows and holdout exactly.
+This is a staged budget, not a promise of reaching the pretrained reference.
