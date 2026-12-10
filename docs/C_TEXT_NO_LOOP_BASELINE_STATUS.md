@@ -11,12 +11,19 @@ Checkpoint hashes and metrics may appear here; model and optimizer files never d
 | 256-update expanded corpus | 32,512 scored training tokens; four-book held NLL 7.5393 | Published raw measurements; this run did not retain weights. [Results](C_TEXT_CORPUS_SCALE_RESULTS.md). |
 | 384-update interrupted continuation | 48,768 scored training tokens; last observed four-book held NLL 7.3902 | Local checkpoint was validated before workspace restart but is not currently recoverable. [Incident and replay boundary](C_TEXT_0P6B_WORKSPACE_RECOVERY.md). |
 | 16-update recovery checkpoint | 2,032 scored expansion tokens after the 20-step pilot; four-book held NLL 9.8345 | Independently reopened with optimizer step 36; 2,421,543,903 bytes; SHA-256 `1a8392fe37057f2e905503257c7a48d918e5c69fb7925d9f5124f997e7ac43fd`. Local only; no off-machine backup. |
+| 64-update recovery checkpoint | 8,128 scored expansion tokens after the pilot; held NLL 8.4408 on the same four books | Verified and used to resume training; SHA-256 `2f582ad6f185f9b4a662b8fe35812531773d4fa12b16c4087c18b3cc1c67761b`. Local only; no off-machine backup. |
 | 1,024-update replay | Continuing with frozen ordering; target 130,048 scored expansion tokens | Qwen comparison pending; no claim of parity. |
 
 The first persistent replay stopped with 40 updates in the trace and no new
-weights; the underlying interruption cause is unverified. The restart seals every
-16 updates through update 64, then uses 64-update intervals. This changes
+weights; the underlying interruption cause is unverified. The restart reached
+and verified update 64. The next segment stopped with 88 updates in the trace;
+the execution connection was lost, and only update 64 was sealed. Resumed from
+that checkpoint and now seal every 16 updates throughout. This changes only
 checkpoint cadence, not the model, sample order, optimizer, or learning rate.
+
+The 6,144-update manifest has been regenerated and checked: the first 1,024
+training windows, source hashes, and all holdouts are identical. It is a
+prepared budget, not a claim that those updates have been trained.
 
 Update this page only at a verified meaningful checkpoint or comparison. Keep
 observed-but-unrecoverable milestones separate from the current live line.
