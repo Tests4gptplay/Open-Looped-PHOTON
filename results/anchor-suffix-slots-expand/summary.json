@@ -1,0 +1,411 @@
+{
+  "books": {
+    "carol": {
+      "prior": {
+        "address_pair": 1.0,
+        "exact_pair": 0.640625,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.17693233489990234,
+        "negative_unchanged": 1.0,
+        "first": 0.8619791666666666,
+        "letters": 0.7682291666666666,
+        "eos": 0.9401041666666666,
+        "eos_only_fail": 0.020833333333333332,
+        "letters_only_fail": 0.19270833333333334,
+        "both_fail": 0.0390625,
+        "premature": 0.1015625,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.8619791666666666
+        },
+        "letter_2": {
+          "n": 204,
+          "acc": 0.7647058668674207
+        },
+        "letter_3": {
+          "n": 69,
+          "acc": 0.4782608652460402
+        },
+        "letter_4": {
+          "n": 29,
+          "acc": 0.4827586330216506
+        }
+      },
+      "existing": {
+        "address_pair": 1.0,
+        "exact_pair": 0.78125,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.20383412142594656,
+        "negative_unchanged": 1.0,
+        "first": 0.9375,
+        "letters": 0.8776041666666666,
+        "eos": 0.984375,
+        "eos_only_fail": 0.0078125,
+        "letters_only_fail": 0.11458333333333333,
+        "both_fail": 0.0078125,
+        "premature": 0.0546875,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.9375
+        },
+        "letter_2": {
+          "n": 204,
+          "acc": 0.9117647123103049
+        },
+        "letter_3": {
+          "n": 69,
+          "acc": 0.8695651949315831
+        },
+        "letter_4": {
+          "n": 29,
+          "acc": 0.7241379413111456
+        }
+      },
+      "fixed-data-1501": {
+        "address_pair": 1.0,
+        "exact_pair": 0.8333333333333334,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.2151543895403544,
+        "negative_unchanged": 1.0,
+        "first": 0.9765625,
+        "letters": 0.9140625,
+        "eos": 0.9895833333333334,
+        "eos_only_fail": 0.005208333333333333,
+        "letters_only_fail": 0.08072916666666667,
+        "both_fail": 0.005208333333333333,
+        "premature": 0.041666666666666664,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.9765625
+        },
+        "letter_2": {
+          "n": 204,
+          "acc": 0.955882359661308
+        },
+        "letter_3": {
+          "n": 69,
+          "acc": 0.8550724551297616
+        },
+        "letter_4": {
+          "n": 29,
+          "acc": 0.7931034482758621
+        }
+      },
+      "1501": {
+        "address_pair": 1.0,
+        "exact_pair": 0.8385416666666666,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.21380634605884552,
+        "negative_unchanged": 1.0,
+        "first": 0.9713541666666666,
+        "letters": 0.9166666666666666,
+        "eos": 0.9895833333333334,
+        "eos_only_fail": 0.005208333333333333,
+        "letters_only_fail": 0.078125,
+        "both_fail": 0.005208333333333333,
+        "premature": 0.041666666666666664,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.9713541666666666
+        },
+        "letter_2": {
+          "n": 204,
+          "acc": 0.9460784299116508
+        },
+        "letter_3": {
+          "n": 69,
+          "acc": 0.8695651940677477
+        },
+        "letter_4": {
+          "n": 29,
+          "acc": 0.7931034482758621
+        }
+      },
+      "1517": {
+        "address_pair": 1.0,
+        "exact_pair": 0.8072916666666666,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.21214925746122995,
+        "negative_unchanged": 1.0,
+        "first": 0.9609375,
+        "letters": 0.9036458333333334,
+        "eos": 0.9921875,
+        "eos_only_fail": 0.005208333333333333,
+        "letters_only_fail": 0.09375,
+        "both_fail": 0.0026041666666666665,
+        "premature": 0.044270833333333336,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.9609375
+        },
+        "letter_2": {
+          "n": 204,
+          "acc": 0.9313725607067931
+        },
+        "letter_3": {
+          "n": 69,
+          "acc": 0.8695651940677477
+        },
+        "letter_4": {
+          "n": 29,
+          "acc": 0.7931034482758621
+        }
+      },
+      "1531": {
+        "address_pair": 1.0,
+        "exact_pair": 0.8229166666666666,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.21522321303685507,
+        "negative_unchanged": 1.0,
+        "first": 0.96875,
+        "letters": 0.9088541666666666,
+        "eos": 0.9895833333333334,
+        "eos_only_fail": 0.005208333333333333,
+        "letters_only_fail": 0.0859375,
+        "both_fail": 0.005208333333333333,
+        "premature": 0.046875,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.96875
+        },
+        "letter_2": {
+          "n": 204,
+          "acc": 0.9460784483189676
+        },
+        "letter_3": {
+          "n": 69,
+          "acc": 0.8840579623761384
+        },
+        "letter_4": {
+          "n": 29,
+          "acc": 0.8275862048412191
+        }
+      },
+      "expanded mean": {
+        "address_pair": 1.0,
+        "exact_pair": 0.8229166666666666,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.21372627218564352,
+        "negative_unchanged": 1.0,
+        "first": 0.9670138888888888,
+        "letters": 0.9097222222222222,
+        "eos": 0.990451388888889,
+        "eos_only_fail": 0.005208333333333333,
+        "letters_only_fail": 0.0859375,
+        "both_fail": 0.004340277777777778,
+        "premature": 0.044270833333333336
+      }
+    },
+    "anne": {
+      "prior": {
+        "address_pair": 1.0,
+        "exact_pair": 0.4635416666666667,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.13387809693813324,
+        "negative_unchanged": 1.0,
+        "first": 0.7630208333333334,
+        "letters": 0.609375,
+        "eos": 0.96875,
+        "eos_only_fail": 0.0026041666666666665,
+        "letters_only_fail": 0.3619791666666667,
+        "both_fail": 0.028645833333333332,
+        "premature": 0.16666666666666666,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.7630208333333334
+        },
+        "letter_2": {
+          "n": 228,
+          "acc": 0.6008771940281517
+        },
+        "letter_3": {
+          "n": 91,
+          "acc": 0.38461538494288267
+        },
+        "letter_4": {
+          "n": 38,
+          "acc": 0.3157894713313956
+        }
+      },
+      "existing": {
+        "address_pair": 1.0,
+        "exact_pair": 0.6458333333333334,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.17658980439106622,
+        "negative_unchanged": 1.0,
+        "first": 0.9166666666666666,
+        "letters": 0.7838541666666666,
+        "eos": 0.9947916666666666,
+        "eos_only_fail": 0.005208333333333333,
+        "letters_only_fail": 0.21614583333333334,
+        "both_fail": 0.0,
+        "premature": 0.1171875,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.9166666666666666
+        },
+        "letter_2": {
+          "n": 228,
+          "acc": 0.7938596381430041
+        },
+        "letter_3": {
+          "n": 91,
+          "acc": 0.8461538396038852
+        },
+        "letter_4": {
+          "n": 38,
+          "acc": 0.7105263283378199
+        }
+      },
+      "fixed-data-1501": {
+        "address_pair": 1.0,
+        "exact_pair": 0.7291666666666666,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.19898936649163565,
+        "negative_unchanged": 1.0,
+        "first": 0.9583333333333334,
+        "letters": 0.8411458333333334,
+        "eos": 1.0,
+        "eos_only_fail": 0.0,
+        "letters_only_fail": 0.15885416666666666,
+        "both_fail": 0.0,
+        "premature": 0.078125,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.9583333333333334
+        },
+        "letter_2": {
+          "n": 228,
+          "acc": 0.8377193039969394
+        },
+        "letter_3": {
+          "n": 91,
+          "acc": 0.9010988827590104
+        },
+        "letter_4": {
+          "n": 38,
+          "acc": 0.8157894736842105
+        }
+      },
+      "1501": {
+        "address_pair": 1.0,
+        "exact_pair": 0.7239583333333334,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.19729812443256378,
+        "negative_unchanged": 1.0,
+        "first": 0.9505208333333334,
+        "letters": 0.8359375,
+        "eos": 0.9973958333333334,
+        "eos_only_fail": 0.0026041666666666665,
+        "letters_only_fail": 0.1640625,
+        "both_fail": 0.0,
+        "premature": 0.078125,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.9505208333333334
+        },
+        "letter_2": {
+          "n": 228,
+          "acc": 0.8552631761944085
+        },
+        "letter_3": {
+          "n": 91,
+          "acc": 0.8681318484819852
+        },
+        "letter_4": {
+          "n": 38,
+          "acc": 0.7894736951903293
+        }
+      },
+      "1517": {
+        "address_pair": 1.0,
+        "exact_pair": 0.734375,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.19104392329851785,
+        "negative_unchanged": 1.0,
+        "first": 0.9583333333333334,
+        "letters": 0.8411458333333334,
+        "eos": 0.9947916666666666,
+        "eos_only_fail": 0.005208333333333333,
+        "letters_only_fail": 0.15885416666666666,
+        "both_fail": 0.0,
+        "premature": 0.0859375,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.9583333333333334
+        },
+        "letter_2": {
+          "n": 228,
+          "acc": 0.8421052438125276
+        },
+        "letter_3": {
+          "n": 91,
+          "acc": 0.9010988912739597
+        },
+        "letter_4": {
+          "n": 38,
+          "acc": 0.7368421178115042
+        }
+      },
+      "1531": {
+        "address_pair": 1.0,
+        "exact_pair": 0.734375,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.19172537326812744,
+        "negative_unchanged": 1.0,
+        "first": 0.9453125,
+        "letters": 0.8411458333333334,
+        "eos": 0.9947916666666666,
+        "eos_only_fail": 0.005208333333333333,
+        "letters_only_fail": 0.15885416666666666,
+        "both_fail": 0.0,
+        "premature": 0.08333333333333333,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.9453125
+        },
+        "letter_2": {
+          "n": 228,
+          "acc": 0.8684210317176685
+        },
+        "letter_3": {
+          "n": 91,
+          "acc": 0.9010988952039363
+        },
+        "letter_4": {
+          "n": 38,
+          "acc": 0.7631578853255824
+        }
+      },
+      "expanded mean": {
+        "address_pair": 1.0,
+        "exact_pair": 0.7309027777777778,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.19335580699973637,
+        "negative_unchanged": 1.0,
+        "first": 0.951388888888889,
+        "letters": 0.8394097222222222,
+        "eos": 0.9956597222222222,
+        "eos_only_fail": 0.004340277777777778,
+        "letters_only_fail": 0.16059027777777776,
+        "both_fail": 0.0,
+        "premature": 0.08246527777777778
+      }
+    }
+  },
+  "goal_met": true
+}

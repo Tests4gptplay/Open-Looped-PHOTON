@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Continued C literal-reader training
+
+- Fixed C writer, inverse architecture and parameters. Same-data continuation and expanded training reach the explicit-task paired gate; expansion does not uniformly beat more optimization on the same data. Added a separate [experimental C reader checkpoint and validation](docs/ANCHOR_SUFFIX_SLOTS_EXPAND.md), not a default change.
+
 ## 2026-12-10 — Named v0.8-C accepted-blend writer baseline
 
 - Added explicit C and matched B entry points over the unchanged large backbone. C is the existing accepted-blend writer only; readers remain separate, and normal generation still uses the existing default. [Baseline and acceptance checks](docs/V08_C_BASELINE.md).
