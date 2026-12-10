@@ -1,0 +1,15 @@
+{
+  "model_parameters": 604438528,
+  "refinements": 0,
+  "step": 20,
+  "compared_against": "results/c-text-cpu-scale-pilot/r0.json",
+  "checked_exact": [
+    "all 20 input hashes",
+    "all 20 losses",
+    "all 20 gradient norms",
+    "initial and final held-book losses"
+  ],
+  "new_checkpoint_sha256": "616dd3277855546a4ade0a76d5a0567bd6f9f541baacb36d413d78a15e2d992f",
+  "original_checkpoint_bytes_recovered": false,
+  "weights_published": false
+}
