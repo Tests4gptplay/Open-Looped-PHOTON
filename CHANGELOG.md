@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Accepted-blend natural KV transfer
+
+- In unchanged natural prose, swapping only the true historical pair from the accepted-blend writer improves exact-source readout; learned selection and abstention remain insufficient on held controls. [Analysis, protocol and raw results](docs/NATURAL_BLEND_TRANSFER.md). Default unchanged.
+
 ## 2026-12-10 — Isolate whole-value Top-2 write loss
 
 - With an explicit visible query, native write loses a boundary field in the exact two-slot record. Accepted-blend removes those collisions and yields 99.6% controlled full-value accuracy; no default or natural-language claim. [Protocol, counterfactual controls and raw runs](docs/FULL_VALUE_LOCALIZE.md).
