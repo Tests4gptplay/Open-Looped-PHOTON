@@ -19,3 +19,5 @@ python experiments/looped_photon_v08_c.py --arm B --prompt prompt.txt --new-char
 The explicit C entry point produces the same K/V and logits as the already tested experimental blend writer. The [runtime check](../results/v08-c/contract.json) verifies 81 identical backbone state tensors, four final-character branches, exact predict/accept replay, future-token causality, and immutability of all older slots. B produces identical K/V for two different accepted last tokens in those branch checks; C changes only the new slot. Short generation is a runtime smoke test, not evidence of high-quality language generation. [Controlled full-value localization](FULL_VALUE_LOCALIZE.md) and [natural true-slot transfer](NATURAL_BLEND_TRANSFER.md) supply the separate evidence for choosing this baseline. Neither establishes default promotion.
 
 [Continued literal-position readout training on C](ANCHOR_SUFFIX_SLOTS_EXPAND.md) is available as a separate research checkpoint; C itself still does not attach a reader.
+
+[The fixed-two-pass end-to-end B/C comparison](BC_FIXED_LOOP.md) did not establish a natural continuation winner. C remains a writer baseline, not the default.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — B versus C with two Loop passes fixed
+
+- Compare matched 43K B/C continuation on unseen natural prose and fully autonomous counterfactuals without the extra reader. Neither clears the natural superiority criterion; the prior C writer result is not an end-to-end win. [Reports, reloaded weights and timing](docs/BC_FIXED_LOOP.md).
+
 ## 2026-12-10 — Continued C literal-reader training
 
 - Fixed C writer, inverse architecture and parameters. Same-data continuation and expanded training reach the explicit-task paired gate; expansion does not uniformly beat more optimization on the same data. Added a separate [experimental C reader checkpoint and validation](docs/ANCHOR_SUFFIX_SLOTS_EXPAND.md), not a default change.

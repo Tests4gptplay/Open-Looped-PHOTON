@@ -1,0 +1,328 @@
+{
+  "stats": {
+    "war": {
+      "B": {
+        "post": {
+          "prose": {
+            "nll": 2.5160233974456787,
+            "first_accuracy": 0.30416666467984516,
+            "longest_prefix": 0.4333333373069763,
+            "exact_eight": 0.0
+          },
+          "remote": {
+            "first_true_nll": 2.331150849660238,
+            "paired_signal": -7.902582107514414e-06,
+            "first_changed": 0.0,
+            "first_both_exact": 0.0,
+            "both_suffix_exact": 0.0
+          },
+          "typed40": {
+            "exact": 0.03472222170482079,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": 1.2845628791779973e-05,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 1.0
+          },
+          "typed64": {
+            "exact": 0.0625,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": 9.126546956395032e-06,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 1.0
+          }
+        },
+        "initial": {
+          "prose": {
+            "nll": 2.603207588195801,
+            "first_accuracy": 0.28125,
+            "longest_prefix": 0.38749998807907104,
+            "exact_eight": 0.0
+          },
+          "remote": {
+            "first_true_nll": 2.3516104221343994,
+            "paired_signal": 3.178293582095648e-06,
+            "first_changed": 0.0,
+            "first_both_exact": 0.0,
+            "both_suffix_exact": 0.0
+          },
+          "typed40": {
+            "exact": 0.0,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": -2.063314059341792e-05,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 0.8125
+          },
+          "typed64": {
+            "exact": 0.0,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": -1.3997157111589331e-05,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 0.9166666865348816
+          }
+        }
+      },
+      "C": {
+        "post": {
+          "prose": {
+            "nll": 2.518197774887085,
+            "first_accuracy": 0.306249996026357,
+            "longest_prefix": 0.4312500059604645,
+            "exact_eight": 0.0
+          },
+          "remote": {
+            "first_true_nll": 2.3390466372172036,
+            "paired_signal": -4.5243753144556344e-05,
+            "first_changed": 0.0,
+            "first_both_exact": 0.0,
+            "both_suffix_exact": 0.0
+          },
+          "typed40": {
+            "exact": 0.034722222636143364,
+            "both_exact": 0.0,
+            "first_both": 0.0034722223257025084,
+            "paired_signal": -4.0630915009387536e-05,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 0.8506944378217062
+          },
+          "typed64": {
+            "exact": 0.0625,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": -3.1709671399463936e-05,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 0.9027777711550394
+          }
+        },
+        "initial": {
+          "prose": {
+            "nll": 2.603355884552002,
+            "first_accuracy": 0.28125,
+            "longest_prefix": 0.38749998807907104,
+            "exact_eight": 0.0
+          },
+          "remote": {
+            "first_true_nll": 2.3474409580230713,
+            "paired_signal": -1.559282281959895e-05,
+            "first_changed": 0.0,
+            "first_both_exact": 0.0,
+            "both_suffix_exact": 0.0
+          },
+          "typed40": {
+            "exact": 0.0,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": 0.0007707588374614716,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 0.75
+          },
+          "typed64": {
+            "exact": 0.0,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": 0.00029084086418151855,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 0.875
+          }
+        }
+      },
+      "prose_gain_C": {
+        "delta": -0.002174307995786261,
+        "interval95": [
+          -0.010998441589375343,
+          0.0065282865737875465
+        ]
+      },
+      "remote_signal_C_minus_B": {
+        "delta": -3.734117166863548e-05,
+        "interval95": [
+          -8.824022693766488e-05,
+          9.260761241118116e-06
+        ]
+      },
+      "typed40_signal_C_minus_B": {
+        "delta": -5.347654223442077e-05,
+        "interval95": [
+          -9.544980194833543e-05,
+          -1.2883295615514113e-05
+        ]
+      },
+      "typed64_signal_C_minus_B": {
+        "delta": -4.083621833059523e-05,
+        "interval95": [
+          -8.941317598025005e-05,
+          6.95470306608412e-06
+        ]
+      }
+    },
+    "kidnapped": {
+      "B": {
+        "post": {
+          "prose": {
+            "nll": 2.372417449951172,
+            "first_accuracy": 0.2874999940395355,
+            "longest_prefix": 0.3958333233992259,
+            "exact_eight": 0.0
+          },
+          "remote": {
+            "first_true_nll": 2.2736202081044516,
+            "paired_signal": 3.687768457893981e-05,
+            "first_changed": 0.0,
+            "first_both_exact": 0.0,
+            "both_suffix_exact": 0.0
+          },
+          "typed40": {
+            "exact": 0.052083333333333336,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": 8.493661501537039e-06,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 1.0
+          },
+          "typed64": {
+            "exact": 0.06597222263614337,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": 6.226201776371454e-06,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 1.0
+          }
+        },
+        "initial": {
+          "prose": {
+            "nll": 2.5148653984069824,
+            "first_accuracy": 0.2750000059604645,
+            "longest_prefix": 0.39375001192092896,
+            "exact_eight": 0.0
+          },
+          "remote": {
+            "first_true_nll": 2.412527084350586,
+            "paired_signal": 1.8447326510795392e-05,
+            "first_changed": 0.0,
+            "first_both_exact": 0.0,
+            "both_suffix_exact": 0.0
+          },
+          "typed40": {
+            "exact": 0.0,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": 2.6149054974666797e-05,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 0.75
+          },
+          "typed64": {
+            "exact": 0.0,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": 2.8500953703769483e-05,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 0.8645833134651184
+          }
+        }
+      },
+      "C": {
+        "post": {
+          "prose": {
+            "nll": 2.3691120942433677,
+            "first_accuracy": 0.3000000019868215,
+            "longest_prefix": 0.40625,
+            "exact_eight": 0.0
+          },
+          "remote": {
+            "first_true_nll": 2.2952887217203775,
+            "paired_signal": -1.7593305528862402e-05,
+            "first_changed": 0.0,
+            "first_both_exact": 0.0,
+            "both_suffix_exact": 0.0
+          },
+          "typed40": {
+            "exact": 0.0590277761220932,
+            "both_exact": 0.0,
+            "first_both": 0.0034722223257025084,
+            "paired_signal": -3.4369114776685215e-05,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 0.8472222288449606
+          },
+          "typed64": {
+            "exact": 0.052083333333333336,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": -5.226375490489469e-05,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 0.9097222089767456
+          }
+        },
+        "initial": {
+          "prose": {
+            "nll": 2.5132014751434326,
+            "first_accuracy": 0.2750000059604645,
+            "longest_prefix": 0.39375001192092896,
+            "exact_eight": 0.0
+          },
+          "remote": {
+            "first_true_nll": 2.405400514602661,
+            "paired_signal": 1.8922301023849286e-05,
+            "first_changed": 0.0,
+            "first_both_exact": 0.0,
+            "both_suffix_exact": 0.0
+          },
+          "typed40": {
+            "exact": 0.0,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": 0.0006623503868468106,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 0.71875
+          },
+          "typed64": {
+            "exact": 0.0,
+            "both_exact": 0.0,
+            "first_both": 0.0,
+            "paired_signal": 0.0005449255113489926,
+            "missing_first_stop": 0.0,
+            "decoy_did_not_change": 0.8020833134651184
+          }
+        }
+      },
+      "prose_gain_C": {
+        "delta": 0.0033054318589469016,
+        "interval95": [
+          -0.006307511838773858,
+          0.013925258256495026
+        ]
+      },
+      "remote_signal_C_minus_B": {
+        "delta": -5.447098778353797e-05,
+        "interval95": [
+          -0.00011711019194788403,
+          3.171981208854252e-06
+        ]
+      },
+      "typed40_signal_C_minus_B": {
+        "delta": -4.286277625295851e-05,
+        "interval95": [
+          -8.133674661318462e-05,
+          -3.865195645226372e-06
+        ]
+      },
+      "typed64_signal_C_minus_B": {
+        "delta": -5.8489955133861964e-05,
+        "interval95": [
+          -9.665389855702718e-05,
+          -2.136453986167908e-05
+        ]
+      }
+    }
+  },
+  "prose_winner": {
+    "B": false,
+    "C": false
+  },
+  "train_seconds_mean": {
+    "B": 105.1222439056666,
+    "C": 121.69842342166658
+  }
+}
