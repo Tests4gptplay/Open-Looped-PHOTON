@@ -9,3 +9,5 @@ Prior experiment: [zero-shot Top-2 transfer](TOP2_TRANSFER.md). The tests here a
 - Fixed candidate bar, not a release criterion: for each of the four held templates and each book/offset, means across the three seeds must reach **85% paired accuracy**, **85% true-slot-only flip with initial answer correct**, and **85% decoy-swap correct retention**. Per-cell mean activation must be **≤5%** for absent keys, unrelated requests, after-answer prefixes and ordinary held prose. Preserve **≥95%** symbolic paired accuracy on each book/offset. Failures stay visible; do not tune on these four test templates or promote a default based on this study.
 
 Implementation: [kv_top2_paraphrase.py](../experiments/kv_top2_paraphrase.py).
+
+Before full scoring, the smoke run found that concatenating templates with different lengths also concatenated different numbers of live KV slots. The corrected implementation batches one template/phase at a time with no padding or added slots, shares prefix captures without changing the stream, and reuses the exact same positive mini-batch schedule during intent and value training. No templates, seeds, thresholds or step counts changed.

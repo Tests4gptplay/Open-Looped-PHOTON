@@ -78,12 +78,21 @@ class Bridge(p.TargetedBridge):
 
 
 @torch.no_grad()
-def capture(m,x,forms=None,key=None,ans=None):
+def capture(m,x,forms=None,key=None,ans=None,cache=None):
     out=[];after=[]
     for i in torch.arange(len(x)).split(64):
-        z=x[i] if forms is None else torch.cat((x[i,:124],p.base.encode([
-            forms.format(key=p.base.VOCAB[j]) for j in key[i]])),1)
-        s=m.prefill(z)
+        z=x[i] if forms is None else p.base.encode([
+            forms.format(key=p.base.VOCAB[j]) for j in key[i]])
+        start=int(i[0])
+        if forms is None:
+            s=m.prefill(z)
+        else:
+            assert cache is not None
+            if start not in cache:
+                cache[start]=m.prefill(x[i,:124])
+            s=cache[start]
+            for j in z.split(1,1):
+                s=m.accept(s,m.predict(s),j)
         decision=m.predict(s)
         out.append(m.features(s,decision))
         if ans is not None:
@@ -103,6 +112,7 @@ def data(m,train,held,smoke):
     for phase,pos in p.PHASES.items():
         x,key,src,y=p.examples(tr,pos,997147,False)
         xx,kk,ss,yy=p.examples(te,pos,999331,True)
+        tr_cache, test_cache, first_test_cache = {}, {}, {}
         rc=torch.arange(len(x))
         tags=key_class(x[:,:124].reshape(len(x),31,4)[:,:,2 if pos==0 else 1])
         absent=~(tags[:,:,None]==torch.arange(1,5)).any(1)
@@ -113,16 +123,16 @@ def data(m,train,held,smoke):
             if i==0:
                 f,a=capture(m,x,ans=p.VAL[y])
             else:
-                f,a=capture(m,x,q,key,ans=p.VAL[y])
+                f,a=capture(m,x,q,key,ans=p.VAL[y],cache=tr_cache)
             yes.append((f,src,p.VAL[y],key_class(key)))
             neg.append(a)
-            nf,_=capture(m,x,q,absent_key)
+            nf,_=capture(m,x,q,absent_key,cache=tr_cache)
             missing.append((nf,key_class(absent_key)))
         for q in NEG_FIT:
-            neg.append(capture(m,x,q,key)[0])
+            neg.append(capture(m,x,q,key,cache=tr_cache)[0])
         tests[phase]={}
         for i,q in enumerate((*HELD,FIT[0],*FIT[1:3])):
-            f,a=capture(m,xx,q,kk,ans=p.VAL[yy])
+            f,a=capture(m,xx,q,kk,ans=p.VAL[yy],cache=test_cache)
             tests[phase][str(i)]=(f,a,ss,p.VAL[yy],key_class(kk))
         nn=len(te)
         orig=xx[:nn].reshape(nn,32,4); dec=xx[2*nn:].reshape(nn,32,4)
@@ -131,11 +141,10 @@ def data(m,train,held,smoke):
         ttag=key_class(xx[:nn,:124].reshape(nn,31,4)[:,:,2 if pos==0 else 1])
         choose=(~(ttag[:,:,None]==torch.arange(1,5)).any(1)).long().argmax(1)
         guards[phase]={"decoy":edit.long().argmax(1),
-            "absent":[capture(m,xx[:nn],q,p.KEYS[choose])[0] for q in HELD],
-            "non_retrieval":[capture(m,xx[:nn],q,kk[:nn])[0] for q in NEG_HELD]}
+            "absent":[capture(m,xx[:nn],q,p.KEYS[choose],cache=first_test_cache)[0] for q in HELD],
+            "non_retrieval":[capture(m,xx[:nn],q,kk[:nn],cache=first_test_cache)[0] for q in NEG_HELD]}
         print(phase,"features captured",file=sys.stderr,flush=True)
-    combine=lambda a:(p.cat([z[0] for z in a]),*[torch.cat(v) for v in list(zip(*a))[1:]])
-    return combine(yes),combine(missing),p.cat(neg),tests,guards,real,pe[:,128]
+    return yes,missing,neg,tests,guards,real,pe[:,128]
 
 
 def batch(n,count,rng):
@@ -148,16 +157,22 @@ def intent(net,yes,miss,neg,seed,steps):
         mod.requires_grad_(True)
     opt=torch.optim.AdamW([a for a in net.parameters() if a.requires_grad],lr=.0025)
     rng=torch.Generator().manual_seed(seed+1103)
+    extras=torch.Generator().manual_seed(seed+1109)
     trace=[]
     for j in range(steps):
-        i=batch(len(yes[2]),64,rng); k=batch(len(miss[1]),32,rng); n=batch(len(neg[0]),64,rng)
-        _,qi,_=net.components(*p.idx(yes[0],i))
-        _,qm,_=net.components(*p.idx(miss[0],k))
-        _,qn,_=net.components(*p.idx(neg,n))
-        loss=F.cross_entropy(qi,yes[3][i])+.5*F.cross_entropy(qm,miss[1][k])+F.cross_entropy(qn,torch.zeros(len(n),dtype=torch.long))
+        pos=choose(yes,rng); remote=choose(miss,extras); no=choose(neg,extras)
+        i=batch(len(pos[2]),64,rng); k=batch(len(remote[1]),32,extras); n=batch(len(no[0]),64,extras)
+        _,qi,_=net.components(*p.idx(pos[0],i))
+        _,qm,_=net.components(*p.idx(remote[0],k))
+        _,qn,_=net.components(*p.idx(no,n))
+        loss=F.cross_entropy(qi,pos[3][i])+.5*F.cross_entropy(qm,remote[1][k])+F.cross_entropy(qn,torch.zeros(len(n),dtype=torch.long))
         update(net,opt,loss)
         if (j+1)%100==0 or j+1==steps: trace.append(float(loss.detach()))
     return trace
+
+
+def choose(groups,rng):
+    return groups[int(torch.randint(len(groups),(1,),generator=rng))]
 
 
 def update(net,opt,loss):
@@ -174,13 +189,14 @@ def values(net,yes,seed,steps):
     rng=torch.Generator().manual_seed(seed+1103)
     trace=[]
     for j in range(steps):
-        i=batch(len(yes[2]),64,rng)
-        f=p.idx(yes[0],i)
+        pos=choose(yes,rng)
+        i=batch(len(pos[2]),64,rng)
+        f=p.idx(pos[0],i)
         h,_,v,b,_=f
-        logits=net.logit(h,net.v(v[torch.arange(len(i)),yes[1][i]]),b)
+        logits=net.logit(h,net.v(v[torch.arange(len(i)),pos[1][i]]),b)
         z,_,gate=net(f);active=gate>0
-        loss=F.cross_entropy(logits,yes[2][i])
-        if active.any(): loss=.5*loss+.5*F.cross_entropy(z[active],yes[2][i][active])
+        loss=F.cross_entropy(logits,pos[2][i])
+        if active.any(): loss=.5*loss+.5*F.cross_entropy(z[active],pos[2][i][active])
         update(net,opt,loss)
         if (j+1)%100==0 or j+1==steps: trace.append(float(loss.detach()))
     return trace
@@ -276,7 +292,7 @@ def main(a):
             language=natural(m,tuned,subset,n)
     print(json.dumps(dict(book=a.book,base_sha256=sha,reader_sha256=p.weight_sha(a.reader),
                      code_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
-                     fit_rows=len(yes[2]),fit_templates=FIT,held_templates=HELD,frozen=before,
+                     fit_rows=sum(len(r[2]) for r in yes),fit_templates=FIT,held_templates=HELD,frozen=before,
                      natural=language if not a.smoke else None,runs=runs,smoke=a.smoke),indent=2,allow_nan=False))
 
 
