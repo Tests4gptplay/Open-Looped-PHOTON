@@ -1,0 +1,19 @@
+{
+  "status": "architecture_budget_only",
+  "unique_parameters": 604438528,
+  "params_by_part": {
+    "shared_embedding_and_logits": 155582464,
+    "enc1": 110116608,
+    "enc2": 110116608,
+    "dec2": 110116608,
+    "dec1": 110116608,
+    "two_chunkers_and_two_converters": 8388608,
+    "final_norm": 1024
+  },
+  "bf16_parameter_bytes": 1208877056,
+  "example_adamw_parameter_state_bytes": 9671016448,
+  "plan_enc2_bf16_kv_bytes_per_committed_group": 28672,
+  "plan_enc2_bf16_kv_bytes_per_input_token": 7168.0,
+  "meta_verified": true,
+  "actual_model_training": false
+}

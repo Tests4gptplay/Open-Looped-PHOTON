@@ -12,3 +12,5 @@ Our current research model has a 43,001-parameter character-level C writer, with
 
 The immediate C literal-recovery work is a prerequisite for one long-memory test, not a substitute for natural-language training. Move to the controlled comparison before treating a model-size increase as evidence of an architectural advantage.
 Our CPU replay fixture is archived with [its tensor-byte measurements](../results/c-literal-capacity/cache-profile.json). At 64, 256 and 512 model characters the pinned C stream held 4,096, 16,384 and 32,768 bytes of persistent growing K/V respectively (one 256-byte slot per four characters, float32). This is one native-path fixture, not an OpenPHOTON side-by-side; CPU timing was collected during experiment work and is descriptive only.
+
+The [text-only 0.6B target and required Loop/no-Loop arms](C_TEXT_0P6B_AND_LOOP_COMPARISON.md) supersede using a small character-level model for any external performance draft.
