@@ -90,10 +90,20 @@ def evaluate(data, manifest, model_dir, threads):
         scored_tokens=sum(x['scored_tokens'] for x in by_book.values()),mean_nll=value,
         perplexity=math.exp(value),by_book=by_book)
 
-def compare(teacher, student, manifest, update):
+def compare(teacher, student, manifest, update, reference_manifest=None):
     q=json.loads(teacher.read_text()); c=json.loads(student.read_text())
     assert q['format']=='text-c-qwen-base-v1' and q['model']==REPO and q['revision']==REVISION
-    assert c['refinements']==0 and q['manifest_sha256']==c['manifest_sha256']==sha(manifest)
+    assert c['refinements']==0 and c['manifest_sha256']==sha(manifest)
+    if q['manifest_sha256'] != c['manifest_sha256']:
+        if reference_manifest is None or sha(reference_manifest) != q['manifest_sha256']:
+            raise ValueError('supply the exact manifest used to score the reference')
+        old = json.loads(reference_manifest.read_text())
+        new = json.loads(manifest.read_text())
+        before, after = old.pop('training'), new.pop('training')
+        if old != new or len(after) <= len(before) or before != after[:len(before)]:
+            raise ValueError('student manifest must append only training windows to reuse reference scores')
+    elif reference_manifest is not None and sha(reference_manifest) != q['manifest_sha256']:
+        raise ValueError('supplied reference manifest does not match reference score')
     held=json.loads(manifest.read_text())['held']
     updates=c['evaluations'][str(update)]
     assert set(q['by_book'])==set(held)==set(updates['by_book'])
@@ -115,7 +125,7 @@ def compare(teacher, student, manifest, update):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('mode',choices=['test','evaluate','compare'])
-    for name in ['data','manifest','model-dir','out','reference','student']:
+    for name in ['data','manifest','model-dir','out','reference','student','reference-manifest']:
         p.add_argument('--'+name,type=Path)
     p.add_argument('--threads',type=int,default=8)
     p.add_argument('--update',type=int,default=1024)
@@ -126,7 +136,7 @@ if __name__=='__main__':
         fields=(a.data,a.manifest,a.model_dir,a.out) if a.mode=='evaluate' else (a.reference,a.student,a.manifest,a.out)
         if not all(fields):
             p.error('missing input or output path')
-        doc=evaluate(a.data,a.manifest,a.model_dir,a.threads) if a.mode=='evaluate' else compare(a.reference,a.student,a.manifest,a.update)
+        doc=evaluate(a.data,a.manifest,a.model_dir,a.threads) if a.mode=='evaluate' else compare(a.reference,a.student,a.manifest,a.update,a.reference_manifest)
         tmp=a.out.with_suffix('.partial')
         tmp.write_text(json.dumps(doc,indent=2,allow_nan=False)+'\n')
         tmp.replace(a.out)
