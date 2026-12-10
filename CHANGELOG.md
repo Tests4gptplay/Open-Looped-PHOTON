@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Targeted Top-2 failure record
+
+- Targeted ranking and counterfactual readouts worked in the controlled task, but a soft retrieval gate often fired when the query key was absent. Preserved [all seeds, failure cases and diagnostics](docs/TARGETED_TOP2.md); no CLI promotion.
+
 ## 2026-12-10 — Accepted-blend natural-text promotion test
 
 - Matched the native and repaired writer fine-tunes on Alice/Oz; the candidate does not clear the default-promotion gate. [Preregistered decision, measurements and raw runs](docs/ACCEPT_BLEND_PROMOTION.md).

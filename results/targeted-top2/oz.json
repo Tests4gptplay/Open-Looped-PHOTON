@@ -1,0 +1,273 @@
+{
+  "book": "oz",
+  "base_sha256": "da91984e8f696200a8a26cd56b9c45ad9fe610d8c4f2535c7b9be4437eea872e",
+  "prior_sha256": "6e73b76d652f9e890611d8d4b5576d6b830960c38d02a9785d44e9a6604a489f",
+  "torch_version": "2.10.0+cpu",
+  "smoke": false,
+  "runs": [
+    {
+      "seed": 1501,
+      "trace": [
+        {
+          "step": 100,
+          "loss": 2.7133312225341797,
+          "rank": 0.8731896877288818,
+          "gate": 0.6987025141716003
+        },
+        {
+          "step": 200,
+          "loss": 1.8340919017791748,
+          "rank": 0.5130334496498108,
+          "gate": 0.573915958404541
+        },
+        {
+          "step": 250,
+          "loss": 1.9139914512634277,
+          "rank": 0.5507902503013611,
+          "gate": 0.513982355594635
+        },
+        {
+          "step": 300,
+          "loss": 1.560060739517212,
+          "rank": 0.46498432755470276,
+          "gate": 0.41023847460746765
+        },
+        {
+          "step": 400,
+          "loss": 1.2215065956115723,
+          "rank": 0.33808615803718567,
+          "gate": 0.35293352603912354
+        },
+        {
+          "step": 450,
+          "loss": 1.0703216791152954,
+          "rank": 0.18077613413333893,
+          "gate": 0.44887396693229675
+        }
+      ],
+      "phase": {
+        "first": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 0.9375,
+          "single": 0.96875,
+          "gate_activation": 1.0,
+          "top2_hit": 0.99609375,
+          "active_and_hit": 0.99609375,
+          "target_only_pair": 0.9375,
+          "native_source_swap_accuracy": 0.1328125,
+          "unrelated_unchanged_correct": 0.953125,
+          "absent_activation": 0.3880208432674408,
+          "post_activation": 0.0
+        },
+        "last": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 0.8515625,
+          "single": 0.92578125,
+          "gate_activation": 0.98046875,
+          "top2_hit": 0.98828125,
+          "active_and_hit": 0.96875,
+          "target_only_pair": 0.8515625,
+          "native_source_swap_accuracy": 0.140625,
+          "unrelated_unchanged_correct": 0.9140625,
+          "absent_activation": 0.4505208432674408,
+          "post_activation": 0.0
+        }
+      },
+      "ordinary": {
+        "count": 256,
+        "activation": 0.0,
+        "base_ce": 2.4010512828826904,
+        "gated_ce": 2.4010512828826904,
+        "delta": 0.0
+      },
+      "contract": {
+        "replay_delta": 0.0,
+        "future_leak": 0.0,
+        "stale_rejected": true,
+        "old_slots_immutable": true,
+        "actual_logits_delta": 49.905372619628906,
+        "live_capture_delta": 0.0,
+        "active_rows": 4,
+        "generated_commits": 2
+      }
+    },
+    {
+      "seed": 1517,
+      "trace": [
+        {
+          "step": 100,
+          "loss": 2.6033294200897217,
+          "rank": 0.9751347899436951,
+          "gate": 0.6329036951065063
+        },
+        {
+          "step": 200,
+          "loss": 1.553520679473877,
+          "rank": 0.4907073974609375,
+          "gate": 0.41776567697525024
+        },
+        {
+          "step": 250,
+          "loss": 1.8987092971801758,
+          "rank": 0.4823451340198517,
+          "gate": 0.4821619987487793
+        },
+        {
+          "step": 300,
+          "loss": 1.560494303703308,
+          "rank": 0.3597671389579773,
+          "gate": 0.5210501551628113
+        },
+        {
+          "step": 400,
+          "loss": 1.8180745840072632,
+          "rank": 0.4976750612258911,
+          "gate": 0.5917432308197021
+        },
+        {
+          "step": 450,
+          "loss": 1.4123823642730713,
+          "rank": 0.39382320642471313,
+          "gate": 0.451196551322937
+        }
+      ],
+      "phase": {
+        "first": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 0.9296875,
+          "single": 0.96484375,
+          "gate_activation": 1.0,
+          "top2_hit": 0.99609375,
+          "active_and_hit": 0.99609375,
+          "target_only_pair": 0.9296875,
+          "native_source_swap_accuracy": 0.09375,
+          "unrelated_unchanged_correct": 0.9375,
+          "absent_activation": 0.3541666567325592,
+          "post_activation": 0.0
+        },
+        "last": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 0.578125,
+          "single": 0.78515625,
+          "gate_activation": 0.84375,
+          "top2_hit": 0.9921875,
+          "active_and_hit": 0.8359375,
+          "target_only_pair": 0.578125,
+          "native_source_swap_accuracy": 0.109375,
+          "unrelated_unchanged_correct": 0.7734375,
+          "absent_activation": 0.421875,
+          "post_activation": 0.0
+        }
+      },
+      "ordinary": {
+        "count": 256,
+        "activation": 0.0,
+        "base_ce": 2.4010512828826904,
+        "gated_ce": 2.4010512828826904,
+        "delta": 0.0
+      },
+      "contract": {
+        "replay_delta": 0.0,
+        "future_leak": 0.0,
+        "stale_rejected": true,
+        "old_slots_immutable": true,
+        "actual_logits_delta": 48.59563446044922,
+        "live_capture_delta": 0.0,
+        "active_rows": 4,
+        "generated_commits": 2
+      }
+    },
+    {
+      "seed": 1531,
+      "trace": [
+        {
+          "step": 100,
+          "loss": 2.7314462661743164,
+          "rank": 0.8288030624389648,
+          "gate": 0.7460808753967285
+        },
+        {
+          "step": 200,
+          "loss": 1.7385077476501465,
+          "rank": 0.5603528022766113,
+          "gate": 0.5277806520462036
+        },
+        {
+          "step": 250,
+          "loss": 2.200676918029785,
+          "rank": 0.5772649645805359,
+          "gate": 0.6172194480895996
+        },
+        {
+          "step": 300,
+          "loss": 1.8561947345733643,
+          "rank": 0.5166401863098145,
+          "gate": 0.4442468285560608
+        },
+        {
+          "step": 400,
+          "loss": 1.5576359033584595,
+          "rank": 0.4807356297969818,
+          "gate": 0.48449888825416565
+        },
+        {
+          "step": 450,
+          "loss": 1.3073160648345947,
+          "rank": 0.36790645122528076,
+          "gate": 0.3983401954174042
+        }
+      ],
+      "phase": {
+        "first": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 0.9453125,
+          "single": 0.97265625,
+          "gate_activation": 1.0,
+          "top2_hit": 0.99609375,
+          "active_and_hit": 0.99609375,
+          "target_only_pair": 0.9453125,
+          "native_source_swap_accuracy": 0.1171875,
+          "unrelated_unchanged_correct": 0.9453125,
+          "absent_activation": 0.4088541567325592,
+          "post_activation": 0.0
+        },
+        "last": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 0.8125,
+          "single": 0.90625,
+          "gate_activation": 0.98046875,
+          "top2_hit": 0.98828125,
+          "active_and_hit": 0.96875,
+          "target_only_pair": 0.8125,
+          "native_source_swap_accuracy": 0.140625,
+          "unrelated_unchanged_correct": 0.8671875,
+          "absent_activation": 0.4479166567325592,
+          "post_activation": 0.0
+        }
+      },
+      "ordinary": {
+        "count": 256,
+        "activation": 0.0,
+        "base_ce": 2.4010512828826904,
+        "gated_ce": 2.4010512828826904,
+        "delta": 0.0
+      },
+      "contract": {
+        "replay_delta": 0.0,
+        "future_leak": 0.0,
+        "stale_rejected": true,
+        "old_slots_immutable": true,
+        "actual_logits_delta": 49.83791732788086,
+        "live_capture_delta": 0.0,
+        "active_rows": 4,
+        "generated_commits": 2
+      }
+    }
+  ]
+}

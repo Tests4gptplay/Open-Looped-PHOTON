@@ -1,0 +1,177 @@
+{
+  "passed": false,
+  "books": {
+    "alice": {
+      "phases": {
+        "first": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 0.703125,
+          "single": 0.8515625,
+          "gate_activation": 0.9153645833333334,
+          "top2_hit": 0.96875,
+          "active_and_hit": 0.8854166666666666,
+          "target_only_pair": 0.703125,
+          "native_source_swap_accuracy": 0.1796875,
+          "unrelated_unchanged_correct": 0.8463541666666666,
+          "absent_activation": 0.3272569378217061,
+          "post_activation": 0.0
+        },
+        "last": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 0.9348958333333334,
+          "single": 0.9674479166666666,
+          "gate_activation": 0.9986979166666666,
+          "top2_hit": 0.9817708333333334,
+          "active_and_hit": 0.98046875,
+          "target_only_pair": 0.9348958333333334,
+          "native_source_swap_accuracy": 0.17447916666666666,
+          "unrelated_unchanged_correct": 0.9609375,
+          "absent_activation": 0.3975694477558136,
+          "post_activation": 0.0
+        }
+      },
+      "ordinary": {
+        "count": 256,
+        "activation": 0.0,
+        "base_ce": 2.4819862842559814,
+        "gated_ce": 2.4819862842559814,
+        "delta": 0.0
+      },
+      "gates": [
+        {
+          "seed": 1501,
+          "passed": false,
+          "checks": {
+            "paired": false,
+            "top2_hit": true,
+            "target_only_pair": false,
+            "unrelated_unchanged_correct": false,
+            "ordinary_gate": true,
+            "ordinary_ce": true,
+            "absent_gate": false,
+            "post_gate": true,
+            "live": true
+          }
+        },
+        {
+          "seed": 1517,
+          "passed": false,
+          "checks": {
+            "paired": false,
+            "top2_hit": true,
+            "target_only_pair": false,
+            "unrelated_unchanged_correct": false,
+            "ordinary_gate": true,
+            "ordinary_ce": true,
+            "absent_gate": false,
+            "post_gate": true,
+            "live": true
+          }
+        },
+        {
+          "seed": 1531,
+          "passed": false,
+          "checks": {
+            "paired": false,
+            "top2_hit": true,
+            "target_only_pair": false,
+            "unrelated_unchanged_correct": false,
+            "ordinary_gate": true,
+            "ordinary_ce": true,
+            "absent_gate": false,
+            "post_gate": true,
+            "live": true
+          }
+        }
+      ]
+    },
+    "oz": {
+      "phases": {
+        "first": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 0.9375,
+          "single": 0.96875,
+          "gate_activation": 1.0,
+          "top2_hit": 0.99609375,
+          "active_and_hit": 0.99609375,
+          "target_only_pair": 0.9375,
+          "native_source_swap_accuracy": 0.11458333333333333,
+          "unrelated_unchanged_correct": 0.9453125,
+          "absent_activation": 0.3836805522441864,
+          "post_activation": 0.0
+        },
+        "last": {
+          "count": 128,
+          "base_paired": 0.0,
+          "paired": 0.7473958333333334,
+          "single": 0.8723958333333334,
+          "gate_activation": 0.9348958333333334,
+          "top2_hit": 0.9895833333333334,
+          "active_and_hit": 0.9244791666666666,
+          "target_only_pair": 0.7473958333333334,
+          "native_source_swap_accuracy": 0.13020833333333334,
+          "unrelated_unchanged_correct": 0.8515625,
+          "absent_activation": 0.4401041666666667,
+          "post_activation": 0.0
+        }
+      },
+      "ordinary": {
+        "count": 256,
+        "activation": 0.0,
+        "base_ce": 2.4010512828826904,
+        "gated_ce": 2.4010512828826904,
+        "delta": 0.0
+      },
+      "gates": [
+        {
+          "seed": 1501,
+          "passed": false,
+          "checks": {
+            "paired": false,
+            "top2_hit": true,
+            "target_only_pair": true,
+            "unrelated_unchanged_correct": false,
+            "ordinary_gate": true,
+            "ordinary_ce": true,
+            "absent_gate": false,
+            "post_gate": true,
+            "live": true
+          }
+        },
+        {
+          "seed": 1517,
+          "passed": false,
+          "checks": {
+            "paired": false,
+            "top2_hit": true,
+            "target_only_pair": false,
+            "unrelated_unchanged_correct": false,
+            "ordinary_gate": true,
+            "ordinary_ce": true,
+            "absent_gate": false,
+            "post_gate": true,
+            "live": true
+          }
+        },
+        {
+          "seed": 1531,
+          "passed": false,
+          "checks": {
+            "paired": false,
+            "top2_hit": true,
+            "target_only_pair": false,
+            "unrelated_unchanged_correct": false,
+            "ordinary_gate": true,
+            "ordinary_ce": true,
+            "absent_gate": false,
+            "post_gate": true,
+            "live": true
+          }
+        }
+      ]
+    }
+  }
+}
