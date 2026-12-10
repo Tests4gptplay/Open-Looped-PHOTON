@@ -35,6 +35,8 @@ The 6,144-update manifest has been regenerated and checked: the first 1,024
 training windows, source hashes, and all holdouts are identical. It is a
 prepared budget, not a claim that those updates have been trained.
 
+| 1,536-update checkpoint | 195,072 scored expansion tokens; four-book held NLL **6.7279** and PPL ratio **23.99×** vs Qwen | Runner checksum and reopen passed. SHA-256 `662502d6f88cb7bc52645a9e417d6c7f2c41e84177288e279406122ea5ff6c97`; workspace only. |
+
 ### Workspace availability update
 
 A later workspace attachment returned the older sealed update-176 checkpoint,
@@ -62,6 +64,12 @@ checkpoint has 130,048 scored expansion tokens plus the initial pilot, while
 the reference is pretrained. The independent readiness set remains untouched.
 The 6,144-update continuation retains the first 1,024 windows and identical
 holdouts; Loop training has not started.
+
+An [update-1,536 follow-up](../results/c-text-corpus-scale/qwen3-0p6b-base-vs-r0-update1536.json)
+on the same 64 windows lowered the Text C NLL by 0.2377 and the PPL ratio
+from 30.43× to 23.99×. All four books still exceed the readiness threshold.
+The original Qwen window scores were reused only after verifying the complete
+append-only manifest relationship and exact holdout identity.
 
 Manifest reproduction: run `experiments/c_text_corpus_scale.py freeze` with
 the frozen source records and `--steps 1024` (the default 16 windows per book).
