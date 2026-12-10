@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Natural readout vs width controls
+
+- Forced exact and foil slots on a natural lexical panel, then compared two v0.8-B widths under matched training data. Wider improves held character prediction, but neither study establishes useful distant-memory readout. [Protocol, interpretation, and raw runs](docs/NATURAL_SLOT_CAPACITY.md). Default unchanged.
+
 ## 2026-12-10 — Top-2 paraphrase adaptation
 
 - Isolated query recognition from value readout. Training the readout restores exact-source pairs on held English requests, but early-key wording is still unreliable and the candidate misses the preset gate. [Protocol, analysis, and raw runs](docs/TOP2_PARAPHRASE.md). No default or checkpoint change.
