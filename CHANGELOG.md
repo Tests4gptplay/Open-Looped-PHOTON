@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Ordered negation and factorized polarity
+
+- Measured a weak direct sequence baseline, then factored affirmation scope from lexical identity. Held-combination accuracy improved, but template transfer and complementary-cue retrieval did not pass. [Both protocols and results](docs/ORDERED_NEGATION.md). No default-model changes.
+
 ## 2026-12-10 — Grounded aliases and paraphrases
 
 - A trained two-attribute decoder recovered all candidate layouts across held-out description templates and attribute combinations. Single-attribute controls confused contradictions; a matched negation probe exposed the bag-of-words limit. [Protocol and results](docs/GROUNDED_ALIASES.md). No default-model changes.

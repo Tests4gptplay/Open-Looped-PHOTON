@@ -1,0 +1,393 @@
+{
+  "base_sha256": "4c2db4d10667370d4efdcdfeec78232fecdf0d0e63c37693c144bd0093ecb9ca",
+  "training_rows": 288,
+  "runs": [
+    {
+      "seed": 1501,
+      "parser": {
+        "core": {
+          "rows": 144,
+          "joint": 0.75,
+          "both": 0.75,
+          "affirmed_first": 1.0,
+          "affirmed_last": 0.5,
+          "held_combinations": 0.75
+        },
+        "postposed": {
+          "rows": 72,
+          "joint": 0.5,
+          "both": 0.5,
+          "affirmed_first": 1.0,
+          "affirmed_last": 0.0,
+          "held_combinations": 0.5
+        },
+        "fresh": {
+          "rows": 72,
+          "joint": 0.5,
+          "both": 0.5,
+          "affirmed_first": 1.0,
+          "affirmed_last": 0.0,
+          "held_combinations": 0.5
+        },
+        "fresh_postposed": {
+          "rows": 72,
+          "joint": 1.0,
+          "both": 1.0,
+          "affirmed_first": 1.0,
+          "affirmed_last": 1.0,
+          "held_combinations": 1.0
+        }
+      },
+      "cases": {
+        "single": {
+          "queries": 512,
+          "accepted": 128,
+          "correct": 128,
+          "wrong": 0,
+          "opposite": 0,
+          "right_slot": 128,
+          "exact_candidate_set": 128,
+          "candidate_counts": [
+            384,
+            128,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "complementary": {
+          "queries": 512,
+          "accepted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "opposite": 0,
+          "right_slot": 0,
+          "exact_candidate_set": 0,
+          "candidate_counts": [
+            512,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "conflict": {
+          "queries": 512,
+          "accepted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "opposite": 0,
+          "right_slot": 0,
+          "exact_candidate_set": 512,
+          "candidate_counts": [
+            512,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "missing_glossary": {
+          "queries": 512,
+          "accepted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "opposite": 0,
+          "right_slot": 0,
+          "exact_candidate_set": 512,
+          "candidate_counts": [
+            512,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "assertion_swap": {
+          "queries": 512,
+          "accepted": 128,
+          "correct": 0,
+          "wrong": 128,
+          "opposite": 128,
+          "right_slot": 0,
+          "exact_candidate_set": 128,
+          "candidate_counts": [
+            384,
+            128,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1517,
+      "parser": {
+        "core": {
+          "rows": 144,
+          "joint": 0.75,
+          "both": 0.75,
+          "affirmed_first": 1.0,
+          "affirmed_last": 0.5,
+          "held_combinations": 0.75
+        },
+        "postposed": {
+          "rows": 72,
+          "joint": 0.5,
+          "both": 0.5,
+          "affirmed_first": 1.0,
+          "affirmed_last": 0.0,
+          "held_combinations": 0.5
+        },
+        "fresh": {
+          "rows": 72,
+          "joint": 1.0,
+          "both": 1.0,
+          "affirmed_first": 1.0,
+          "affirmed_last": 1.0,
+          "held_combinations": 1.0
+        },
+        "fresh_postposed": {
+          "rows": 72,
+          "joint": 1.0,
+          "both": 1.0,
+          "affirmed_first": 1.0,
+          "affirmed_last": 1.0,
+          "held_combinations": 1.0
+        }
+      },
+      "cases": {
+        "single": {
+          "queries": 512,
+          "accepted": 128,
+          "correct": 128,
+          "wrong": 0,
+          "opposite": 0,
+          "right_slot": 128,
+          "exact_candidate_set": 128,
+          "candidate_counts": [
+            384,
+            128,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "complementary": {
+          "queries": 512,
+          "accepted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "opposite": 0,
+          "right_slot": 0,
+          "exact_candidate_set": 0,
+          "candidate_counts": [
+            512,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "conflict": {
+          "queries": 512,
+          "accepted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "opposite": 0,
+          "right_slot": 0,
+          "exact_candidate_set": 512,
+          "candidate_counts": [
+            512,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "missing_glossary": {
+          "queries": 512,
+          "accepted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "opposite": 0,
+          "right_slot": 0,
+          "exact_candidate_set": 512,
+          "candidate_counts": [
+            512,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "assertion_swap": {
+          "queries": 512,
+          "accepted": 128,
+          "correct": 0,
+          "wrong": 128,
+          "opposite": 128,
+          "right_slot": 0,
+          "exact_candidate_set": 128,
+          "candidate_counts": [
+            384,
+            128,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1531,
+      "parser": {
+        "core": {
+          "rows": 144,
+          "joint": 0.75,
+          "both": 0.75,
+          "affirmed_first": 1.0,
+          "affirmed_last": 0.5,
+          "held_combinations": 0.75
+        },
+        "postposed": {
+          "rows": 72,
+          "joint": 0.5,
+          "both": 0.5,
+          "affirmed_first": 1.0,
+          "affirmed_last": 0.0,
+          "held_combinations": 0.5
+        },
+        "fresh": {
+          "rows": 72,
+          "joint": 0.5,
+          "both": 0.5,
+          "affirmed_first": 1.0,
+          "affirmed_last": 0.0,
+          "held_combinations": 0.5
+        },
+        "fresh_postposed": {
+          "rows": 72,
+          "joint": 1.0,
+          "both": 1.0,
+          "affirmed_first": 1.0,
+          "affirmed_last": 1.0,
+          "held_combinations": 1.0
+        }
+      },
+      "cases": {
+        "single": {
+          "queries": 512,
+          "accepted": 128,
+          "correct": 128,
+          "wrong": 0,
+          "opposite": 0,
+          "right_slot": 128,
+          "exact_candidate_set": 128,
+          "candidate_counts": [
+            384,
+            128,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "complementary": {
+          "queries": 512,
+          "accepted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "opposite": 0,
+          "right_slot": 0,
+          "exact_candidate_set": 0,
+          "candidate_counts": [
+            512,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "conflict": {
+          "queries": 512,
+          "accepted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "opposite": 0,
+          "right_slot": 0,
+          "exact_candidate_set": 512,
+          "candidate_counts": [
+            512,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "missing_glossary": {
+          "queries": 512,
+          "accepted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "opposite": 0,
+          "right_slot": 0,
+          "exact_candidate_set": 512,
+          "candidate_counts": [
+            512,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "assertion_swap": {
+          "queries": 512,
+          "accepted": 128,
+          "correct": 0,
+          "wrong": 128,
+          "opposite": 128,
+          "right_slot": 0,
+          "exact_candidate_set": 128,
+          "candidate_counts": [
+            384,
+            128,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Follow-up: separate mention polarity from identity
+
+The locked ordered-negation run completed before this follow-up was designed. The GRU sometimes separated identical-bag pairs, but missed all held-out material/affirmed-shape combinations, while an oracle reader remained correct. This makes lexical identity and polarity disentanglement worth testing, not a retrospective success criterion.
+
+Train a new small GRU on exactly the same 288 rows and three seeds. Use known material/shape vocabulary to mark mention positions, replacing every specific material with one marker and every specific shape with one marker in the GRU's input. Predict the position of the affirmed shape; the training target is derived from the same attribute labels. Decode the identity from the original token at that position and use the known vocabulary for the material. No test templates, held-out pairs, answer labels, or schema labels become training inputs.
+
+Keep the locked test and end-to-end cases unchanged, including postposed negation. Add two entirely fresh template sets, with two balanced affirmative-first/last templates each, to check whether any improvement survives outside the test used to diagnose the first attempt. One fresh set uses familiar scope cue positions; the other places the rejection after its shape. This remains controlled wording, not open-language negation. Only the sidecar encoder changes; the two readers are unchanged and frozen.

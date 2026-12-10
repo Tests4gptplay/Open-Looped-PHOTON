@@ -30,6 +30,8 @@ Uniqueness is about evidence consistency, not evidence truth. The corrupted glos
 
 This is compositional grounding in a predefined two-attribute ontology, not language-model comprehension, unfamiliar-vocabulary induction, or open-ended paraphrase matching. The symbolic intersection search still supplies the known six-layout hypothesis space. A separate parser-only control swaps “not a ring; it is a disc” and “not a disc; it is a ring.” Their bag-of-words vectors are identical; each pair therefore puts an upper limit of 50% on that architecture. Use a small order-aware encoder next, then check whether it respects negation and correction without merging near matches.
 
+Follow-up: [test an order-aware and a factorized polarity parser](ORDERED_NEGATION.md).
+
 ## Reproduce
 
 ```bash
