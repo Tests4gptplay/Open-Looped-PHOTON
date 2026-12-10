@@ -80,6 +80,8 @@ B 还可以用 `--recgen-write accepted-blend --recgen-reader PATH` 启用可选
 
 [可选的自然词前缀预测](docs/NATURAL_PREFIX_ADDRESS.md) 已通过留出对照：用当前已看到的词前缀定位两个历史槽。它不改变默认生成，也不等于通用语义检索。
 
+[v0.8-C 写入基线](docs/V08_C_BASELINE.md)可显式运行：和 B 共用权重，只在收齐字符后重编码写入，不附加读头，也不改变默认。
+
 ## 许可证
 
 本库发布的自研代码和从头训练的模型权重采用 [Apache-2.0](LICENSE)。Open Looped-PHOTON 是独立研究项目，不是 Qwen 的发行版本，当前权重不包含 Qwen 权重。第三方依赖、引用论文和训练文本不由本库授权，适用各自的许可或使用条款。

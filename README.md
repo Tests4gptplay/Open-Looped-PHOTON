@@ -80,6 +80,8 @@ A matched width experiment compares 15,872- and 80,480-parameter full-alphabet T
 
 A [tested opt-in natural-prefix predictor](docs/NATURAL_PREFIX_ADDRESS.md) uses a visible unfinished word prefix to address two historical slots. It improves the qualifying cases without changing default generation; it is not general semantic retrieval.
 
+[v0.8-C is available as an explicit writer baseline](docs/V08_C_BASELINE.md): same weights as B, accepted-blend writes only, no extra reader or default change.
+
 ## License
 
 The original code and from-scratch checkpoints distributed in this repository are licensed under [Apache-2.0](LICENSE). Open Looped-PHOTON is an independent research project, not a Qwen release, and these checkpoints contain no Qwen weights. Third-party dependencies, referenced papers, and training texts are not licensed by this repository; their own terms apply.

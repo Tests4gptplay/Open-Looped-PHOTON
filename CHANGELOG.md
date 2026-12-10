@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Named v0.8-C accepted-blend writer baseline
+
+- Added explicit C and matched B entry points over the unchanged large backbone. C is the existing accepted-blend writer only; readers remain separate, and normal generation still uses the existing default. [Baseline and acceptance checks](docs/V08_C_BASELINE.md).
+
 ## 2026-12-10 — Blind prefix transfer and explicit cue-switch audit
 
 - Two unseen books retain next-character gains but miss the full-suffix transfer criterion. Explicit anchor switches locate both competing slots, but the unchanged readout does not pass paired whole-suffix accuracy. [Protocol, raw panels and no-promotion decision](docs/PREFIX_ANCHOR_RESULTS.md).

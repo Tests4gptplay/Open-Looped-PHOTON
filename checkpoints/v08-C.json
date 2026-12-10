@@ -1,0 +1,12 @@
+{
+  "name": "v0.8-C",
+  "role": "writer-only experimental baseline",
+  "default": false,
+  "base_params": 43001,
+  "weights": "natural-top2-width/natural-top2-16-1501.pt",
+  "weights_sha256": "78445346339fb1893acedf064dd8ecdeb4ad23d45f01c231af5a1932eba70244",
+  "load_extra_reader": false,
+  "writer": "accepted-blend",
+  "blend": 0.5,
+  "entrypoint": "experiments/looped_photon_v08_c.py"
+}

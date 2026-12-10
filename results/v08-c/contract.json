@@ -1,0 +1,26 @@
+{
+  "version": "v0.8-C",
+  "checkpoint_sha256": "78445346339fb1893acedf064dd8ecdeb4ad23d45f01c231af5a1932eba70244",
+  "params": 43001,
+  "shared_tensors": 81,
+  "identical_shared_tensors": true,
+  "final_edit_unchanged_kv": {
+    "B/15": true,
+    "C/15": false,
+    "B/31": true,
+    "C/31": false,
+    "B/63": true,
+    "C/63": false,
+    "B/127": true,
+    "C/127": false
+  },
+  "identical_to_prior_experimental_writer": [
+    15,
+    31,
+    63,
+    127
+  ],
+  "accepted_replay_exact": true,
+  "future_causal": true,
+  "older_slots_never_rewritten": true
+}
