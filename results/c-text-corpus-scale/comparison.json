@@ -1,0 +1,154 @@
+[
+  {
+    "updates": 0,
+    "matched_tokens": 0,
+    "no_loop_active_s": 0.0,
+    "loop_active_s": 0.0,
+    "loop_minus_no_loop_nll_change": 0.0,
+    "per_book_nll_change_difference": {
+      "1260": 0.0,
+      "74": 0.0,
+      "84": 0.0,
+      "98": 0.0
+    },
+    "paired_window_interval_conditional": [
+      0.0,
+      0.0
+    ],
+    "tentative_direction": 0,
+    "repeated_direction": false
+  },
+  {
+    "updates": 16,
+    "matched_tokens": 2032,
+    "no_loop_active_s": 73.68439779300024,
+    "loop_active_s": 89.78960169899801,
+    "loop_minus_no_loop_nll_change": 0.05562703311443329,
+    "per_book_nll_change_difference": {
+      "1260": 0.05283313989639282,
+      "74": 0.07514113187789917,
+      "84": 0.0352325439453125,
+      "98": 0.05930131673812866
+    },
+    "paired_window_interval_conditional": [
+      0.044937387108802795,
+      0.06743495166301727
+    ],
+    "tentative_direction": 1,
+    "repeated_direction": false
+  },
+  {
+    "updates": 32,
+    "matched_tokens": 4064,
+    "no_loop_active_s": 143.80261624300147,
+    "loop_active_s": 171.05910659399706,
+    "loop_minus_no_loop_nll_change": 0.022490769624710083,
+    "per_book_nll_change_difference": {
+      "1260": 0.0454903244972229,
+      "74": 0.07479339838027954,
+      "84": 0.016087830066680908,
+      "98": -0.04640847444534302
+    },
+    "paired_window_interval_conditional": [
+      -0.006421521306037903,
+      0.052215754985809326
+    ],
+    "tentative_direction": 0,
+    "repeated_direction": false
+  },
+  {
+    "updates": 64,
+    "matched_tokens": 8128,
+    "no_loop_active_s": 272.9419718120016,
+    "loop_active_s": 340.72983757999646,
+    "loop_minus_no_loop_nll_change": 0.05998492240905762,
+    "per_book_nll_change_difference": {
+      "1260": 0.162348210811615,
+      "74": 0.03762334585189819,
+      "84": 0.05650430917739868,
+      "98": -0.016536176204681396
+    },
+    "paired_window_interval_conditional": [
+      0.0007774978876113892,
+      0.12999790906906128
+    ],
+    "tentative_direction": 1,
+    "repeated_direction": false
+  },
+  {
+    "updates": 96,
+    "matched_tokens": 12192,
+    "no_loop_active_s": 407.7194503360006,
+    "loop_active_s": 515.2985308769894,
+    "loop_minus_no_loop_nll_change": 0.05576884001493454,
+    "per_book_nll_change_difference": {
+      "1260": 0.08929616212844849,
+      "74": 0.04846164584159851,
+      "84": 0.044845134019851685,
+      "98": 0.04047241806983948
+    },
+    "paired_window_interval_conditional": [
+      0.010960839688777924,
+      0.11441005766391754
+    ],
+    "tentative_direction": 1,
+    "repeated_direction": true
+  },
+  {
+    "updates": 128,
+    "matched_tokens": 16256,
+    "no_loop_active_s": 540.8348112779968,
+    "loop_active_s": 678.9107116369851,
+    "loop_minus_no_loop_nll_change": -0.019738756120204926,
+    "per_book_nll_change_difference": {
+      "1260": 0.03669145703315735,
+      "74": -0.03440749645233154,
+      "84": -0.04853326082229614,
+      "98": -0.032705724239349365
+    },
+    "paired_window_interval_conditional": [
+      -0.06269026547670364,
+      0.025127418339252472
+    ],
+    "tentative_direction": 0,
+    "repeated_direction": false
+  },
+  {
+    "updates": 192,
+    "matched_tokens": 24384,
+    "no_loop_active_s": 814.3165721279838,
+    "loop_active_s": 1024.7625608329836,
+    "loop_minus_no_loop_nll_change": -0.016229815781116486,
+    "per_book_nll_change_difference": {
+      "1260": -0.05717769265174866,
+      "74": 0.005951225757598877,
+      "84": -0.021334588527679443,
+      "98": 0.007641792297363281
+    },
+    "paired_window_interval_conditional": [
+      -0.043466225266456604,
+      0.01228708028793335
+    ],
+    "tentative_direction": 0,
+    "repeated_direction": false
+  },
+  {
+    "updates": 256,
+    "matched_tokens": 32512,
+    "no_loop_active_s": 1081.1199253719806,
+    "loop_active_s": 1356.110214454986,
+    "loop_minus_no_loop_nll_change": 0.0016126781702041626,
+    "per_book_nll_change_difference": {
+      "1260": 0.005721539258956909,
+      "74": 0.010314792394638062,
+      "84": -0.016921788454055786,
+      "98": 0.007336169481277466
+    },
+    "paired_window_interval_conditional": [
+      -0.007394231855869293,
+      0.011091567575931549
+    ],
+    "tentative_direction": 0,
+    "repeated_direction": false
+  }
+]
