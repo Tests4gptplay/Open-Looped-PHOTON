@@ -1,0 +1,442 @@
+[
+  {
+    "policy": "native",
+    "commits_after_prefill": 2,
+    "generated_commits": 4,
+    "tail_key_delta": 0.0,
+    "tail_value_delta": 0.0,
+    "old_slots_immutable": true,
+    "stale_rejected": true,
+    "predict_is_read_only": true,
+    "causal_prefix_delta": 0.0,
+    "replay_delta": 0.0,
+    "trace": [
+      [
+        3,
+        3,
+        4,
+        0
+      ],
+      [
+        3,
+        3,
+        4,
+        1
+      ],
+      [
+        3,
+        3,
+        4,
+        2
+      ],
+      [
+        3,
+        3,
+        4,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        0
+      ],
+      [
+        4,
+        4,
+        4,
+        1
+      ],
+      [
+        4,
+        4,
+        4,
+        2
+      ],
+      [
+        4,
+        4,
+        4,
+        3
+      ],
+      [
+        5,
+        5,
+        4,
+        0
+      ],
+      [
+        5,
+        5,
+        4,
+        1
+      ],
+      [
+        5,
+        5,
+        4,
+        2
+      ],
+      [
+        5,
+        5,
+        4,
+        3
+      ],
+      [
+        6,
+        6,
+        4,
+        0
+      ],
+      [
+        6,
+        6,
+        4,
+        1
+      ],
+      [
+        6,
+        6,
+        4,
+        2
+      ],
+      [
+        6,
+        6,
+        4,
+        3
+      ]
+    ]
+  },
+  {
+    "policy": "blend",
+    "commits_after_prefill": 2,
+    "generated_commits": 4,
+    "tail_key_delta": 0.2281849980354309,
+    "tail_value_delta": 0.1351015567779541,
+    "old_slots_immutable": true,
+    "stale_rejected": true,
+    "predict_is_read_only": true,
+    "causal_prefix_delta": 0.0,
+    "replay_delta": 0.0,
+    "trace": [
+      [
+        3,
+        3,
+        4,
+        0
+      ],
+      [
+        3,
+        3,
+        4,
+        1
+      ],
+      [
+        3,
+        3,
+        4,
+        2
+      ],
+      [
+        3,
+        3,
+        4,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        0
+      ],
+      [
+        4,
+        4,
+        4,
+        1
+      ],
+      [
+        4,
+        4,
+        4,
+        2
+      ],
+      [
+        4,
+        4,
+        4,
+        3
+      ],
+      [
+        5,
+        5,
+        4,
+        0
+      ],
+      [
+        5,
+        5,
+        4,
+        1
+      ],
+      [
+        5,
+        5,
+        4,
+        2
+      ],
+      [
+        5,
+        5,
+        4,
+        3
+      ],
+      [
+        6,
+        6,
+        4,
+        0
+      ],
+      [
+        6,
+        6,
+        4,
+        1
+      ],
+      [
+        6,
+        6,
+        4,
+        2
+      ],
+      [
+        6,
+        6,
+        4,
+        3
+      ]
+    ]
+  },
+  {
+    "policy": "tail",
+    "commits_after_prefill": 2,
+    "generated_commits": 4,
+    "tail_key_delta": 0.0,
+    "tail_value_delta": 6.910854339599609,
+    "old_slots_immutable": true,
+    "stale_rejected": true,
+    "predict_is_read_only": true,
+    "causal_prefix_delta": 0.0,
+    "replay_delta": 0.0,
+    "trace": [
+      [
+        3,
+        3,
+        4,
+        0
+      ],
+      [
+        3,
+        3,
+        4,
+        1
+      ],
+      [
+        3,
+        3,
+        4,
+        2
+      ],
+      [
+        3,
+        3,
+        4,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        0
+      ],
+      [
+        4,
+        4,
+        4,
+        1
+      ],
+      [
+        4,
+        4,
+        4,
+        2
+      ],
+      [
+        4,
+        4,
+        4,
+        3
+      ],
+      [
+        5,
+        5,
+        4,
+        0
+      ],
+      [
+        5,
+        5,
+        4,
+        1
+      ],
+      [
+        5,
+        5,
+        4,
+        2
+      ],
+      [
+        5,
+        5,
+        4,
+        3
+      ],
+      [
+        6,
+        6,
+        4,
+        0
+      ],
+      [
+        6,
+        6,
+        4,
+        1
+      ],
+      [
+        6,
+        6,
+        4,
+        2
+      ],
+      [
+        6,
+        6,
+        4,
+        3
+      ]
+    ]
+  },
+  {
+    "policy": "blend-tail",
+    "commits_after_prefill": 2,
+    "generated_commits": 4,
+    "tail_key_delta": 0.22896718978881836,
+    "tail_value_delta": 6.99594783782959,
+    "old_slots_immutable": true,
+    "stale_rejected": true,
+    "predict_is_read_only": true,
+    "causal_prefix_delta": 0.0,
+    "replay_delta": 0.0,
+    "trace": [
+      [
+        3,
+        3,
+        4,
+        0
+      ],
+      [
+        3,
+        3,
+        4,
+        1
+      ],
+      [
+        3,
+        3,
+        4,
+        2
+      ],
+      [
+        3,
+        3,
+        4,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        0
+      ],
+      [
+        4,
+        4,
+        4,
+        1
+      ],
+      [
+        4,
+        4,
+        4,
+        2
+      ],
+      [
+        4,
+        4,
+        4,
+        3
+      ],
+      [
+        5,
+        5,
+        4,
+        0
+      ],
+      [
+        5,
+        5,
+        4,
+        1
+      ],
+      [
+        5,
+        5,
+        4,
+        2
+      ],
+      [
+        5,
+        5,
+        4,
+        3
+      ],
+      [
+        6,
+        6,
+        4,
+        0
+      ],
+      [
+        6,
+        6,
+        4,
+        1
+      ],
+      [
+        6,
+        6,
+        4,
+        2
+      ],
+      [
+        6,
+        6,
+        4,
+        3
+      ]
+    ]
+  }
+]

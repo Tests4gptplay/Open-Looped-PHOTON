@@ -34,6 +34,8 @@ python -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==2
 python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --characters 48
 ```
 
+B チェックポイントでは `--recgen-write accepted-blend` を指定すると、最後の文字を含む受理済みブロック全体を再符号化する実験的な書き込み方式を使えます。既定の動作は変更していません。[比較実験と動作確認](docs/ACCEPT_WRITE_FACTORIZATION.md) は自然文の生成品質向上を示すものではありません。
+
 貪欲法で生成する場合は `--greedy` を指定します。[チェックポイント](checkpoints/)には、2冊それぞれの A/B 両条件について、事前に決めた最初のシードの重みを収録しています。データのハッシュ、再現手順、検証の範囲は [研究メモ](docs/RESEARCH.md) を参照してください。
 
 ## RecGen KV の修正候補（実験）

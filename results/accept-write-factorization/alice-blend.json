@@ -1,0 +1,336 @@
+{
+  "book": "alice",
+  "policy": "blend",
+  "train_pairs_per_phase": 256,
+  "test_pairs_per_phase": 128,
+  "outcomes": [
+    {
+      "phase": "first",
+      "runs": [
+        {
+          "seed": 1501,
+          "metrics": {
+            "native": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "oracle": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "top1": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 0.9921875,
+              "irrelevant_stable_and_correct": 0.9921875
+            },
+            "top2": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 0.9921875,
+              "irrelevant_stable_and_correct": 0.9921875
+            },
+            "following": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 0.90625,
+              "irrelevant_stable_and_correct": 0.4453125
+            },
+            "early": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4921875
+            },
+            "no_kv": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4921875
+            }
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 2.603559732437134,
+            "top1_hit": 1.0,
+            "top2_hit": 1.0
+          }
+        },
+        {
+          "seed": 1517,
+          "metrics": {
+            "native": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "oracle": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "top1": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "top2": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "following": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 0.90625,
+              "irrelevant_stable_and_correct": 0.453125
+            },
+            "early": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4765625
+            },
+            "no_kv": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4921875
+            }
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 2.603559732437134,
+            "top1_hit": 1.0,
+            "top2_hit": 1.0
+          }
+        },
+        {
+          "seed": 1531,
+          "metrics": {
+            "native": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "oracle": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "top1": {
+              "acc": 0.99609375,
+              "both": 0.9921875,
+              "irrelevant_stable": 0.9921875,
+              "irrelevant_stable_and_correct": 0.9921875
+            },
+            "top2": {
+              "acc": 0.9921875,
+              "both": 0.984375,
+              "irrelevant_stable": 0.984375,
+              "irrelevant_stable_and_correct": 0.984375
+            },
+            "following": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 0.90625,
+              "irrelevant_stable_and_correct": 0.4453125
+            },
+            "early": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5
+            },
+            "no_kv": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4921875
+            }
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 2.603559732437134,
+            "top1_hit": 0.99609375,
+            "top2_hit": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "phase": "last",
+      "runs": [
+        {
+          "seed": 1501,
+          "metrics": {
+            "native": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "oracle": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "top1": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "top2": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "following": {
+              "acc": 0.5,
+              "both": 0.0078125,
+              "irrelevant_stable": 0.90625,
+              "irrelevant_stable_and_correct": 0.484375
+            },
+            "early": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.46875
+            },
+            "no_kv": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            }
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 0.8824086785316467,
+            "top1_hit": 1.0,
+            "top2_hit": 1.0
+          }
+        },
+        {
+          "seed": 1517,
+          "metrics": {
+            "native": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "oracle": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "top1": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "top2": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "following": {
+              "acc": 0.50390625,
+              "both": 0.0078125,
+              "irrelevant_stable": 0.90625,
+              "irrelevant_stable_and_correct": 0.484375
+            },
+            "early": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.484375
+            },
+            "no_kv": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            }
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 0.8824086785316467,
+            "top1_hit": 1.0,
+            "top2_hit": 1.0
+          }
+        },
+        {
+          "seed": 1531,
+          "metrics": {
+            "native": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.5078125
+            },
+            "oracle": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "top1": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "top2": {
+              "acc": 1.0,
+              "both": 1.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 1.0
+            },
+            "following": {
+              "acc": 0.515625,
+              "both": 0.03125,
+              "irrelevant_stable": 0.90625,
+              "irrelevant_stable_and_correct": 0.4921875
+            },
+            "early": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4765625
+            },
+            "no_kv": {
+              "acc": 0.5,
+              "both": 0.0,
+              "irrelevant_stable": 1.0,
+              "irrelevant_stable_and_correct": 0.4921875
+            }
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 0.8824086785316467,
+            "top1_hit": 1.0,
+            "top2_hit": 1.0
+          }
+        }
+      ]
+    }
+  ]
+}

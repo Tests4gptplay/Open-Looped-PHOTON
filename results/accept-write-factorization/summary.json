@@ -1,0 +1,646 @@
+{
+  "native": {
+    "gate": false,
+    "books": {
+      "alice": {
+        "first": {
+          "oracle": {
+            "acc": 0.9830729166666666,
+            "both": 0.9661458333333334,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.9791666666666666
+          },
+          "top1": {
+            "acc": 0.7838541666666666,
+            "both": 0.5677083333333334,
+            "irrelevant_stable": 0.9375,
+            "irrelevant_stable_and_correct": 0.7552083333333334
+          },
+          "top2": {
+            "acc": 0.7760416666666666,
+            "both": 0.5520833333333334,
+            "irrelevant_stable": 0.921875,
+            "irrelevant_stable_and_correct": 0.7447916666666666
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4921875
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 2.8615918159484863,
+            "top1_hit": 0.5703125,
+            "top2_hit": 0.7213541666666666
+          },
+          "passes": [
+            false,
+            false,
+            false
+          ],
+          "old_exact_replay": true
+        },
+        "last": {
+          "oracle": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4557291666666667
+          },
+          "top1": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4557291666666667
+          },
+          "top2": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4557291666666667
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5026041666666666
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 128,
+            "oracle_max_kv_delta": 0.0,
+            "top1_hit": 0.7903645833333334,
+            "top2_hit": 0.9635416666666666
+          },
+          "passes": [
+            false,
+            false,
+            false
+          ],
+          "old_exact_replay": true
+        }
+      },
+      "oz": {
+        "first": {
+          "oracle": {
+            "acc": 0.90625,
+            "both": 0.8125,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.8776041666666666
+          },
+          "top1": {
+            "acc": 0.7890625,
+            "both": 0.578125,
+            "irrelevant_stable": 0.9348958333333334,
+            "irrelevant_stable_and_correct": 0.7291666666666666
+          },
+          "top2": {
+            "acc": 0.7708333333333334,
+            "both": 0.546875,
+            "irrelevant_stable": 0.8932291666666666,
+            "irrelevant_stable_and_correct": 0.6875
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 0.8075017333030701,
+            "top1_hit": 0.6666666666666666,
+            "top2_hit": 0.8033854166666666
+          },
+          "passes": [
+            false,
+            false,
+            false
+          ],
+          "old_exact_replay": true
+        },
+        "last": {
+          "oracle": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 0.9973958333333334,
+            "irrelevant_stable_and_correct": 0.4817708333333333
+          },
+          "top1": {
+            "acc": 0.5013020833333334,
+            "both": 0.0026041666666666665,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5
+          },
+          "top2": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4973958333333333
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5026041666666666
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 128,
+            "oracle_max_kv_delta": 0.0,
+            "top1_hit": 0.5885416666666666,
+            "top2_hit": 0.8268229166666666
+          },
+          "passes": [
+            false,
+            false,
+            false
+          ],
+          "old_exact_replay": true
+        }
+      }
+    }
+  },
+  "blend": {
+    "gate": true,
+    "books": {
+      "alice": {
+        "first": {
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 0.9986979166666666,
+            "both": 0.9973958333333334,
+            "irrelevant_stable": 0.9947916666666666,
+            "irrelevant_stable_and_correct": 0.9947916666666666
+          },
+          "top2": {
+            "acc": 0.9973958333333334,
+            "both": 0.9947916666666666,
+            "irrelevant_stable": 0.9921875,
+            "irrelevant_stable_and_correct": 0.9921875
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4921875
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 2.603559732437134,
+            "top1_hit": 0.9986979166666666,
+            "top2_hit": 1.0
+          },
+          "passes": [
+            true,
+            true,
+            true
+          ],
+          "old_exact_replay": null
+        },
+        "last": {
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top2": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5026041666666666
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 0.8824086785316467,
+            "top1_hit": 1.0,
+            "top2_hit": 1.0
+          },
+          "passes": [
+            true,
+            true,
+            true
+          ],
+          "old_exact_replay": null
+        }
+      },
+      "oz": {
+        "first": {
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 0.99609375,
+            "both": 0.9921875,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.9921875
+          },
+          "top2": {
+            "acc": 0.9973958333333334,
+            "both": 0.9947916666666666,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.9947916666666666
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 0.9110132455825806,
+            "top1_hit": 0.9921875,
+            "top2_hit": 1.0
+          },
+          "passes": [
+            true,
+            true,
+            true
+          ],
+          "old_exact_replay": null
+        },
+        "last": {
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top2": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4921875
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 0.40791743993759155,
+            "top1_hit": 0.9986979166666666,
+            "top2_hit": 1.0
+          },
+          "passes": [
+            true,
+            true,
+            true
+          ],
+          "old_exact_replay": null
+        }
+      }
+    }
+  },
+  "tail": {
+    "gate": false,
+    "books": {
+      "alice": {
+        "first": {
+          "oracle": {
+            "acc": 0.9674479166666666,
+            "both": 0.9348958333333334,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.9583333333333334
+          },
+          "top1": {
+            "acc": 0.9153645833333334,
+            "both": 0.8307291666666666,
+            "irrelevant_stable": 0.8984375,
+            "irrelevant_stable_and_correct": 0.8567708333333334
+          },
+          "top2": {
+            "acc": 0.8971354166666666,
+            "both": 0.7942708333333334,
+            "irrelevant_stable": 0.8463541666666666,
+            "irrelevant_stable_and_correct": 0.8072916666666666
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4921875
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 2.845979690551758,
+            "top1_hit": 0.8984375,
+            "top2_hit": 0.9908854166666666
+          },
+          "passes": [
+            false,
+            false,
+            false
+          ],
+          "old_exact_replay": null
+        },
+        "last": {
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 0.9518229166666666,
+            "both": 0.9036458333333334,
+            "irrelevant_stable": 0.9270833333333334,
+            "irrelevant_stable_and_correct": 0.9192708333333334
+          },
+          "top2": {
+            "acc": 0.9518229166666666,
+            "both": 0.9036458333333334,
+            "irrelevant_stable": 0.9270833333333334,
+            "irrelevant_stable_and_correct": 0.9192708333333334
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 6.765739917755127,
+            "top1_hit": 0.8854166666666666,
+            "top2_hit": 0.9973958333333334
+          },
+          "passes": [
+            false,
+            false,
+            false
+          ],
+          "old_exact_replay": null
+        }
+      },
+      "oz": {
+        "first": {
+          "oracle": {
+            "acc": 0.83203125,
+            "both": 0.6640625,
+            "irrelevant_stable": 0.9973958333333334,
+            "irrelevant_stable_and_correct": 0.828125
+          },
+          "top1": {
+            "acc": 0.78515625,
+            "both": 0.5703125,
+            "irrelevant_stable": 0.8984375,
+            "irrelevant_stable_and_correct": 0.7265625
+          },
+          "top2": {
+            "acc": 0.7760416666666666,
+            "both": 0.5520833333333334,
+            "irrelevant_stable": 0.8671875,
+            "irrelevant_stable_and_correct": 0.703125
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 0.9190459251403809,
+            "top1_hit": 0.8307291666666666,
+            "top2_hit": 1.0
+          },
+          "passes": [
+            false,
+            false,
+            false
+          ],
+          "old_exact_replay": null
+        },
+        "last": {
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 0.8958333333333334,
+            "both": 0.7916666666666666,
+            "irrelevant_stable": 0.8098958333333334,
+            "irrelevant_stable_and_correct": 0.7916666666666666
+          },
+          "top2": {
+            "acc": 0.8958333333333334,
+            "both": 0.7916666666666666,
+            "irrelevant_stable": 0.8020833333333334,
+            "irrelevant_stable_and_correct": 0.7838541666666666
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 6.910854339599609,
+            "top1_hit": 0.8098958333333334,
+            "top2_hit": 0.96875
+          },
+          "passes": [
+            false,
+            false,
+            false
+          ],
+          "old_exact_replay": null
+        }
+      }
+    }
+  },
+  "blend-tail": {
+    "gate": true,
+    "books": {
+      "alice": {
+        "first": {
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 0.9973958333333334,
+            "both": 0.9947916666666666,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top2": {
+            "acc": 0.9973958333333334,
+            "both": 0.9947916666666666,
+            "irrelevant_stable": 0.9947916666666666,
+            "irrelevant_stable_and_correct": 0.9947916666666666
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5026041666666666
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 2.5959548950195312,
+            "top1_hit": 0.9934895833333334,
+            "top2_hit": 1.0
+          },
+          "passes": [
+            true,
+            true,
+            true
+          ],
+          "old_exact_replay": true
+        },
+        "last": {
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top2": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 6.511536598205566,
+            "top1_hit": 1.0,
+            "top2_hit": 1.0
+          },
+          "passes": [
+            true,
+            true,
+            true
+          ],
+          "old_exact_replay": true
+        }
+      },
+      "oz": {
+        "first": {
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top2": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.4973958333333333
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 0.9265800714492798,
+            "top1_hit": 1.0,
+            "top2_hit": 1.0
+          },
+          "passes": [
+            true,
+            true,
+            true
+          ],
+          "old_exact_replay": true
+        },
+        "last": {
+          "oracle": {
+            "acc": 1.0,
+            "both": 1.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 1.0
+          },
+          "top1": {
+            "acc": 0.9934895833333334,
+            "both": 0.9921875,
+            "irrelevant_stable": 0.9921875,
+            "irrelevant_stable_and_correct": 0.9921875
+          },
+          "top2": {
+            "acc": 0.9947916666666666,
+            "both": 0.9921875,
+            "irrelevant_stable": 0.9921875,
+            "irrelevant_stable_and_correct": 0.9921875
+          },
+          "no_kv": {
+            "acc": 0.5,
+            "both": 0.0,
+            "irrelevant_stable": 1.0,
+            "irrelevant_stable_and_correct": 0.5078125
+          },
+          "route": {
+            "oracle_exact_equal_pairs": 0,
+            "oracle_max_kv_delta": 6.92512321472168,
+            "top1_hit": 0.9908854166666666,
+            "top2_hit": 0.9921875
+          },
+          "passes": [
+            true,
+            true,
+            true
+          ],
+          "old_exact_replay": true
+        }
+      }
+    }
+  }
+}

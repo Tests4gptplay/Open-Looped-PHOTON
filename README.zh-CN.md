@@ -34,6 +34,8 @@ python -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==2
 python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --characters 48
 ```
 
+B 检查点可使用 `--recgen-write accepted-blend`，在提交时重新编码已接受的整块字符，包括最后一个字符。默认行为不变；[消融实验和运行验证](docs/ACCEPT_WRITE_FACTORIZATION.md) 尚未证明自然文本生成质量有提升。
+
 加 `--greedy` 可使用贪心解码。[模型权重](checkpoints/)包含两本书 A/B 双臂的同一个预定种子。语料校验值、复跑与结果边界见[研究记录](docs/RESEARCH.md)。
 
 ## 实验性 RecGen KV 修复

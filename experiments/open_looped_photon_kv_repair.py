@@ -19,15 +19,19 @@ class AcceptedWrite(BoundaryBridge):
     """Record an observation only once the whole group is accepted."""
     write=False
     tail_scale=0.
+    reencode=True
 
     def accept(self,s,d,t):
         if not self.write or s.pending.size(1)+1 != self.group:
             return super().accept(s,d,t)
-        observed=torch.cat((s.pending,t),dim=1)
-        fine=self.core.fine_encoder(self.core.chunker1(self.embed(observed)))
-        # Keep the predicted channel and add the fully observed local evidence.
-        # Continue using the existing C2->F2 transaction and preserve local fine.
-        c=replace(d,bottleneck=(d.bottleneck+fine)*.5)
+        # Keep the native checks ahead of any optional re-encoding.
+        if d.source is not s or t.shape != (s.pending.size(0),1) or t.dtype != torch.long:
+            return super().accept(s,d,t)
+        c=d
+        if self.reencode:
+            observed=torch.cat((s.pending,t),dim=1)
+            fine=self.core.fine_encoder(self.core.chunker1(self.embed(observed)))
+            c=replace(d,bottleneck=(d.bottleneck+fine)*.5)
         out=super().accept(s,c,t)
         if self.tail_scale:
             # Same dtype, dimensions and slot count; preserve existing K and all
@@ -39,7 +43,7 @@ class AcceptedWrite(BoundaryBridge):
             feature=F.pad(feature,(oldv.size(1)*oldv.size(2)-emb.size(-1),0))
             value=(oldv+feature.reshape_as(oldv)).unsqueeze(2)
             out=replace(out,kv=KV(out.kv.k,torch.cat((out.kv.v[:,:,:-1,:],value),dim=2)))
-        return replace(out,fine=d.bottleneck[:,-1:])
+        return replace(out,fine=d.bottleneck[:,-1:]) if self.reencode else out
 
 
 class Reader(nn.Module):

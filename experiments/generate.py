@@ -20,6 +20,8 @@ def main():
     p.add_argument("--characters",type=int,default=48)
     p.add_argument("--seed",type=int,default=583811)
     p.add_argument("--greedy",action="store_true")
+    p.add_argument("--recgen-write",choices=("native","accepted-blend"),default="native",
+                   help="opt-in B-only accepted-block re-encoding; native is unchanged")
     args=p.parse_args()
     if not 1 <= args.characters <= 256:
         p.error("--characters must be within 1–256")
@@ -32,7 +34,13 @@ def main():
     if not text.strip():
         p.error("provide a nonempty prompt")
     ids=torch.tensor([[alphabet.index(c) for c in text]],dtype=torch.long)
-    model=cls(**info["config"]).eval()
+    if args.recgen_write=="accepted-blend":
+        if info["arm"]!="B":
+            p.error("--recgen-write accepted-blend requires a B checkpoint")
+        from recgen_commit_write import CommitWriteBridge
+        model=CommitWriteBridge(policy="blend",**info["config"]).eval()
+    else:
+        model=cls(**info["config"]).eval()
     model.load_state_dict(info["state_dict"],strict=True)
     generator=torch.Generator().manual_seed(args.seed)
     result=[]

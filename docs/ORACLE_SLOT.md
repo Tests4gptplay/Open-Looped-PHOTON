@@ -37,6 +37,8 @@ Signed paired change in first-character log odds (nats; positive is toward the e
 
 The real-text samples remain small, and the selected direction may not determine a natural continuation. This supplemental result is not entitled to override the ordinary-text A/B or the locked natural threshold. The new supervised reader is only for diagnosing the controlled task; do not present it as a general language-model gain.
 
+Follow-up: [isolate both write changes and test the opt-in generation CLI](ACCEPT_WRITE_FACTORIZATION.md).
+
 ## Reproduce
 
 Use the earlier pinned Gutenberg downloads `alice.txt` and `oz.txt`.

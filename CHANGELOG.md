@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Opt-in accepted-block writer
+
+- Factored accepted-block re-encoding from the direct-tail V residual. Only the re-encoding is needed to clear the controlled gates. Added the B-checkpoint-only `--recgen-write accepted-blend` switch, with the default path unchanged. [Ablation and runtime checks](docs/ACCEPT_WRITE_FACTORIZATION.md).
+
 ## 2026-12-10 — Oracle-slot attribution
 
 - Separated routing from exact-source write loss on prose-carried causal pairs. Final-token edits do not change the native source slot; the accept-time writer restores readout in this controlled task. Forcing the previous prose reader onto the source groups did not establish a natural-language benefit. [Protocol and results](docs/ORACLE_SLOT.md).
