@@ -1,0 +1,20 @@
+{
+  "target_0p6b_meta_params": 604438528,
+  "meta_forward_shape": [
+    1,
+    17,
+    151936
+  ],
+  "meta_cache_contract": {
+    "kv_bytes": 229376,
+    "other_stream_tensor_bytes": 4112,
+    "committed_groups": 4
+  },
+  "large_checkpoint_trained": false,
+  "gpu_available": false,
+  "cpu_tokenizer_vocab_size": 151936,
+  "qwen_tokenizer_sha": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "tokenized_sample_length": 16,
+  "tiny_tokenizer_smoke_parameters": 2442448,
+  "tiny_tokenizer_smoke_finite_forward_backward": true
+}

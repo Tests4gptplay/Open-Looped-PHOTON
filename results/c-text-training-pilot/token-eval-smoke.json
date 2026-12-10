@@ -1,0 +1,262 @@
+{
+  "scope": "paired TextC only, not external reference",
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "context": 64,
+  "decode": 5,
+  "rows": 8,
+  "arms": [
+    {
+      "ck_meta": [
+        {
+          "status": "cpu_pilot",
+          "scope": "text_only",
+          "vocab_size": 257,
+          "bos_token_id": 256,
+          "hidden_size": 64,
+          "intermediate_size": 160,
+          "attention_heads": 4,
+          "kv_heads": 2,
+          "head_dim": 16,
+          "layer_stages": {
+            "enc1": 1,
+            "enc2": 1,
+            "dec2": 1,
+            "dec1": 1
+          },
+          "chunk_factors": [
+            2,
+            2
+          ],
+          "accepted_blend": 0.5,
+          "tied_token_embedding_and_output": true
+        },
+        {
+          "batch": 12,
+          "context": 96,
+          "learning_rate": 0.002,
+          "device": "cpu",
+          "bf16": false
+        },
+        14017,
+        240,
+        273600,
+        "ebc683e090ba33606cfcb54122ed230c20d167f3426dd14c9569492f6780357c",
+        {
+          "train": [
+            [
+              "11.txt",
+              "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e"
+            ],
+            [
+              "174.txt",
+              "38f36b510417177aa87a6a24c968e3ec63a447b7df36a9c1a7c5a3f2d9e51547"
+            ]
+          ],
+          "held": [
+            [
+              "98.txt",
+              "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784"
+            ],
+            [
+              "74.txt",
+              "74d77384b123a6360db9ab58463cff8b38df8525fbdc6000c81ee388e1f3cf10"
+            ]
+          ],
+          "tokenizer": "utf8-bytes-257"
+        }
+      ],
+      "refinements": 0,
+      "books": [
+        {
+          "nll_nats_per_token": 2.056392124720982,
+          "perplexity": 7.8177135330125,
+          "exact_greedy_horizon": 0.0,
+          "native_parallel_max_logit_delta": 1.9073486328125e-06,
+          "native_parallel_argmax_disagreements": 0,
+          "row_nll_sums": [
+            125.79700469970703,
+            113.59903717041016,
+            140.9178466796875,
+            123.49751281738281,
+            140.4674530029297,
+            135.48561096191406,
+            151.8134002685547,
+            104.84376525878906
+          ],
+          "window_token_sha": "7b64a26d14a6e8e15ada2aaedf42f5892acbfa42b8dedd1b7ab3e2fe9ad512c2",
+          "warmed_median_prefill_ms": 1.5336245,
+          "warmed_median_ttft_ms": 2.87336,
+          "warmed_steady_decode_tokens_per_second": 888.9918143856211,
+          "persistent_prefill": {
+            "kv_bytes": 4096,
+            "other_stream_tensor_bytes": 264,
+            "committed_groups": 16
+          },
+          "persistent_postdecode": {
+            "kv_bytes": 4352,
+            "other_stream_tensor_bytes": 272,
+            "committed_groups": 17
+          }
+        },
+        {
+          "nll_nats_per_token": 2.2523481883699934,
+          "perplexity": 9.510041005427128,
+          "exact_greedy_horizon": 0.0,
+          "native_parallel_max_logit_delta": 2.384185791015625e-06,
+          "native_parallel_argmax_disagreements": 0,
+          "row_nll_sums": [
+            128.03233337402344,
+            162.94996643066406,
+            140.39263916015625,
+            144.83909606933594,
+            145.40464782714844,
+            149.9873504638672,
+            135.56930541992188,
+            128.00814819335938
+          ],
+          "window_token_sha": "ed91c292f9fb86c99dacf32b66f771dfaed18b5f3838c51fe44cdff716a91385",
+          "warmed_median_prefill_ms": 1.4982435,
+          "warmed_median_ttft_ms": 2.2686915,
+          "warmed_steady_decode_tokens_per_second": 981.5307806825908,
+          "persistent_prefill": {
+            "kv_bytes": 4096,
+            "other_stream_tensor_bytes": 264,
+            "committed_groups": 16
+          },
+          "persistent_postdecode": {
+            "kv_bytes": 4352,
+            "other_stream_tensor_bytes": 272,
+            "committed_groups": 17
+          }
+        }
+      ]
+    },
+    {
+      "ck_meta": [
+        {
+          "status": "cpu_pilot",
+          "scope": "text_only",
+          "vocab_size": 257,
+          "bos_token_id": 256,
+          "hidden_size": 64,
+          "intermediate_size": 160,
+          "attention_heads": 4,
+          "kv_heads": 2,
+          "head_dim": 16,
+          "layer_stages": {
+            "enc1": 1,
+            "enc2": 1,
+            "dec2": 1,
+            "dec1": 1
+          },
+          "chunk_factors": [
+            2,
+            2
+          ],
+          "accepted_blend": 0.5,
+          "tied_token_embedding_and_output": true
+        },
+        {
+          "batch": 12,
+          "context": 96,
+          "learning_rate": 0.002,
+          "device": "cpu",
+          "bf16": false
+        },
+        14017,
+        240,
+        273600,
+        "ebc683e090ba33606cfcb54122ed230c20d167f3426dd14c9569492f6780357c",
+        {
+          "train": [
+            [
+              "11.txt",
+              "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e"
+            ],
+            [
+              "174.txt",
+              "38f36b510417177aa87a6a24c968e3ec63a447b7df36a9c1a7c5a3f2d9e51547"
+            ]
+          ],
+          "held": [
+            [
+              "98.txt",
+              "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784"
+            ],
+            [
+              "74.txt",
+              "74d77384b123a6360db9ab58463cff8b38df8525fbdc6000c81ee388e1f3cf10"
+            ]
+          ],
+          "tokenizer": "utf8-bytes-257"
+        }
+      ],
+      "refinements": 2,
+      "books": [
+        {
+          "nll_nats_per_token": 2.0706838123382085,
+          "perplexity": 7.930244062918919,
+          "exact_greedy_horizon": 0.0,
+          "native_parallel_max_logit_delta": 2.384185791015625e-06,
+          "native_parallel_argmax_disagreements": 0,
+          "row_nll_sums": [
+            131.83241271972656,
+            111.26725769042969,
+            134.11257934570312,
+            122.60990142822266,
+            139.3668212890625,
+            142.48536682128906,
+            154.34716796875,
+            107.60313415527344
+          ],
+          "window_token_sha": "7b64a26d14a6e8e15ada2aaedf42f5892acbfa42b8dedd1b7ab3e2fe9ad512c2",
+          "warmed_median_prefill_ms": 1.605407,
+          "warmed_median_ttft_ms": 3.2485989999999996,
+          "warmed_steady_decode_tokens_per_second": 501.9250393775879,
+          "persistent_prefill": {
+            "kv_bytes": 4096,
+            "other_stream_tensor_bytes": 264,
+            "committed_groups": 16
+          },
+          "persistent_postdecode": {
+            "kv_bytes": 4352,
+            "other_stream_tensor_bytes": 272,
+            "committed_groups": 17
+          }
+        },
+        {
+          "nll_nats_per_token": 2.2370103805784196,
+          "perplexity": 9.365290737963285,
+          "exact_greedy_horizon": 0.0,
+          "native_parallel_max_logit_delta": 3.337860107421875e-06,
+          "native_parallel_argmax_disagreements": 0,
+          "row_nll_sums": [
+            124.30137634277344,
+            160.5734100341797,
+            142.6947021484375,
+            144.62158203125,
+            139.6707763671875,
+            152.622314453125,
+            134.99649047851562,
+            127.97257995605469
+          ],
+          "window_token_sha": "ed91c292f9fb86c99dacf32b66f771dfaed18b5f3838c51fe44cdff716a91385",
+          "warmed_median_prefill_ms": 1.5327445,
+          "warmed_median_ttft_ms": 3.1718055,
+          "warmed_steady_decode_tokens_per_second": 512.3437703736703,
+          "persistent_prefill": {
+            "kv_bytes": 4096,
+            "other_stream_tensor_bytes": 264,
+            "committed_groups": 16
+          },
+          "persistent_postdecode": {
+            "kv_bytes": 4352,
+            "other_stream_tensor_bytes": 272,
+            "committed_groups": 17
+          }
+        }
+      ]
+    }
+  ]
+}

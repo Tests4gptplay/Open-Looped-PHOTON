@@ -1,0 +1,17 @@
+{
+  "step": 240,
+  "seed": 14017,
+  "refinements": 2,
+  "exact": {
+    "model": true,
+    "optimizer": true,
+    "sampling_rng": true,
+    "torch_rng": true,
+    "cuda_rng": true,
+    "held_initial": true,
+    "held_latest": true,
+    "train_trace": true
+  },
+  "tensors": 50,
+  "supervised_tokens": 273600
+}
