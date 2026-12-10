@@ -9,11 +9,20 @@
   "attention_heads": 16,
   "kv_heads": 8,
   "head_dim": 128,
-  "layer_stages": {"enc1": 7, "enc2": 7, "dec2": 7, "dec1": 7},
-  "chunk_factors": [2, 2],
+  "layer_stages": {
+    "enc1": 7,
+    "enc2": 7,
+    "dec2": 7,
+    "dec1": 7
+  },
+  "chunk_factors": [
+    2,
+    2
+  ],
   "loop_passes": 2,
   "loop_reuses_stage_weights": true,
   "accepted_blend": 0.5,
   "tied_token_embedding_and_output": true,
-  "expected_unique_parameters": 604438528
+  "expected_unique_parameters": 604438528,
+  "tokenizer_json_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
 }

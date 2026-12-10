@@ -1,0 +1,15 @@
+{
+  "status": "cpu_pilot",
+  "scope": "text_only",
+  "vocab_size": 257,
+  "bos_token_id": 256,
+  "hidden_size": 64,
+  "intermediate_size": 160,
+  "attention_heads": 4,
+  "kv_heads": 2,
+  "head_dim": 16,
+  "layer_stages": {"enc1": 1, "enc2": 1, "dec2": 1, "dec1": 1},
+  "chunk_factors": [2, 2],
+  "accepted_blend": 0.5,
+  "tied_token_embedding_and_output": true
+}
