@@ -35,6 +35,28 @@ The 6,144-update manifest has been regenerated and checked: the first 1,024
 training windows, source hashes, and all holdouts are identical. It is a
 prepared budget, not a claim that those updates have been trained.
 
+### Matched comparison at 1,024 updates
+
+On the identical 64 frozen windows (8,128 scored token IDs), scratch Text C had
+NLL **6.9655** (PPL **1,059.47**) and the pinned Qwen3-0.6B-Base reference had
+NLL **3.5501** (PPL **34.82**). The pooled PPL ratio was **30.43×**; none
+of the four books met the 1.15× per-book threshold. The reference's official
+weight SHA-256 and exact held token IDs were checked before scoring. See the
+[raw reference windows](../results/c-text-corpus-scale/qwen3-0p6b-base-64-windows.json)
+and [matched scores](../results/c-text-corpus-scale/qwen3-0p6b-base-vs-r0-update1024.json).
+
+This is a readiness check, not an architecture-only comparison: the scratch
+checkpoint has 130,048 scored expansion tokens plus the initial pilot, while
+the reference is pretrained. The independent readiness set remains untouched.
+The 6,144-update continuation retains the first 1,024 windows and identical
+holdouts; Loop training has not started.
+
+Manifest reproduction: run `experiments/c_text_corpus_scale.py freeze` with
+the frozen source records and `--steps 1024` (the default 16 windows per book).
+Expected manifest SHA-256: `08d271485bb7bd93068627029e643364524ff732e55710dbbc4b45961eaf3596`.
+The append-only 6,144 manifest SHA-256 is
+`25486b023c9c3d2adeaeadd9c2973ff258031a2b6b3b51454b339c00b1db3b64`.
+
 Update this page only at a verified meaningful checkpoint or comparison. Keep
 observed-but-unrecoverable milestones separate from the current live line.
 After Qwen evaluation, record absolute loss and perplexity ratio, not a
