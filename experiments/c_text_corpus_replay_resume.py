@@ -22,6 +22,19 @@ def sha(path):
         return hashlib.file_digest(f,"sha256").hexdigest()
 
 
+
+def verify_manifest_extension(previous, current, stored_sha256):
+    """Require append-only addition to the exact pinned preceding manifest."""
+    if sha(previous) != stored_sha256:
+        raise ValueError("previous manifest does not match the checkpoint")
+    old = json.loads(previous.read_text())
+    new = json.loads(current.read_text())
+    before, after = old.pop("training"), new.pop("training")
+    if old != new or len(after) <= len(before) or after[:len(before)] != before:
+        raise ValueError("new manifest must append windows without changing the previous budget or holdouts")
+    return len(before)
+
+
 def run(a):
     torch.set_num_threads(a.threads)
     torch.set_num_interop_threads(1)
@@ -33,7 +46,17 @@ def run(a):
         ck=torch.load(a.resume,weights_only=True,map_location='cpu',mmap=True)
         assert ck['format']=='text-c-replay-resume-v1'
         r=ck['result']
-        assert meta==r['manifest_sha256'] and r['cpu_threads']==a.threads
+        assert r['cpu_threads']==a.threads
+        if meta != r['manifest_sha256']:
+            if a.previous_manifest is None:
+                raise ValueError("resume manifest changed without an explicit previous manifest")
+            old_sha = r['manifest_sha256']
+            old_size = verify_manifest_extension(a.previous_manifest, a.manifest, old_sha)
+            assert len(r['trace']) == r['target_updates'] == old_size
+            r.setdefault('manifest_history', []).append(dict(
+                previous_sha256=old_sha, new_sha256=meta, effective_after_update=old_size,
+                previous_target=old_size, new_target=len(m['training'])))
+            r.update(manifest_sha256=meta,target_updates=len(m['training']))
         assert ck['torch_version']==str(torch.__version__)
         cursor=len(r['trace'])
         assert ck['step']==20+cursor
@@ -138,7 +161,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     for name in ('data','manifest','out','save'):
         p.add_argument('--'+name,required=True,type=Path)
-    for name in ('pilot','pilot-verification','resume'):
+    for name in ('pilot','pilot-verification','resume','previous-manifest'):
         p.add_argument('--'+name,type=Path)
     p.add_argument('--until',required=True,type=int)
     p.add_argument('--threads',default=8,type=int)
@@ -147,6 +170,8 @@ if __name__=='__main__':
         p.error('specify exactly one of --pilot, --resume')
     if a.pilot and (not a.pilot_verification or a.save.resolve()==a.pilot.resolve()):
         p.error('preserve the pilot; supply its verification report')
+    if a.previous_manifest and not a.resume:
+        p.error('--previous-manifest requires --resume')
     if a.resume:
         now=(a.resume.stat().st_size,sha(a.resume))
         published=a.resume.with_suffix(a.resume.suffix+'.json')
