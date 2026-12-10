@@ -36,6 +36,8 @@ The first smoke test caught an adapter registration bug: offline scores changed 
 
 For the selected/unselected value swaps the native hidden/logits and adapter keys are held fixed. This only tests the residual path, not semantic correctness of a chosen group. Natural text has no labeled correct group. Timing is warmed FP32 CPU batch 1 on short repeated accept/predict loops restarted from the same prefix; it is not a production kernel benchmark or a measurement on the user's hardware.
 
+Follow-up: [counterfactual edits to natural remote mentions](REMOTE_MENTION.md).
+
 ## Reproduce
 
 With the same pinned Gutenberg editions as the repo's earlier tests:

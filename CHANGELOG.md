@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Natural remote-mention counterfactual
+
+- Preregistered two lexical diagnostics and held the last 40 characters fixed. The samples fell below the minimum and did not establish an incremental Top-2 advantage. [Results and exploratory slot check](docs/REMOTE_MENTION.md). Default model unchanged.
+
 ## 2026-12-10 — Native-stream candidate readout
 
 - Added an opt-in read over committed RecGen KV with live-output, causal-cache and replay contracts. In a matched Alice/Oz book test the Top-2 adapter did not beat local readout consistently. [Results and promotion decision](docs/NATIVE_STREAM_READOUT.md). Default v0.8-B stays unchanged.

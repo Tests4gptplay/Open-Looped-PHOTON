@@ -1,0 +1,294 @@
+{
+  "names": [
+    {
+      "offset": 1780,
+      "mention_slots": [
+        12
+      ],
+      "key_max_delta": 0.14458638429641724,
+      "value_max_delta": 0.11295536160469055,
+      "original_selected": [
+        0,
+        19
+      ],
+      "edited_selected": [
+        0,
+        19
+      ]
+    },
+    {
+      "offset": 1849,
+      "mention_slots": [
+        14,
+        15
+      ],
+      "key_max_delta": 0.05922973155975342,
+      "value_max_delta": 0.07704436779022217,
+      "original_selected": [
+        10,
+        5
+      ],
+      "edited_selected": [
+        10,
+        5
+      ]
+    },
+    {
+      "offset": 2886,
+      "mention_slots": [
+        2,
+        3
+      ],
+      "key_max_delta": 0.3424469530582428,
+      "value_max_delta": 0.3133598268032074,
+      "original_selected": [
+        4,
+        9
+      ],
+      "edited_selected": [
+        4,
+        9
+      ]
+    },
+    {
+      "offset": 3061,
+      "mention_slots": [
+        17,
+        18
+      ],
+      "key_max_delta": 0.5783191919326782,
+      "value_max_delta": 0.6736251711845398,
+      "original_selected": [
+        11,
+        8
+      ],
+      "edited_selected": [
+        11,
+        8
+      ]
+    },
+    {
+      "offset": 7616,
+      "mention_slots": [
+        9,
+        10
+      ],
+      "key_max_delta": 0.06046915054321289,
+      "value_max_delta": 0.07829397916793823,
+      "original_selected": [
+        15,
+        20
+      ],
+      "edited_selected": [
+        15,
+        20
+      ]
+    },
+    {
+      "offset": 7714,
+      "mention_slots": [
+        7,
+        8
+      ],
+      "key_max_delta": 1.0962519645690918,
+      "value_max_delta": 0.9463768005371094,
+      "original_selected": [
+        24,
+        2
+      ],
+      "edited_selected": [
+        24,
+        8
+      ]
+    },
+    {
+      "offset": 7981,
+      "mention_slots": [
+        0,
+        1
+      ],
+      "key_max_delta": 0.3363538384437561,
+      "value_max_delta": 0.3062567114830017,
+      "original_selected": [
+        27,
+        0
+      ],
+      "edited_selected": [
+        27,
+        0
+      ]
+    },
+    {
+      "offset": 8014,
+      "mention_slots": [
+        13,
+        14
+      ],
+      "key_max_delta": 0.594571590423584,
+      "value_max_delta": 0.545742392539978,
+      "original_selected": [
+        19,
+        25
+      ],
+      "edited_selected": [
+        19,
+        25
+      ]
+    },
+    {
+      "offset": 8094,
+      "mention_slots": [
+        3,
+        4
+      ],
+      "key_max_delta": 0.33936619758605957,
+      "value_max_delta": 0.3112460672855377,
+      "original_selected": [
+        5,
+        21
+      ],
+      "edited_selected": [
+        21,
+        5
+      ]
+    },
+    {
+      "offset": 8647,
+      "mention_slots": [
+        4,
+        5
+      ],
+      "key_max_delta": 0.4630940556526184,
+      "value_max_delta": 0.6083723306655884,
+      "original_selected": [
+        1,
+        19
+      ],
+      "edited_selected": [
+        1,
+        19
+      ]
+    }
+  ],
+  "lexical": [
+    {
+      "offset": 2130,
+      "mention_slots": [
+        3,
+        4
+      ],
+      "key_max_delta": 0.5605169534683228,
+      "value_max_delta": 0.6854135990142822,
+      "original_selected": [
+        2,
+        22
+      ],
+      "edited_selected": [
+        2,
+        22
+      ]
+    },
+    {
+      "offset": 2886,
+      "mention_slots": [
+        2,
+        3
+      ],
+      "key_max_delta": 0.1724802851676941,
+      "value_max_delta": 0.16840144991874695,
+      "original_selected": [
+        4,
+        9
+      ],
+      "edited_selected": [
+        4,
+        9
+      ]
+    },
+    {
+      "offset": 7981,
+      "mention_slots": [
+        0,
+        1
+      ],
+      "key_max_delta": 0.16244322061538696,
+      "value_max_delta": 0.16081786155700684,
+      "original_selected": [
+        27,
+        0
+      ],
+      "edited_selected": [
+        27,
+        0
+      ]
+    },
+    {
+      "offset": 8014,
+      "mention_slots": [
+        13,
+        14
+      ],
+      "key_max_delta": 0.3651104271411896,
+      "value_max_delta": 0.2573438584804535,
+      "original_selected": [
+        19,
+        25
+      ],
+      "edited_selected": [
+        19,
+        25
+      ]
+    },
+    {
+      "offset": 8094,
+      "mention_slots": [
+        3,
+        4
+      ],
+      "key_max_delta": 0.17348909378051758,
+      "value_max_delta": 0.1685066521167755,
+      "original_selected": [
+        5,
+        21
+      ],
+      "edited_selected": [
+        5,
+        21
+      ]
+    },
+    {
+      "offset": 8647,
+      "mention_slots": [
+        4,
+        5
+      ],
+      "key_max_delta": 0.46309393644332886,
+      "value_max_delta": 0.6083722114562988,
+      "original_selected": [
+        1,
+        19
+      ],
+      "edited_selected": [
+        1,
+        19
+      ]
+    },
+    {
+      "offset": 11483,
+      "mention_slots": [
+        19,
+        20
+      ],
+      "key_max_delta": 0.12982219457626343,
+      "value_max_delta": 0.15048640966415405,
+      "original_selected": [
+        14,
+        11
+      ],
+      "edited_selected": [
+        14,
+        11
+      ]
+    }
+  ]
+}
