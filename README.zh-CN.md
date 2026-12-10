@@ -40,6 +40,10 @@ python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --ch
 
 测量多次 RecGen 提交后还能保留多少信息。再用相同层级、初始化、数据、参数及计算预算，对照有无内部 Loop 的表现。
 
+## 许可证
+
+本库发布的自研代码和从头训练的模型权重采用 [Apache-2.0](LICENSE)。Open Looped-PHOTON 是独立研究项目，不是 Qwen 的发行版本，当前权重不包含 Qwen 权重。第三方依赖、引用论文和训练文本不由本库授权，适用各自的许可或使用条款。
+
 ## 支持项目
 
 [GitHub Sponsors](https://github.com/sponsors/Tests4gptplay) · [Ko-fi](https://ko-fi.com/kou392350) · [支付宝 / Alipay](SPONSOR.md)

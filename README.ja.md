@@ -40,6 +40,10 @@ python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --ch
 
 RecGen が状態を繰り返し確定する際に、どの程度の情報が残るかを測ります。その後、初期値・データ・パラメータ数・計算量をそろえ、同じ階層構造で内部ループの有無を比較します。
 
+## ライセンス
+
+本リポジトリで配布する独自のコードと、事前学習済みの重みを使わずに訓練したチェックポイントには、[Apache-2.0](LICENSE) を適用します。Open Looped-PHOTON は独立した研究プロジェクトであり、Qwen のリリースではありません。収録したチェックポイントに Qwen の重みは含まれていません。外部の依存ライブラリ、参照論文、学習用テキストには、それぞれの利用条件が適用されます。
+
 ## プロジェクトへの支援
 
 [GitHub Sponsors](https://github.com/sponsors/Tests4gptplay) · [Ko-fi](https://ko-fi.com/kou392350) · [Alipay（支付宝）](SPONSOR.md)

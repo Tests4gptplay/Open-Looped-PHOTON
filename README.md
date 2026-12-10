@@ -40,6 +40,10 @@ Use `--greedy` for greedy decoding. The [checkpoints](checkpoints/) include the 
 
 Measure how much information survives each RecGen commit over a longer trajectory. Then compare the same hierarchy with and without internal loops while controlling initialization, data, parameters and compute.
 
+## License
+
+The original code and from-scratch checkpoints distributed in this repository are licensed under [Apache-2.0](LICENSE). Open Looped-PHOTON is an independent research project, not a Qwen release, and these checkpoints contain no Qwen weights. Third-party dependencies, referenced papers, and training texts are not licensed by this repository; their own terms apply.
+
 ## Support this project
 
 [GitHub Sponsors](https://github.com/sponsors/Tests4gptplay) · [Ko-fi](https://ko-fi.com/kou392350) · [Alipay](SPONSOR.md)
