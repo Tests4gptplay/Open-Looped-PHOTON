@@ -1,0 +1,45 @@
+# Open Looped-PHOTON
+
+[English](README.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
+
+基于 PHOTON 论文的独立研究原型，将循环计算融入层级语言模型，并分离内部迭代与递归生成的上下文状态。
+
+## 架构
+
+模型自底向上把 token 编码为两级上下文，再自顶向下解码。在已观测前缀不变时，用重构反馈迭代内部状态。**只有一个新的元上下文被完整接受后，RecGen 才向顶层 KV 缓存提交一项。** 内部试算不会写入已提交缓存。
+
+这是基于 [PHOTON 论文](https://aclanthology.org/2026.acl-long.1778/) 的独立实现。[OpenPHOTON](https://github.com/nj-1015/OpenPHOTON) 是另一项研究和对照参考，并非本库的代码基底。
+
+## 已验证的结果
+
+- 12,373 参数的字符模型可训练、保存、重载，并调用与训练相同的流式模型生成文本。
+- 固定输入、严格因果反馈顺序下，带遗忘的内部更新有唯一固定点。证明和数值检验针对内部更新，不外推到整条自由生成轨迹。
+- 在两本公版书的三组配对训练中，只在每个细粒度块首位传入上一枚已观测字符（B），留出集的交叉熵均低于原版（A）。下表单位是 nats/字符，越低越好。
+
+| Corpus / コーパス / 语料 | A (v0.7) | B (v0.8) | Bigram |
+| --- | ---: | ---: | ---: |
+| Alice | 2.8053 | 2.5761 | 2.4276 |
+| Oz | 2.6594 | 2.4547 | 2.3144 |
+
+交叉熵仍落后二元字符基线，自由续写也不连贯。当前 CPU 试验证明架构可以运行和检验，不代表具备实用语言能力、优于 OpenPHOTON，或兼容 Qwen 权重。
+
+## 运行权重
+
+Linux、Python 3.12、CPU PyTorch 2.10：
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==2.10.0+cpu'
+python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --characters 48
+```
+
+加 `--greedy` 可使用贪心解码。[模型权重](checkpoints/)包含两本书 A/B 双臂的同一个预定种子。语料校验值、复跑与结果边界见[研究记录](docs/RESEARCH.md)。
+
+## 下一步
+
+测量多次 RecGen 提交后还能保留多少信息。再用相同层级、初始化、数据、参数及计算预算，对照有无内部 Loop 的表现。
+
+## 支持项目
+
+[GitHub Sponsors](https://github.com/sponsors/Tests4gptplay) · [Ko-fi](https://ko-fi.com/kou392350) · [支付宝 / Alipay](SPONSOR.md)

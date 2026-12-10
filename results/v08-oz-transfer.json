@@ -1,0 +1,133 @@
+{
+  "source": "https://www.gutenberg.org/cache/epub/55/pg55.txt",
+  "source_sha256": "969bffab7740d4d8a0bac332d78bd0152ad4a40a2efc52f06c74a9bb6120be75",
+  "train_chr": 175026,
+  "test_chr": 16875,
+  "train_chapters": "I–XVIII",
+  "unused": "XIX–XX",
+  "test_chapters": "XXI–XXIV",
+  "windows": 256,
+  "positions": 2048,
+  "zero_shot": [
+    {
+      "arm": "A",
+      "trained_on": "Alice I–X only",
+      "score": {
+        "ce": 2.669704422354698,
+        "acc": 0.255859375,
+        "count": 2048
+      },
+      "phases": [
+        {
+          "ce": 2.7693164348602295,
+          "acc": 0.21484375
+        },
+        {
+          "ce": 2.611086130142212,
+          "acc": 0.275390625
+        },
+        {
+          "ce": 2.730307102203369,
+          "acc": 0.25390625
+        },
+        {
+          "ce": 2.568107843399048,
+          "acc": 0.279296875
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "y.\n\nthe great",
+          "sample": " th tictite tthe, tthe e threeet in\ndhe an the i"
+        },
+        {
+          "prompt": " toto\nwhimper",
+          "sample": " soouthdaroed thire sil se ndise, whied sin sed "
+        },
+        {
+          "prompt": "d?\" she asked",
+          "sample": " thr thsond te ndane ar\nt thoin\n hee th the sedt"
+        },
+        {
+          "prompt": " to take care",
+          "sample": " thnt sth whae, tan ie, on sith ind sis ata ot i"
+        }
+      ],
+      "checkpoint_sha256": "054a481efee1a82269301f96053c9ef5262a14f6d5f4c5ccf836234f77e31bef"
+    },
+    {
+      "arm": "B",
+      "trained_on": "Alice I–X only",
+      "score": {
+        "ce": 2.461724638938904,
+        "acc": 0.30419921875,
+        "count": 2048
+      },
+      "phases": [
+        {
+          "ce": 2.3521335124969482,
+          "acc": 0.333984375
+        },
+        {
+          "ce": 2.5480599403381348,
+          "acc": 0.27734375
+        },
+        {
+          "ce": 2.469238758087158,
+          "acc": 0.30859375
+        },
+        {
+          "ce": 2.477466583251953,
+          "acc": 0.296875
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "y.\n\nthe great",
+          "sample": "he t ichthin o sir at se the arishe,\" thit t ane"
+        },
+        {
+          "prompt": " toto\nwhimper",
+          "sample": "o the tare it thof the, as t on ing ire so at sh"
+        },
+        {
+          "prompt": "d?\" she asked",
+          "sample": " t oun w ishe tot sot wus thin wh toun t thit sa"
+        },
+        {
+          "prompt": " to take care",
+          "sample": " thet se to sof te thar we at ithed song, ine sa"
+        }
+      ],
+      "checkpoint_sha256": "4c2db4d10667370d4efdcdfeec78232fecdf0d0e63c37693c144bd0093ecb9ca"
+    }
+  ],
+  "alice_ngram": {
+    "unigram": {
+      "ce": 3.003624068501054,
+      "acc": 0.169921875
+    },
+    "bigram": {
+      "ce": 2.371543720188586,
+      "acc": 0.298828125
+    },
+    "trigram": {
+      "ce": 2.0056707704393886,
+      "acc": 0.41162109375
+    }
+  },
+  "oz_ngram": {
+    "unigram": {
+      "ce": 2.989113616894808,
+      "acc": 0.169921875
+    },
+    "bigram": {
+      "ce": 2.3144255086202437,
+      "acc": 0.3046875
+    },
+    "trigram": {
+      "ce": 1.823097500081033,
+      "acc": 0.4423828125
+    }
+  }
+}

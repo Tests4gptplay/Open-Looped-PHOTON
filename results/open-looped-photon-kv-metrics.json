@@ -1,0 +1,128 @@
+{
+  "C1": 2,
+  "C2": 2,
+  "context_sha256": "969bffab7740d4d8a0bac332d78bd0152ad4a40a2efc52f06c74a9bb6120be75",
+  "note": "one boundary alternate only; no drift rollout or RSS claim",
+  "cases": [
+    {
+      "prompt_characters": 64,
+      "generated": 16,
+      "commits": 4,
+      "initial_slots": 16,
+      "final_slots": 20,
+      "persistent_kv_before_bytes": 2048,
+      "persistent_kv_after_bytes": 2560,
+      "top_state_abs_max_vs_same_summaries": 4.76837158203125e-07,
+      "counterfactual_encoder_bottleneck": [
+        {
+          "cosine": 0.3991137444972992,
+          "relative_l2": 1.1209362745285034,
+          "summary_relative_l2": 1.298641324043274,
+          "next_token_kl_reencode_to_recgen": 0.005038212053477764,
+          "same_argmax": true
+        },
+        {
+          "cosine": 0.3862331509590149,
+          "relative_l2": 1.119699239730835,
+          "summary_relative_l2": 1.221265196800232,
+          "next_token_kl_reencode_to_recgen": 0.01011647842824459,
+          "same_argmax": true
+        },
+        {
+          "cosine": 0.38680222630500793,
+          "relative_l2": 1.1190813779830933,
+          "summary_relative_l2": 1.2111784219741821,
+          "next_token_kl_reencode_to_recgen": 0.010095225647091866,
+          "same_argmax": true
+        },
+        {
+          "cosine": 0.3878464698791504,
+          "relative_l2": 1.1180055141448975,
+          "summary_relative_l2": 1.1984126567840576,
+          "next_token_kl_reencode_to_recgen": 0.010064586065709591,
+          "same_argmax": true
+        }
+      ]
+    },
+    {
+      "prompt_characters": 256,
+      "generated": 16,
+      "commits": 4,
+      "initial_slots": 64,
+      "final_slots": 68,
+      "persistent_kv_before_bytes": 8192,
+      "persistent_kv_after_bytes": 8704,
+      "top_state_abs_max_vs_same_summaries": 2.384185791015625e-07,
+      "counterfactual_encoder_bottleneck": [
+        {
+          "cosine": 0.3955273926258087,
+          "relative_l2": 1.1095606088638306,
+          "summary_relative_l2": 1.0890281200408936,
+          "next_token_kl_reencode_to_recgen": 0.010421368293464184,
+          "same_argmax": true
+        },
+        {
+          "cosine": 0.3852640986442566,
+          "relative_l2": 1.1187905073165894,
+          "summary_relative_l2": 1.1269537210464478,
+          "next_token_kl_reencode_to_recgen": 0.01081788633018732,
+          "same_argmax": true
+        },
+        {
+          "cosine": 0.3838269114494324,
+          "relative_l2": 1.120713233947754,
+          "summary_relative_l2": 1.1720645427703857,
+          "next_token_kl_reencode_to_recgen": 0.010926230810582638,
+          "same_argmax": true
+        },
+        {
+          "cosine": 0.38406094908714294,
+          "relative_l2": 1.1204688549041748,
+          "summary_relative_l2": 1.1690431833267212,
+          "next_token_kl_reencode_to_recgen": 0.010918295942246914,
+          "same_argmax": true
+        }
+      ]
+    },
+    {
+      "prompt_characters": 2048,
+      "generated": 16,
+      "commits": 4,
+      "initial_slots": 512,
+      "final_slots": 516,
+      "persistent_kv_before_bytes": 65536,
+      "persistent_kv_after_bytes": 66048,
+      "top_state_abs_max_vs_same_summaries": 2.384185791015625e-07,
+      "counterfactual_encoder_bottleneck": [
+        {
+          "cosine": 0.4059540629386902,
+          "relative_l2": 1.10849928855896,
+          "summary_relative_l2": 1.327164888381958,
+          "next_token_kl_reencode_to_recgen": 0.008284253999590874,
+          "same_argmax": true
+        },
+        {
+          "cosine": 0.3862026035785675,
+          "relative_l2": 1.1185154914855957,
+          "summary_relative_l2": 1.1540459394454956,
+          "next_token_kl_reencode_to_recgen": 0.010983153246343136,
+          "same_argmax": true
+        },
+        {
+          "cosine": 0.38417619466781616,
+          "relative_l2": 1.120528221130371,
+          "summary_relative_l2": 1.1699771881103516,
+          "next_token_kl_reencode_to_recgen": 0.011027319356799126,
+          "same_argmax": true
+        },
+        {
+          "cosine": 0.3842015266418457,
+          "relative_l2": 1.1205004453659058,
+          "summary_relative_l2": 1.1695514917373657,
+          "next_token_kl_reencode_to_recgen": 0.011026427149772644,
+          "same_argmax": true
+        }
+      ]
+    }
+  ]
+}

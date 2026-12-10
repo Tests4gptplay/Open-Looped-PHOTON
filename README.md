@@ -1,2 +1,45 @@
-# Open-Looped-PHOTON
+# Open Looped-PHOTON
+
+[English](README.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
+
 An independent research prototype integrating recurrent computation into PHOTON’s hierarchical language modeling, with separate state for internal loops and recursive generation.
+
+## Architecture
+
+The prototype encodes tokens bottom-up into two levels of context and decodes top-down. Reconstruction feedback refines the internal states while the observed prefix stays fixed. **RecGen commits one new top-level KV entry only after a complete meta-context has been accepted.** Speculative work during an internal loop does not modify the committed cache.
+
+This repository is an independent implementation based on the [PHOTON paper](https://aclanthology.org/2026.acl-long.1778/). [OpenPHOTON](https://github.com/nj-1015/OpenPHOTON) is a separate project and a useful research reference; it is not this repository’s code base.
+
+## What works today
+
+- A 12,373-parameter character model can be trained, saved and reloaded, then run through the same streaming model used in training.
+- Under a fixed input and a strictly causal feedback order, the leaky recurrent update has a unique fixed point. The proof and numerical checks apply to that internal update, not to an entire free-running trajectory.
+- In the current A/B test, passing the previous observed character into the first position of each fine chunk reduced held-out cross-entropy across all three matched seeds on two public-domain books. Values below are in nats per character; lower is better.
+
+| Corpus / コーパス / 语料 | A (v0.7) | B (v0.8) | Bigram |
+| --- | ---: | ---: | ---: |
+| Alice | 2.8053 | 2.5761 | 2.4276 |
+| Oz | 2.6594 | 2.4547 | 2.3144 |
+
+Both character models still trail the bigram baseline in cross-entropy, and generated text remains fragmentary. These CPU experiments establish a working, testable architecture. They do not establish natural-language competence, an advantage over OpenPHOTON, or compatibility with Qwen weights.
+
+## Run a checkpoint
+
+On Linux with Python 3.12 and CPU PyTorch 2.10:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==2.10.0+cpu'
+python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --characters 48
+```
+
+Use `--greedy` for greedy decoding. The [checkpoints](checkpoints/) include the first preselected seed for both A/B arms on Alice and Oz. See [the research and reproduction notes](docs/RESEARCH.md) for the dataset hashes, experiments and limits.
+
+## Next questions
+
+Measure how much information survives each RecGen commit over a longer trajectory. Then compare the same hierarchy with and without internal loops while controlling initialization, data, parameters and compute.
+
+## Support this project
+
+[GitHub Sponsors](https://github.com/sponsors/Tests4gptplay) · [Ko-fi](https://ko-fi.com/kou392350) · [Alipay](SPONSOR.md)

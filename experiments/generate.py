@@ -1,0 +1,54 @@
+"""Run a published Open Looped-PHOTON character checkpoint on CPU."""
+import argparse
+import unicodedata
+
+import torch
+
+from looped_photon_v08_boundary_bridge import BoundaryBridge, LoopedPhotonLM
+
+
+def normal(text, alphabet):
+    text=unicodedata.normalize("NFKC",text).lower()
+    text=text.translate(str.maketrans({"’":"'","‘":"'","“":'"',"”":'"',"—":"-","–":"-"}))
+    return "".join(c if c in alphabet else " " for c in text)
+
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("checkpoint")
+    p.add_argument("prompt")
+    p.add_argument("--characters",type=int,default=48)
+    p.add_argument("--seed",type=int,default=583811)
+    p.add_argument("--greedy",action="store_true")
+    args=p.parse_args()
+    if not 1 <= args.characters <= 256:
+        p.error("--characters must be within 1–256")
+    torch.set_num_threads(1)
+    torch.backends.mha.set_fastpath_enabled(False)
+    info=torch.load(args.checkpoint,weights_only=True,map_location="cpu")
+    cls={"A":LoopedPhotonLM,"B":BoundaryBridge}[info["arm"]]
+    alphabet=info["alphabet"]
+    text=normal(args.prompt,alphabet)
+    if not text.strip():
+        p.error("provide a nonempty prompt")
+    ids=torch.tensor([[alphabet.index(c) for c in text]],dtype=torch.long)
+    model=cls(**info["config"]).eval()
+    model.load_state_dict(info["state_dict"],strict=True)
+    generator=torch.Generator().manual_seed(args.seed)
+    result=[]
+    with torch.no_grad():
+        state=model.prefill(ids)
+        for _ in range(args.characters):
+            prediction=model.predict(state)
+            if args.greedy:
+                token=prediction.logits[:,0].argmax(-1,keepdim=True)
+            else:
+                v,i=prediction.logits[:,0].topk(min(6,len(alphabet)),dim=-1)
+                token=i.gather(-1,torch.multinomial((v/.85).softmax(-1),1,generator=generator))
+            state=model.accept(state,prediction,token)
+            result.append(alphabet[int(token[0,0])])
+    print(text+"".join(result))
+
+
+if __name__=="__main__":
+    main()
