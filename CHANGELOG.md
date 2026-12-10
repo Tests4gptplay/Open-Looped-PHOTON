@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 — Dense field-rearrangement test
+
+- Ran the [locked paired layout protocol](docs/FIELD_REARRANGEMENT_PROTOCOL.md) with equal-size flat and invariant coarse probes, a fine-token reader, and target/irrelevant slot changes.
+- Published [the pass under explicit training supervision and the answer-only negative control](docs/FIELD_REARRANGEMENT.md), raw runs, and two reproducible adapters. No Top-K or default-model change.
+
 ## 2026-12-10 — Dense coarse read, sparse index, and fine reread
 
 - Separated fixed and learned coarse writes, dense and Top-K reads, and both oracle-block fine and coarse reads in a [locked diagnostic](docs/COARSE_FINE_INDEX_PROTOCOL.md).

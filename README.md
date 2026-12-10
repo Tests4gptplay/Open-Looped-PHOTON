@@ -60,6 +60,10 @@ An unmarked synthetic record can be parsed from an observed schema header after 
 
 A dense-first, index-second comparison found weak target coverage and unreliable reading even with the correct block in unseen layouts. [Protocol, full results, and runnable controls](docs/COARSE_FINE_INDEX.md). The default character model is unchanged.
 
+### Field rearrangement (experimental)
+
+A matched dense probe passed record/query rearrangements with invariant pooling and supervised routing, but answer-only training still missed the target. [Results, limitations, and reproduction](docs/FIELD_REARRANGEMENT.md). No sparse index or default model change.
+
 ## License
 
 The original code and from-scratch checkpoints distributed in this repository are licensed under [Apache-2.0](LICENSE). Open Looped-PHOTON is an independent research project, not a Qwen release, and these checkpoints contain no Qwen weights. Third-party dependencies, referenced papers, and training texts are not licensed by this repository; their own terms apply.

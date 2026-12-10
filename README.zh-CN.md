@@ -60,6 +60,10 @@ python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --ch
 
 先训练全粗槽读头再训练索引的对照显示：索引命中率偏低，未见过的字段排列即使给正确块也读不稳。[事前协议、负结果和复跑](docs/COARSE_FINE_INDEX.md)。
 
+### 字段重排（实验）
+
+不依赖位置的汇总配合槽位监督，在合成任务中通过重排和换槽测试；只给答案训练时，仍找不准槽。[完整对照与复现](docs/FIELD_REARRANGEMENT.md)。未引入稀疏索引，也未替换默认模型。
+
 ## 许可证
 
 本库发布的自研代码和从头训练的模型权重采用 [Apache-2.0](LICENSE)。Open Looped-PHOTON 是独立研究项目，不是 Qwen 的发行版本，当前权重不包含 Qwen 权重。第三方依赖、引用论文和训练文本不由本库授权，适用各自的许可或使用条款。
