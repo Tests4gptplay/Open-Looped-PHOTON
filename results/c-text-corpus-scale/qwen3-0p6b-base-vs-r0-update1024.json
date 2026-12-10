@@ -1,0 +1,36 @@
+{
+  "updates": 1024,
+  "train_tokens": 130048,
+  "reference": "Qwen/Qwen3-0.6B-Base",
+  "reference_revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+  "reference_nll": 3.5500715225934982,
+  "student_nll": 6.965525254607201,
+  "student_minus_reference_nll": 3.4154537320137024,
+  "ppl_ratio": 30.43075370276361,
+  "by_book": {
+    "74": {
+      "student_nll": 7.034495264291763,
+      "reference_nll": 3.534144088625908,
+      "student_minus_reference_nll": 3.5003511756658554,
+      "ppl_ratio": 33.12708334179383
+    },
+    "84": {
+      "student_nll": 6.898907661437988,
+      "reference_nll": 3.458777889609337,
+      "student_minus_reference_nll": 3.4401297718286514,
+      "ppl_ratio": 31.19100561951793
+    },
+    "98": {
+      "student_nll": 6.8424268662929535,
+      "reference_nll": 3.495036855340004,
+      "student_minus_reference_nll": 3.3473900109529495,
+      "ppl_ratio": 28.428438817662197
+    },
+    "1260": {
+      "student_nll": 7.086271226406097,
+      "reference_nll": 3.712327256798744,
+      "student_minus_reference_nll": 3.373943969607353,
+      "ppl_ratio": 29.193438339087383
+    }
+  }
+}
