@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 — Dense coarse read, sparse index, and fine reread
+
+- Separated fixed and learned coarse writes, dense and Top-K reads, and both oracle-block fine and coarse reads in a [locked diagnostic](docs/COARSE_FINE_INDEX_PROTOCOL.md).
+- Recorded weak dense retrieval, low target-block coverage, and layout failures in the [report](docs/COARSE_FINE_INDEX.md). Included target/irrelevant swaps, matched layouts, a held-out split audit, raw results, and two preselected experimental checkpoint sets. No default model change.
+
 ## 2026-12-10 — Context-conditioned role parsing (experimental)
 
 - Tested delimiter-free records on unseen role assignments and field permutations using an observed schema header and supervised field labels.

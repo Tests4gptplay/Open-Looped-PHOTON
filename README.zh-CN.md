@@ -56,6 +56,10 @@ python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --ch
 
 记录内部没有分隔符；经过合成字段标签训练后，解析器能用前文提供的格式例子认出键和值。遮掉或换错前文线索后，检索准确率明显下降。[对照结果与复现](docs/CONTEXT_ROLES.md)。
 
+### 粗读、稀疏索引与块内细读（实验）
+
+先训练全粗槽读头再训练索引的对照显示：索引命中率偏低，未见过的字段排列即使给正确块也读不稳。[事前协议、负结果和复跑](docs/COARSE_FINE_INDEX.md)。
+
 ## 许可证
 
 本库发布的自研代码和从头训练的模型权重采用 [Apache-2.0](LICENSE)。Open Looped-PHOTON 是独立研究项目，不是 Qwen 的发行版本，当前权重不包含 Qwen 权重。第三方依赖、引用论文和训练文本不由本库授权，适用各自的许可或使用条款。

@@ -1,0 +1,40 @@
+{
+  "train": [
+    {
+      "episodes": 320,
+      "blocks": 16,
+      "queries": 640,
+      "digest": "7b513f5294087180be8104550debb563ce5cca531379128c637ad89e03e4771d"
+    },
+    {
+      "episodes": 320,
+      "blocks": 20,
+      "queries": 640,
+      "digest": "3976ed95a8b5daf1eb4a81f8948eeb269887c77f9bf86d02ce637f7bf635d432"
+    }
+  ],
+  "normal": {
+    "episodes": 96,
+    "blocks": 20,
+    "queries": 192,
+    "digest": "ee92c83c028f3fd7f61c181d46745dc3773c2eee37c0111f92abcf860f9c3700"
+  },
+  "far_familiar": {
+    "episodes": 96,
+    "blocks": 38,
+    "queries": 192,
+    "digest": "fc937078835cf2185eef960d1d32849c048393f353b0d50384f9b899cac98531"
+  },
+  "far_shifted": {
+    "episodes": 96,
+    "blocks": 38,
+    "queries": 192,
+    "digest": "f2c7a8e1400d3635f3ea9633b2bdf59c2200bb255add4c7bc99c815c8ca7317f"
+  },
+  "same_logical_far_records_and_queries": true,
+  "symbolic_schema_positive_control": {
+    "normal": 1.0,
+    "far_familiar": 1.0,
+    "far_shifted": 1.0
+  }
+}

@@ -56,6 +56,10 @@ Two-token keys worked on unseen compositions and a held-out record rotation **wi
 
 An unmarked synthetic record can be parsed from an observed schema header after supervised role training. Removing or swapping that header signal breaks retrieval. [Results and reproduction](docs/CONTEXT_ROLES.md). This does not establish natural-language role induction.
 
+### Coarse read, sparse routing, and fine detail (experimental)
+
+A dense-first, index-second comparison found weak target coverage and unreliable reading even with the correct block in unseen layouts. [Protocol, full results, and runnable controls](docs/COARSE_FINE_INDEX.md). The default character model is unchanged.
+
 ## License
 
 The original code and from-scratch checkpoints distributed in this repository are licensed under [Apache-2.0](LICENSE). Open Looped-PHOTON is an independent research project, not a Qwen release, and these checkpoints contain no Qwen weights. Third-party dependencies, referenced papers, and training texts are not licensed by this repository; their own terms apply.
