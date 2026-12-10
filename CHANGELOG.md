@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Top-2 paraphrase adaptation
+
+- Isolated query recognition from value readout. Training the readout restores exact-source pairs on held English requests, but early-key wording is still unreliable and the candidate misses the preset gate. [Protocol, analysis, and raw runs](docs/TOP2_PARAPHRASE.md). No default or checkpoint change.
+
 ## 2026-12-10 — Zero-shot Top-2 transfer test
 
 - The published reader re-passed the exact format but stayed inactive on two English paraphrases and a pinned LAMBADA subset. Forced-key and forced-slot diagnostics isolated both query recognition and format-shift readout failure. [Protocol and results](docs/TOP2_TRANSFER.md).
