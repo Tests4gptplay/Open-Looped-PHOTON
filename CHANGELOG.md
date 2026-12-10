@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 — Decoupled dense-to-sparse slot training
+
+- Trained an independent coarse slot index with a quality-gated dense reader, matched answer-only and KL-distilled controls, and Top-2 adaptation. All six runs per arm passed the synthetic shuffle test; distillation sharpened scores without improving measured accuracy.
+- Published the [protocol, results and limits](docs/DISTILLED_SLOT_INDEX.md), traces, split audit and fixed-seed checkpoints. Default generation and native RecGen are unchanged.
+
 ## 2026-12-10 — Answer pairs without slot labels
 
 - Ran the [locked protocol](docs/ANSWER_PAIRS_PROTOCOL.md): IID answer control, matched triplet CE, and an output-pair objective, without slot labels in training.

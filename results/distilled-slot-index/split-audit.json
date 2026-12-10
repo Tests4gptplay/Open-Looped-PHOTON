@@ -1,0 +1,13 @@
+{
+  "canonicalization": "first 14 slots (all non-filler records), sorted tokens within each slot and within query; no suffix, answers or labels",
+  "unique": {
+    "train": 2560,
+    "validation": 256,
+    "test": 256
+  },
+  "overlap": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  }
+}

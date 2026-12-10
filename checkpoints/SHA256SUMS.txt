@@ -18,3 +18,5 @@ d12826e7ed64269b6229b6b74174798f1cc6428dfc2c575803914d704355b208  coarse-fine/in
 fae586eb733616fbe95406c902346491a5b602b439af1d4919bada72c9acf96b  field-layout/layout-oz.pt
 b8bbfca47b1bdb8385dc5e492ebfa0269fa24d464acd5f6881a75fb079bc6c9d  answer-pairs/paired-alice.pt
 77ed63e541ce4b1bc442560b67c2f1d5f8888030c8b4d76b95e78480520e5103  answer-pairs/paired-oz.pt
+ab927bddc48035c7814d5aa645f0262c3b6e49a01997a361e6a4f34dc1053a4a  distilled-slot-index/alice-1501.pt
+4385eaa5a638310b4e53a1813f9ba1e821d54bed031446436de1e8d2908bfbc7  distilled-slot-index/oz-1501.pt

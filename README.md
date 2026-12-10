@@ -68,6 +68,10 @@ A matched dense probe passed record/query rearrangements with invariant pooling 
 
 A paired objective beat answer-only CE on the same edited examples, but was not a dependable improvement over equally sized IID answer training. [All seeds and negative controls](docs/KV_ANSWER_PAIRS.md). No sparse-index or default model change.
 
+### Decoupled slot index (experimental)
+
+A separately trained Top-2 index reached 100% on held-out synthetic record rearrangements with or without KL on top of a supervised frozen reader. [Results, training and limitations](docs/DISTILLED_SLOT_INDEX.md). The default model is unchanged.
+
 ## License
 
 The original code and from-scratch checkpoints distributed in this repository are licensed under [Apache-2.0](LICENSE). Open Looped-PHOTON is an independent research project, not a Qwen release, and these checkpoints contain no Qwen weights. Third-party dependencies, referenced papers, and training texts are not licensed by this repository; their own terms apply.
