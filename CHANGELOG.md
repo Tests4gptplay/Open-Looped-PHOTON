@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Controlled narrative transfer does not clear the gate
+
+- Frozen C locates many facts under familiar wording, but unseen full-name recall remains at zero in paired counterfactuals even at the correct location. [Protocol, diagnostics and raw outputs](docs/C_NARRATIVE_RETRIEVAL_RESULTS.md). Marked retrieval and ordinary-generation defaults are unchanged.
+
 ## 2026-12-10 — C is the marked-key retrieval research baseline
 
 - Added a [hash-pinned C retrieval entry point](docs/MARKED_RETRIEVAL_BASELINE.md) using the validated 3,300-update reader. B remains an explicit matched control. No changes to the ordinary generator or existing weights.
