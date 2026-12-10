@@ -26,6 +26,8 @@ A swapped header is a valid instruction for the *opposite* task. Scoring it agai
 
 This demonstrates compositional use of an explicit schema on a learned slot sidecar, not discovery of arbitrary semantics from text. The model knows that the query is ordered and the schema has three fields. The next useful step is to replace the explicit header with examples or other cues that identify the schema. Compare one and two demonstrations with shuffled or contradictory cues, and retain ambiguous no-cue pairs as a negative control. Do not claim native RecGen integration, language-model competence, or throughput improvements.
 
+Follow-up: [infer the schema from labeled demonstrations](DEMONSTRATION_SCHEMA.md).
+
 ## Reproduce
 
 ```bash

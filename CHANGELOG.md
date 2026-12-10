@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Inferring record schema from labeled examples
+
+- Removed the external schema header. Single unambiguous or two complementary cues recovered the layout; exact matching abstained under ambiguity or contradiction. The learned matcher with two held-out symbols falsely accepted some contradictions. [Results and limits](docs/DEMONSTRATION_SCHEMA.md). No change to the default model.
+
 ## 2026-12-10 — Slot lookup under a changing schema
 
 - Tested identical record/query pairs with different valid headers and contrasting answers. Published [held-out schema results, controls and weights](docs/SLOT_SCHEMA_SWAP.md). The default model is unchanged.

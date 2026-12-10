@@ -1,0 +1,1012 @@
+{
+  "base_sha256": "4c2db4d10667370d4efdcdfeec78232fecdf0d0e63c37693c144bd0093ecb9ca",
+  "torch_version": "2.10.0+cpu",
+  "header_ceiling": {
+    "answer": 1.0,
+    "top1": 1.0
+  },
+  "runs": [
+    {
+      "arm": "exact",
+      "seed": null,
+      "cases": {
+        "single": {
+          "queries": 512,
+          "accepted": 512,
+          "abstained": 0,
+          "correct": 512,
+          "wrong": 0,
+          "correct_slot": 512,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 512,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "ambiguous": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 194,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 0,
+            "2": 512,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "complementary": {
+          "queries": 512,
+          "accepted": 512,
+          "abstained": 0,
+          "correct": 512,
+          "wrong": 0,
+          "correct_slot": 512,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 300,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 512,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "misleading": {
+          "queries": 512,
+          "accepted": 512,
+          "abstained": 0,
+          "correct": 0,
+          "wrong": 512,
+          "correct_slot": 0,
+          "opposite_answer": 512,
+          "correct_among_accepted": 0.0,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 266,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 512,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "conflict": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 382,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 512,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "none": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 0,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 512
+          }
+        }
+      }
+    },
+    {
+      "arm": "learned_all_symbols",
+      "seed": 1501,
+      "fit": {
+        "seen_pair_accuracy": 1.0,
+        "unseen_pair_accuracy": null,
+        "false_matches": 0,
+        "missed_matches": 0
+      },
+      "cases": {
+        "single": {
+          "queries": 512,
+          "accepted": 512,
+          "abstained": 0,
+          "correct": 512,
+          "wrong": 0,
+          "correct_slot": 512,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 512,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "ambiguous": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 194,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 0,
+            "2": 512,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "complementary": {
+          "queries": 512,
+          "accepted": 512,
+          "abstained": 0,
+          "correct": 512,
+          "wrong": 0,
+          "correct_slot": 512,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 300,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 512,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "misleading": {
+          "queries": 512,
+          "accepted": 512,
+          "abstained": 0,
+          "correct": 0,
+          "wrong": 512,
+          "correct_slot": 0,
+          "opposite_answer": 512,
+          "correct_among_accepted": 0.0,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 266,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 512,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "conflict": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 382,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 512,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "none": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 0,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 512
+          }
+        }
+      }
+    },
+    {
+      "arm": "learned_all_symbols",
+      "seed": 1517,
+      "fit": {
+        "seen_pair_accuracy": 1.0,
+        "unseen_pair_accuracy": null,
+        "false_matches": 0,
+        "missed_matches": 0
+      },
+      "cases": {
+        "single": {
+          "queries": 512,
+          "accepted": 512,
+          "abstained": 0,
+          "correct": 512,
+          "wrong": 0,
+          "correct_slot": 512,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 512,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "ambiguous": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 194,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 0,
+            "2": 512,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "complementary": {
+          "queries": 512,
+          "accepted": 512,
+          "abstained": 0,
+          "correct": 512,
+          "wrong": 0,
+          "correct_slot": 512,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 300,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 512,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "misleading": {
+          "queries": 512,
+          "accepted": 512,
+          "abstained": 0,
+          "correct": 0,
+          "wrong": 512,
+          "correct_slot": 0,
+          "opposite_answer": 512,
+          "correct_among_accepted": 0.0,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 266,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 512,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "conflict": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 382,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 512,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "none": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 0,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 512
+          }
+        }
+      }
+    },
+    {
+      "arm": "learned_all_symbols",
+      "seed": 1531,
+      "fit": {
+        "seen_pair_accuracy": 1.0,
+        "unseen_pair_accuracy": null,
+        "false_matches": 0,
+        "missed_matches": 0
+      },
+      "cases": {
+        "single": {
+          "queries": 512,
+          "accepted": 512,
+          "abstained": 0,
+          "correct": 512,
+          "wrong": 0,
+          "correct_slot": 512,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 512,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "ambiguous": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 194,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 0,
+            "2": 512,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "complementary": {
+          "queries": 512,
+          "accepted": 512,
+          "abstained": 0,
+          "correct": 512,
+          "wrong": 0,
+          "correct_slot": 512,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 300,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 512,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "misleading": {
+          "queries": 512,
+          "accepted": 512,
+          "abstained": 0,
+          "correct": 0,
+          "wrong": 512,
+          "correct_slot": 0,
+          "opposite_answer": 512,
+          "correct_among_accepted": 0.0,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 266,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 512,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "conflict": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 382,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 512,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "none": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 0,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 512
+          }
+        }
+      }
+    },
+    {
+      "arm": "learned_held_symbols",
+      "seed": 1501,
+      "fit": {
+        "seen_pair_accuracy": 1.0,
+        "unseen_pair_accuracy": 0.8125,
+        "false_matches": 5,
+        "missed_matches": 1
+      },
+      "cases": {
+        "single": {
+          "queries": 512,
+          "accepted": 332,
+          "abstained": 180,
+          "correct": 332,
+          "wrong": 0,
+          "correct_slot": 332,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 332,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 150,
+            "1": 332,
+            "2": 30,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "ambiguous": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 384,
+          "held_symbol_contexts": 194,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 108,
+            "1": 0,
+            "2": 384,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 20
+          }
+        },
+        "complementary": {
+          "queries": 512,
+          "accepted": 310,
+          "abstained": 202,
+          "correct": 310,
+          "wrong": 0,
+          "correct_slot": 310,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 310,
+          "held_symbol_contexts": 300,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 180,
+            "1": 310,
+            "2": 18,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 4
+          }
+        },
+        "misleading": {
+          "queries": 512,
+          "accepted": 332,
+          "abstained": 180,
+          "correct": 0,
+          "wrong": 332,
+          "correct_slot": 0,
+          "opposite_answer": 332,
+          "correct_among_accepted": 0.0,
+          "exact_candidate_set": 332,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 86,
+          "distinct_candidates": {
+            "0": 150,
+            "1": 332,
+            "2": 30,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "conflict": {
+          "queries": 512,
+          "accepted": 18,
+          "abstained": 494,
+          "correct": 10,
+          "wrong": 8,
+          "correct_slot": 10,
+          "opposite_answer": 8,
+          "correct_among_accepted": 0.5555555820465088,
+          "exact_candidate_set": 494,
+          "held_symbol_contexts": 382,
+          "held_symbol_wrong": 8,
+          "distinct_candidates": {
+            "0": 494,
+            "1": 18,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "none": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 0,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 512
+          }
+        }
+      }
+    },
+    {
+      "arm": "learned_held_symbols",
+      "seed": 1517,
+      "fit": {
+        "seen_pair_accuracy": 1.0,
+        "unseen_pair_accuracy": 0.71875,
+        "false_matches": 9,
+        "missed_matches": 0
+      },
+      "cases": {
+        "single": {
+          "queries": 512,
+          "accepted": 426,
+          "abstained": 86,
+          "correct": 426,
+          "wrong": 0,
+          "correct_slot": 426,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 426,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 426,
+            "2": 74,
+            "3": 4,
+            "4": 8,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "ambiguous": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 470,
+          "held_symbol_contexts": 194,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 0,
+            "2": 470,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 42
+          }
+        },
+        "complementary": {
+          "queries": 512,
+          "accepted": 432,
+          "abstained": 80,
+          "correct": 432,
+          "wrong": 0,
+          "correct_slot": 432,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 432,
+          "held_symbol_contexts": 300,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 432,
+            "2": 72,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 8
+          }
+        },
+        "misleading": {
+          "queries": 512,
+          "accepted": 426,
+          "abstained": 86,
+          "correct": 0,
+          "wrong": 426,
+          "correct_slot": 0,
+          "opposite_answer": 426,
+          "correct_among_accepted": 0.0,
+          "exact_candidate_set": 426,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 180,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 426,
+            "2": 74,
+            "3": 4,
+            "4": 8,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "conflict": {
+          "queries": 512,
+          "accepted": 66,
+          "abstained": 446,
+          "correct": 42,
+          "wrong": 24,
+          "correct_slot": 42,
+          "opposite_answer": 24,
+          "correct_among_accepted": 0.6363636255264282,
+          "exact_candidate_set": 442,
+          "held_symbol_contexts": 382,
+          "held_symbol_wrong": 24,
+          "distinct_candidates": {
+            "0": 442,
+            "1": 66,
+            "2": 4,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "none": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 0,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 512
+          }
+        }
+      }
+    },
+    {
+      "arm": "learned_held_symbols",
+      "seed": 1531,
+      "fit": {
+        "seen_pair_accuracy": 1.0,
+        "unseen_pair_accuracy": 0.78125,
+        "false_matches": 7,
+        "missed_matches": 0
+      },
+      "cases": {
+        "single": {
+          "queries": 512,
+          "accepted": 474,
+          "abstained": 38,
+          "correct": 474,
+          "wrong": 0,
+          "correct_slot": 474,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 474,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 474,
+            "2": 38,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "ambiguous": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 492,
+          "held_symbol_contexts": 194,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 0,
+            "2": 492,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 20
+          }
+        },
+        "complementary": {
+          "queries": 512,
+          "accepted": 486,
+          "abstained": 26,
+          "correct": 486,
+          "wrong": 0,
+          "correct_slot": 486,
+          "opposite_answer": 0,
+          "correct_among_accepted": 1.0,
+          "exact_candidate_set": 486,
+          "held_symbol_contexts": 300,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 486,
+            "2": 22,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 4
+          }
+        },
+        "misleading": {
+          "queries": 512,
+          "accepted": 474,
+          "abstained": 38,
+          "correct": 0,
+          "wrong": 474,
+          "correct_slot": 0,
+          "opposite_answer": 474,
+          "correct_among_accepted": 0.0,
+          "exact_candidate_set": 474,
+          "held_symbol_contexts": 266,
+          "held_symbol_wrong": 228,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 474,
+            "2": 38,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "conflict": {
+          "queries": 512,
+          "accepted": 20,
+          "abstained": 492,
+          "correct": 10,
+          "wrong": 10,
+          "correct_slot": 10,
+          "opposite_answer": 10,
+          "correct_among_accepted": 0.5,
+          "exact_candidate_set": 492,
+          "held_symbol_contexts": 382,
+          "held_symbol_wrong": 10,
+          "distinct_candidates": {
+            "0": 492,
+            "1": 20,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "none": {
+          "queries": 512,
+          "accepted": 0,
+          "abstained": 512,
+          "correct": 0,
+          "wrong": 0,
+          "correct_slot": 0,
+          "opposite_answer": 0,
+          "correct_among_accepted": null,
+          "exact_candidate_set": 512,
+          "held_symbol_contexts": 0,
+          "held_symbol_wrong": 0,
+          "distinct_candidates": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 512
+          }
+        }
+      }
+    }
+  ]
+}
