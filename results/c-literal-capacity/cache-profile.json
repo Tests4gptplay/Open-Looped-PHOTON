@@ -1,0 +1,163 @@
+{
+  "writer_sha": "3a2c5edde2c0a5a70e516496a3dab24ff67703a75bc19e1b6fb5cfc339a3b3f2",
+  "native_only": true,
+  "batch_size": 1,
+  "decode_chars": 32,
+  "observations": {
+    "64": {
+      "prefill": {
+        "slots": 16,
+        "k_shape": [
+          1,
+          4,
+          16,
+          8
+        ],
+        "v_shape": [
+          1,
+          4,
+          16,
+          8
+        ],
+        "dtype": "torch.float32",
+        "kv_bytes": 4096,
+        "other_stream_tensor_bytes": 288
+      },
+      "after_decode": {
+        "slots": 24,
+        "k_shape": [
+          1,
+          4,
+          24,
+          8
+        ],
+        "v_shape": [
+          1,
+          4,
+          24,
+          8
+        ],
+        "dtype": "torch.float32",
+        "kv_bytes": 6144,
+        "other_stream_tensor_bytes": 288
+      },
+      "prefill_ms": [
+        148.48117999963506,
+        148.49824399971112,
+        145.93424600025173
+      ],
+      "decode_ms": [
+        74.33099299987589,
+        73.35923800019373,
+        74.22807500006456
+      ],
+      "median_prefill_ms": 148.48117999963506,
+      "median_decode_ms_per_character": 2.3196273437520176,
+      "same_path_replay_exact": true
+    },
+    "256": {
+      "prefill": {
+        "slots": 64,
+        "k_shape": [
+          1,
+          4,
+          64,
+          8
+        ],
+        "v_shape": [
+          1,
+          4,
+          64,
+          8
+        ],
+        "dtype": "torch.float32",
+        "kv_bytes": 16384,
+        "other_stream_tensor_bytes": 288
+      },
+      "after_decode": {
+        "slots": 72,
+        "k_shape": [
+          1,
+          4,
+          72,
+          8
+        ],
+        "v_shape": [
+          1,
+          4,
+          72,
+          8
+        ],
+        "dtype": "torch.float32",
+        "kv_bytes": 18432,
+        "other_stream_tensor_bytes": 288
+      },
+      "prefill_ms": [
+        615.1167930001975,
+        621.0907610002323,
+        1067.4759010003072
+      ],
+      "decode_ms": [
+        158.5749890000443,
+        147.54133900032684,
+        157.6592219998929
+      ],
+      "median_prefill_ms": 621.0907610002323,
+      "median_decode_ms_per_character": 4.926850687496653,
+      "same_path_replay_exact": true
+    },
+    "512": {
+      "prefill": {
+        "slots": 128,
+        "k_shape": [
+          1,
+          4,
+          128,
+          8
+        ],
+        "v_shape": [
+          1,
+          4,
+          128,
+          8
+        ],
+        "dtype": "torch.float32",
+        "kv_bytes": 32768,
+        "other_stream_tensor_bytes": 288
+      },
+      "after_decode": {
+        "slots": 136,
+        "k_shape": [
+          1,
+          4,
+          136,
+          8
+        ],
+        "v_shape": [
+          1,
+          4,
+          136,
+          8
+        ],
+        "dtype": "torch.float32",
+        "kv_bytes": 34816,
+        "other_stream_tensor_bytes": 288
+      },
+      "prefill_ms": [
+        2702.567861999796,
+        2697.398267999688,
+        2721.281873999942
+      ],
+      "decode_ms": [
+        173.33708200021647,
+        168.16456299966376,
+        169.84657100010736
+      ],
+      "median_prefill_ms": 2702.567861999796,
+      "median_decode_ms_per_character": 5.307705343753355,
+      "same_path_replay_exact": true
+    }
+  },
+  "torch": "2.10.0+cpu",
+  "scope": "timings include native tokens only; no external model run"
+}
