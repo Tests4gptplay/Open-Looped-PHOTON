@@ -1,0 +1,84 @@
+{
+  "train": {
+    "8441": {
+      "ordered_dataset_sha": "140913ee163c87d4ca67be3f56a3b2d5bcfaa6e9ed5f2831a9abd3db80732ca7",
+      "exact_rendered_overlap": {
+        "36/40": 0,
+        "36/64": 0,
+        "1400/40": 0,
+        "1400/64": 0,
+        "103/40": 0,
+        "103/64": 0
+      },
+      "unique_train": 1536
+    },
+    "8461": {
+      "ordered_dataset_sha": "531ba6188a0cf54c5c1d7944186652dd08e2e57ba424c50d47df0a04e4874cc9",
+      "exact_rendered_overlap": {
+        "36/40": 0,
+        "36/64": 0,
+        "1400/40": 0,
+        "1400/64": 0,
+        "103/40": 0,
+        "103/64": 0
+      },
+      "unique_train": 1536
+    },
+    "8489": {
+      "ordered_dataset_sha": "dd0ed7589e5c4ce1d471bbd0b3ea8c55b0af5e5118d69ad24f501af597c775c7",
+      "exact_rendered_overlap": {
+        "36/40": 0,
+        "36/64": 0,
+        "1400/40": 0,
+        "1400/64": 0,
+        "103/40": 0,
+        "103/64": 0
+      },
+      "unique_train": 1536
+    }
+  },
+  "held": {
+    "36/40": {
+      "fixture_sha": "837062a91d59efcf4c1dc053fe76875d905d94f9a8f698b199cedb16652f8546",
+      "near": 64,
+      "far": 64,
+      "hard": 56,
+      "rows": 896
+    },
+    "36/64": {
+      "fixture_sha": "8974a2f55cbb1763c7c8cd263e8b099a8342ff22d210f4c28cd98f7a6c3ba287",
+      "near": 64,
+      "far": 64,
+      "hard": 77,
+      "rows": 896
+    },
+    "1400/40": {
+      "fixture_sha": "a6d241249f8be1de3b45a89ea8952e244594e9e0a696d46a7ed1fbac475cffd2",
+      "near": 64,
+      "far": 64,
+      "hard": 71,
+      "rows": 896
+    },
+    "1400/64": {
+      "fixture_sha": "651699ef17b069e9c7ca927e972cebc7dfe0b20939f684db24b83c1dfb7cc8fe",
+      "near": 64,
+      "far": 64,
+      "hard": 57,
+      "rows": 896
+    },
+    "103/40": {
+      "fixture_sha": "d4b88e0e0c3cfc87621efb2c8a5f170b50b1c5aaf46bdc9026dbfcb62023c63a",
+      "near": 64,
+      "far": 64,
+      "hard": 66,
+      "rows": 896
+    },
+    "103/64": {
+      "fixture_sha": "8c434300def46a5deb118e7b6c20f6c6427234ff31841f2911d10cadc5af20d8",
+      "near": 64,
+      "far": 64,
+      "hard": 75,
+      "rows": 896
+    }
+  }
+}

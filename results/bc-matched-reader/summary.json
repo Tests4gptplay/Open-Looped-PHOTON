@@ -1,0 +1,2775 @@
+{
+  "reader_params": 31396,
+  "decisions": {
+    "two_slot_reader": null,
+    "one_slot_boundary": "C"
+  },
+  "panels": {
+    "36": {
+      "40": {
+        "scores": {
+          "B": [
+            {
+              "all": {
+                "route": 0.484375,
+                "exact": 0.0390625,
+                "joint": 0,
+                "oracle_exact": 0.046875,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.0390625,
+                "absent_stop": 0.0390625,
+                "decoy_unchanged": 0.609375,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 0.8,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0.0078125
+              },
+              "far": {
+                "route": 0.453125,
+                "exact": 0.046875,
+                "joint": 0,
+                "oracle_exact": 0.03125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.03125,
+                "absent_stop": 0.03125,
+                "decoy_unchanged": 0.5625,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 0.6666666666666666,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0.015625
+              },
+              "near": {
+                "route": 0.515625,
+                "exact": 0.03125,
+                "joint": 0,
+                "oracle_exact": 0.0625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.046875,
+                "absent_route": 0.046875,
+                "absent_stop": 0.046875,
+                "decoy_unchanged": 0.65625,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            },
+            {
+              "all": {
+                "route": 0.578125,
+                "exact": 0.03125,
+                "joint": 0,
+                "oracle_exact": 0.046875,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.3203125,
+                "absent_stop": 0.3203125,
+                "decoy_unchanged": 0.8984375,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.5625,
+                "exact": 0.046875,
+                "joint": 0,
+                "oracle_exact": 0.046875,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.34375,
+                "absent_stop": 0.34375,
+                "decoy_unchanged": 0.921875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.59375,
+                "exact": 0.015625,
+                "joint": 0,
+                "oracle_exact": 0.046875,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.296875,
+                "absent_stop": 0.296875,
+                "decoy_unchanged": 0.875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            },
+            {
+              "all": {
+                "route": 0.609375,
+                "exact": 0.03125,
+                "joint": 0,
+                "oracle_exact": 0.0390625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0390625,
+                "absent_route": 0.046875,
+                "absent_stop": 0.046875,
+                "decoy_unchanged": 0.875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 0.75,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.640625,
+                "exact": 0.015625,
+                "joint": 0,
+                "oracle_exact": 0.015625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.046875,
+                "absent_stop": 0.046875,
+                "decoy_unchanged": 0.890625,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.578125,
+                "exact": 0.046875,
+                "joint": 0,
+                "oracle_exact": 0.0625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0625,
+                "absent_route": 0.046875,
+                "absent_stop": 0.046875,
+                "decoy_unchanged": 0.859375,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 0.6666666666666666,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            }
+          ],
+          "C": [
+            {
+              "all": {
+                "route": 0.9921875,
+                "exact": 0.6484375,
+                "joint": 0.09375,
+                "oracle_exact": 0.65625,
+                "oracle_joint": 0.09375,
+                "wrong_exact": 0.0078125,
+                "absent_route": 0.828125,
+                "absent_stop": 0.828125,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.984375,
+                "boundary_pair_routed": 0.984375,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.421875,
+                  0.3828125,
+                  0.4765625
+                ],
+                "key_flip": 0.3984375
+              },
+              "far": {
+                "route": 0.984375,
+                "exact": 0.671875,
+                "joint": 0.140625,
+                "oracle_exact": 0.6875,
+                "oracle_joint": 0.140625,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.8125,
+                "absent_stop": 0.8125,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.96875,
+                "boundary_pair_routed": 0.96875,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.515625,
+                  0.421875,
+                  0.46875
+                ],
+                "key_flip": 0.390625
+              },
+              "near": {
+                "route": 1,
+                "exact": 0.625,
+                "joint": 0.046875,
+                "oracle_exact": 0.625,
+                "oracle_joint": 0.046875,
+                "wrong_exact": 0,
+                "absent_route": 0.84375,
+                "absent_stop": 0.84375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.328125,
+                  0.34375,
+                  0.484375
+                ],
+                "key_flip": 0.40625
+              }
+            },
+            {
+              "all": {
+                "route": 1,
+                "exact": 0.1171875,
+                "joint": 0,
+                "oracle_exact": 0.1171875,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0078125,
+                "absent_route": 0.671875,
+                "absent_stop": 0.671875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.9921875,
+                "boundary_pair_routed": 0.9921875,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0.0078125,
+                  0
+                ],
+                "key_flip": 0.0234375
+              },
+              "far": {
+                "route": 1,
+                "exact": 0.109375,
+                "joint": 0,
+                "oracle_exact": 0.109375,
+                "oracle_joint": 0,
+                "wrong_exact": 0,
+                "absent_route": 0.640625,
+                "absent_stop": 0.640625,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.984375,
+                "boundary_pair_routed": 0.984375,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0.015625,
+                  0
+                ],
+                "key_flip": 0.015625
+              },
+              "near": {
+                "route": 1,
+                "exact": 0.125,
+                "joint": 0,
+                "oracle_exact": 0.125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.703125,
+                "absent_stop": 0.703125,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0.03125
+              }
+            },
+            {
+              "all": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.9921875,
+                "absent_stop": 0.9921875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              },
+              "far": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.984375,
+                "absent_stop": 0.984375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              },
+              "near": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 1,
+                "absent_stop": 1,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              }
+            }
+          ]
+        },
+        "comparisons": {
+          "joint": {
+            "C_minus_B": 0.3645833333333333,
+            "bootstrap95": [
+              0.3489583333333333,
+              0.3828125
+            ],
+            "per_seed": [
+              0.09375,
+              0,
+              1
+            ]
+          },
+          "oracle_joint": {
+            "C_minus_B": 0.3645833333333333,
+            "bootstrap95": [
+              0.3489583333333333,
+              0.3828125
+            ],
+            "per_seed": [
+              0.09375,
+              0,
+              1
+            ]
+          },
+          "route": {
+            "C_minus_B": 0.44010416666666663,
+            "bootstrap95": [
+              0.390625,
+              0.4921875
+            ],
+            "per_seed": [
+              0.5078125,
+              0.421875,
+              0.390625
+            ]
+          },
+          "boundary_pair_oracle": {
+            "C_minus_B": 0.9921875,
+            "bootstrap95": [
+              0.9817708333333334,
+              1
+            ],
+            "per_seed": [
+              0.984375,
+              0.9921875,
+              1
+            ]
+          },
+          "boundary_pair_routed": {
+            "C_minus_B": 0.9921875,
+            "bootstrap95": [
+              0.9817708333333334,
+              1
+            ],
+            "per_seed": [
+              0.984375,
+              0.9921875,
+              1
+            ]
+          }
+        }
+      },
+      "64": {
+        "scores": {
+          "B": [
+            {
+              "all": {
+                "route": 0.34375,
+                "exact": 0.0234375,
+                "joint": 0,
+                "oracle_exact": 0.0703125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0234375,
+                "absent_route": 0.015625,
+                "absent_stop": 0.015625,
+                "decoy_unchanged": 0.8359375,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 0.3333333333333333,
+                "field_pairs": [
+                  0,
+                  0.0078125,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.359375,
+                "exact": 0.03125,
+                "joint": 0,
+                "oracle_exact": 0.109375,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0,
+                "absent_stop": 0,
+                "decoy_unchanged": 0.8125,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 0.5,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.328125,
+                "exact": 0.015625,
+                "joint": 0,
+                "oracle_exact": 0.03125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.03125,
+                "absent_stop": 0.03125,
+                "decoy_unchanged": 0.859375,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 0,
+                "field_pairs": [
+                  0,
+                  0.015625,
+                  0
+                ],
+                "key_flip": 0
+              }
+            },
+            {
+              "all": {
+                "route": 0.5,
+                "exact": 0,
+                "joint": 0,
+                "oracle_exact": 0.0078125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.140625,
+                "absent_stop": 0.140625,
+                "decoy_unchanged": 0.9609375,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": null,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.46875,
+                "exact": 0,
+                "joint": 0,
+                "oracle_exact": 0,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.125,
+                "absent_stop": 0.125,
+                "decoy_unchanged": 0.96875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": null,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.53125,
+                "exact": 0,
+                "joint": 0,
+                "oracle_exact": 0.015625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.046875,
+                "absent_route": 0.15625,
+                "absent_stop": 0.15625,
+                "decoy_unchanged": 0.953125,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": null,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            },
+            {
+              "all": {
+                "route": 0.3515625,
+                "exact": 0.015625,
+                "joint": 0,
+                "oracle_exact": 0.03125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0546875,
+                "absent_route": 0.0078125,
+                "absent_stop": 0.0078125,
+                "decoy_unchanged": 0.9140625,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.34375,
+                "exact": 0.03125,
+                "joint": 0,
+                "oracle_exact": 0.03125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.046875,
+                "absent_route": 0,
+                "absent_stop": 0,
+                "decoy_unchanged": 0.890625,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.359375,
+                "exact": 0,
+                "joint": 0,
+                "oracle_exact": 0.03125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0625,
+                "absent_route": 0.015625,
+                "absent_stop": 0.015625,
+                "decoy_unchanged": 0.9375,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": null,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            }
+          ],
+          "C": [
+            {
+              "all": {
+                "route": 0.984375,
+                "exact": 0.671875,
+                "joint": 0.15625,
+                "oracle_exact": 0.6796875,
+                "oracle_joint": 0.1640625,
+                "wrong_exact": 0.0078125,
+                "absent_route": 0.71875,
+                "absent_stop": 0.71875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 0.984375,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.453125,
+                  0.5,
+                  0.515625
+                ],
+                "key_flip": 0.4140625
+              },
+              "far": {
+                "route": 0.984375,
+                "exact": 0.6875,
+                "joint": 0.171875,
+                "oracle_exact": 0.6875,
+                "oracle_joint": 0.171875,
+                "wrong_exact": 0,
+                "absent_route": 0.75,
+                "absent_stop": 0.75,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 0.984375,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.421875,
+                  0.5,
+                  0.578125
+                ],
+                "key_flip": 0.4375
+              },
+              "near": {
+                "route": 0.984375,
+                "exact": 0.65625,
+                "joint": 0.140625,
+                "oracle_exact": 0.671875,
+                "oracle_joint": 0.15625,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.6875,
+                "absent_stop": 0.6875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 0.984375,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.484375,
+                  0.5,
+                  0.453125
+                ],
+                "key_flip": 0.390625
+              }
+            },
+            {
+              "all": {
+                "route": 0.9921875,
+                "exact": 0.1796875,
+                "joint": 0,
+                "oracle_exact": 0.1796875,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0078125,
+                "absent_route": 0.59375,
+                "absent_stop": 0.59375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 0.9921875,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.0234375,
+                  0.0078125,
+                  0.015625
+                ],
+                "key_flip": 0.0234375
+              },
+              "far": {
+                "route": 0.984375,
+                "exact": 0.15625,
+                "joint": 0,
+                "oracle_exact": 0.15625,
+                "oracle_joint": 0,
+                "wrong_exact": 0,
+                "absent_route": 0.578125,
+                "absent_stop": 0.578125,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 0.984375,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.03125,
+                  0,
+                  0.015625
+                ],
+                "key_flip": 0.015625
+              },
+              "near": {
+                "route": 1,
+                "exact": 0.203125,
+                "joint": 0,
+                "oracle_exact": 0.203125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.609375,
+                "absent_stop": 0.609375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.015625,
+                  0.015625,
+                  0.015625
+                ],
+                "key_flip": 0.03125
+              }
+            },
+            {
+              "all": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.8984375,
+                "absent_stop": 0.8984375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              },
+              "far": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.90625,
+                "absent_stop": 0.90625,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              },
+              "near": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.890625,
+                "absent_stop": 0.890625,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              }
+            }
+          ]
+        },
+        "comparisons": {
+          "joint": {
+            "C_minus_B": 0.38541666666666663,
+            "bootstrap95": [
+              0.3645833333333333,
+              0.40625
+            ],
+            "per_seed": [
+              0.15625,
+              0,
+              1
+            ]
+          },
+          "oracle_joint": {
+            "C_minus_B": 0.3880208333333333,
+            "bootstrap95": [
+              0.3671875,
+              0.4114583333333333
+            ],
+            "per_seed": [
+              0.1640625,
+              0,
+              1
+            ]
+          },
+          "route": {
+            "C_minus_B": 0.59375,
+            "bootstrap95": [
+              0.5442708333333333,
+              0.6432291666666666
+            ],
+            "per_seed": [
+              0.640625,
+              0.4921875,
+              0.6484375
+            ]
+          },
+          "boundary_pair_oracle": {
+            "C_minus_B": 1,
+            "bootstrap95": [
+              1,
+              1
+            ],
+            "per_seed": [
+              1,
+              1,
+              1
+            ]
+          },
+          "boundary_pair_routed": {
+            "C_minus_B": 0.9921875,
+            "bootstrap95": [
+              0.9817708333333334,
+              1
+            ],
+            "per_seed": [
+              0.984375,
+              0.9921875,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "1400": {
+      "40": {
+        "scores": {
+          "B": [
+            {
+              "all": {
+                "route": 0.3984375,
+                "exact": 0.046875,
+                "joint": 0,
+                "oracle_exact": 0.0859375,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0234375,
+                "absent_route": 0.0625,
+                "absent_stop": 0.0625,
+                "decoy_unchanged": 0.6875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0.0078125
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.359375,
+                "exact": 0.046875,
+                "joint": 0,
+                "oracle_exact": 0.09375,
+                "oracle_joint": 0,
+                "wrong_exact": 0,
+                "absent_route": 0.078125,
+                "absent_stop": 0.078125,
+                "decoy_unchanged": 0.578125,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0.015625
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.4375,
+                "exact": 0.046875,
+                "joint": 0,
+                "oracle_exact": 0.078125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.046875,
+                "absent_route": 0.046875,
+                "absent_stop": 0.046875,
+                "decoy_unchanged": 0.796875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            },
+            {
+              "all": {
+                "route": 0.6953125,
+                "exact": 0.0234375,
+                "joint": 0,
+                "oracle_exact": 0.0390625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0234375,
+                "absent_route": 0.203125,
+                "absent_stop": 0.203125,
+                "decoy_unchanged": 0.90625,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.703125,
+                "exact": 0.015625,
+                "joint": 0,
+                "oracle_exact": 0.03125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.265625,
+                "absent_stop": 0.265625,
+                "decoy_unchanged": 0.90625,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.6875,
+                "exact": 0.03125,
+                "joint": 0,
+                "oracle_exact": 0.046875,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.140625,
+                "absent_stop": 0.140625,
+                "decoy_unchanged": 0.90625,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            },
+            {
+              "all": {
+                "route": 0.546875,
+                "exact": 0.0234375,
+                "joint": 0,
+                "oracle_exact": 0.03125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.046875,
+                "absent_route": 0.0625,
+                "absent_stop": 0.0625,
+                "decoy_unchanged": 0.9296875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.5,
+                "exact": 0.046875,
+                "joint": 0,
+                "oracle_exact": 0.046875,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0625,
+                "absent_route": 0.0625,
+                "absent_stop": 0.0625,
+                "decoy_unchanged": 0.921875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.59375,
+                "exact": 0,
+                "joint": 0,
+                "oracle_exact": 0.015625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.0625,
+                "absent_stop": 0.0625,
+                "decoy_unchanged": 0.9375,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": null,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            }
+          ],
+          "C": [
+            {
+              "all": {
+                "route": 0.9921875,
+                "exact": 0.6171875,
+                "joint": 0.140625,
+                "oracle_exact": 0.6171875,
+                "oracle_joint": 0.140625,
+                "wrong_exact": 0,
+                "absent_route": 0.859375,
+                "absent_stop": 0.859375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.9921875,
+                "boundary_pair_routed": 0.9921875,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.40625,
+                  0.40625,
+                  0.4375
+                ],
+                "key_flip": 0.3671875
+              },
+              "far": {
+                "route": 0.984375,
+                "exact": 0.625,
+                "joint": 0.15625,
+                "oracle_exact": 0.625,
+                "oracle_joint": 0.15625,
+                "wrong_exact": 0,
+                "absent_route": 0.875,
+                "absent_stop": 0.875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.984375,
+                "boundary_pair_routed": 0.984375,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.4375,
+                  0.40625,
+                  0.4375
+                ],
+                "key_flip": 0.375
+              },
+              "near": {
+                "route": 1,
+                "exact": 0.609375,
+                "joint": 0.125,
+                "oracle_exact": 0.609375,
+                "oracle_joint": 0.125,
+                "wrong_exact": 0,
+                "absent_route": 0.84375,
+                "absent_stop": 0.84375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.375,
+                  0.40625,
+                  0.4375
+                ],
+                "key_flip": 0.359375
+              }
+            },
+            {
+              "all": {
+                "route": 1,
+                "exact": 0.109375,
+                "joint": 0,
+                "oracle_exact": 0.109375,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0078125,
+                "absent_route": 0.7265625,
+                "absent_stop": 0.7265625,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.9921875,
+                "boundary_pair_routed": 0.9921875,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0.015625
+                ],
+                "key_flip": 0.015625
+              },
+              "far": {
+                "route": 1,
+                "exact": 0.125,
+                "joint": 0,
+                "oracle_exact": 0.125,
+                "oracle_joint": 0,
+                "wrong_exact": 0,
+                "absent_route": 0.703125,
+                "absent_stop": 0.703125,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.984375,
+                "boundary_pair_routed": 0.984375,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0.015625
+                ],
+                "key_flip": 0.015625
+              },
+              "near": {
+                "route": 1,
+                "exact": 0.09375,
+                "joint": 0,
+                "oracle_exact": 0.09375,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.75,
+                "absent_stop": 0.75,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0.015625
+                ],
+                "key_flip": 0.015625
+              }
+            },
+            {
+              "all": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.9765625,
+                "absent_stop": 0.9765625,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              },
+              "far": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.96875,
+                "absent_stop": 0.96875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              },
+              "near": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.984375,
+                "absent_stop": 0.984375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              }
+            }
+          ]
+        },
+        "comparisons": {
+          "joint": {
+            "C_minus_B": 0.3802083333333333,
+            "bootstrap95": [
+              0.36197916666666663,
+              0.40104166666666663
+            ],
+            "per_seed": [
+              0.140625,
+              0,
+              1
+            ]
+          },
+          "oracle_joint": {
+            "C_minus_B": 0.3802083333333333,
+            "bootstrap95": [
+              0.36197916666666663,
+              0.40104166666666663
+            ],
+            "per_seed": [
+              0.140625,
+              0,
+              1
+            ]
+          },
+          "route": {
+            "C_minus_B": 0.4505208333333333,
+            "bootstrap95": [
+              0.4036458333333333,
+              0.5
+            ],
+            "per_seed": [
+              0.59375,
+              0.3046875,
+              0.453125
+            ]
+          },
+          "boundary_pair_oracle": {
+            "C_minus_B": 0.9947916666666666,
+            "bootstrap95": [
+              0.9869791666666666,
+              1
+            ],
+            "per_seed": [
+              0.9921875,
+              0.9921875,
+              1
+            ]
+          },
+          "boundary_pair_routed": {
+            "C_minus_B": 0.9947916666666666,
+            "bootstrap95": [
+              0.9869791666666666,
+              1
+            ],
+            "per_seed": [
+              0.9921875,
+              0.9921875,
+              1
+            ]
+          }
+        }
+      },
+      "64": {
+        "scores": {
+          "B": [
+            {
+              "all": {
+                "route": 0.3515625,
+                "exact": 0.0390625,
+                "joint": 0,
+                "oracle_exact": 0.0859375,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0234375,
+                "absent_route": 0.0234375,
+                "absent_stop": 0.0234375,
+                "decoy_unchanged": 0.703125,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0.0078125,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.3125,
+                "exact": 0.046875,
+                "joint": 0,
+                "oracle_exact": 0.078125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.015625,
+                "absent_stop": 0.015625,
+                "decoy_unchanged": 0.671875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0.015625,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.390625,
+                "exact": 0.03125,
+                "joint": 0,
+                "oracle_exact": 0.09375,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.03125,
+                "absent_stop": 0.03125,
+                "decoy_unchanged": 0.734375,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            },
+            {
+              "all": {
+                "route": 0.5390625,
+                "exact": 0.015625,
+                "joint": 0,
+                "oracle_exact": 0.0390625,
+                "oracle_joint": 0,
+                "wrong_exact": 0,
+                "absent_route": 0.140625,
+                "absent_stop": 0.140625,
+                "decoy_unchanged": 0.9140625,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0.015625,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.46875,
+                "exact": 0.03125,
+                "joint": 0,
+                "oracle_exact": 0.0625,
+                "oracle_joint": 0,
+                "wrong_exact": 0,
+                "absent_route": 0.171875,
+                "absent_stop": 0.171875,
+                "decoy_unchanged": 0.921875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0.03125,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.609375,
+                "exact": 0,
+                "joint": 0,
+                "oracle_exact": 0.015625,
+                "oracle_joint": 0,
+                "wrong_exact": 0,
+                "absent_route": 0.109375,
+                "absent_stop": 0.109375,
+                "decoy_unchanged": 0.90625,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": null,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            },
+            {
+              "all": {
+                "route": 0.3671875,
+                "exact": 0.0234375,
+                "joint": 0,
+                "oracle_exact": 0.03125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0234375,
+                "absent_route": 0.015625,
+                "absent_stop": 0.015625,
+                "decoy_unchanged": 0.9296875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0.0078125
+              },
+              "far": {
+                "route": 0.328125,
+                "exact": 0.03125,
+                "joint": 0,
+                "oracle_exact": 0.03125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.015625,
+                "absent_stop": 0.015625,
+                "decoy_unchanged": 0.9375,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0.015625
+              },
+              "near": {
+                "route": 0.40625,
+                "exact": 0.015625,
+                "joint": 0,
+                "oracle_exact": 0.03125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.015625,
+                "absent_stop": 0.015625,
+                "decoy_unchanged": 0.921875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            }
+          ],
+          "C": [
+            {
+              "all": {
+                "route": 0.9765625,
+                "exact": 0.6015625,
+                "joint": 0.1328125,
+                "oracle_exact": 0.6171875,
+                "oracle_joint": 0.1484375,
+                "wrong_exact": 0.0078125,
+                "absent_route": 0.7734375,
+                "absent_stop": 0.7734375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 0.96875,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.4296875,
+                  0.40625,
+                  0.4453125
+                ],
+                "key_flip": 0.375
+              },
+              "far": {
+                "route": 0.984375,
+                "exact": 0.578125,
+                "joint": 0.140625,
+                "oracle_exact": 0.578125,
+                "oracle_joint": 0.140625,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.75,
+                "absent_stop": 0.75,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 0.984375,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.46875,
+                  0.34375,
+                  0.4375
+                ],
+                "key_flip": 0.3125
+              },
+              "near": {
+                "route": 0.96875,
+                "exact": 0.625,
+                "joint": 0.125,
+                "oracle_exact": 0.65625,
+                "oracle_joint": 0.15625,
+                "wrong_exact": 0,
+                "absent_route": 0.796875,
+                "absent_stop": 0.796875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 0.953125,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.390625,
+                  0.46875,
+                  0.453125
+                ],
+                "key_flip": 0.4375
+              }
+            },
+            {
+              "all": {
+                "route": 0.9921875,
+                "exact": 0.125,
+                "joint": 0,
+                "oracle_exact": 0.125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.5078125,
+                "absent_stop": 0.5078125,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.984375,
+                "boundary_pair_routed": 0.9765625,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.015625,
+                  0,
+                  0.0234375
+                ],
+                "key_flip": 0.0078125
+              },
+              "far": {
+                "route": 1,
+                "exact": 0.171875,
+                "joint": 0,
+                "oracle_exact": 0.171875,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.53125,
+                "absent_stop": 0.53125,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.96875,
+                "boundary_pair_routed": 0.96875,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0.046875
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.984375,
+                "exact": 0.078125,
+                "joint": 0,
+                "oracle_exact": 0.078125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.484375,
+                "absent_stop": 0.484375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 0.984375,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.03125,
+                  0,
+                  0
+                ],
+                "key_flip": 0.015625
+              }
+            },
+            {
+              "all": {
+                "route": 1,
+                "exact": 1,
+                "joint": 0.9921875,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.8984375,
+                "absent_stop": 0.8984375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 0.9921875
+              },
+              "far": {
+                "route": 1,
+                "exact": 1,
+                "joint": 0.984375,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.875,
+                "absent_stop": 0.875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 0.984375
+              },
+              "near": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.921875,
+                "absent_stop": 0.921875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              }
+            }
+          ]
+        },
+        "comparisons": {
+          "joint": {
+            "C_minus_B": 0.375,
+            "bootstrap95": [
+              0.3567708333333333,
+              0.3958333333333333
+            ],
+            "per_seed": [
+              0.1328125,
+              0,
+              0.9921875
+            ]
+          },
+          "oracle_joint": {
+            "C_minus_B": 0.3828125,
+            "bootstrap95": [
+              0.3645833333333333,
+              0.4036458333333333
+            ],
+            "per_seed": [
+              0.1484375,
+              0,
+              1
+            ]
+          },
+          "route": {
+            "C_minus_B": 0.5703125,
+            "bootstrap95": [
+              0.5130208333333334,
+              0.6276041666666666
+            ],
+            "per_seed": [
+              0.625,
+              0.453125,
+              0.6328125
+            ]
+          },
+          "boundary_pair_oracle": {
+            "C_minus_B": 0.9947916666666666,
+            "bootstrap95": [
+              0.9869791666666666,
+              1
+            ],
+            "per_seed": [
+              1,
+              0.984375,
+              1
+            ]
+          },
+          "boundary_pair_routed": {
+            "C_minus_B": 0.9817708333333334,
+            "bootstrap95": [
+              0.96875,
+              0.9947916666666666
+            ],
+            "per_seed": [
+              0.96875,
+              0.9765625,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "103": {
+      "40": {
+        "scores": {
+          "B": [
+            {
+              "all": {
+                "route": 0.484375,
+                "exact": 0.0546875,
+                "joint": 0,
+                "oracle_exact": 0.140625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0390625,
+                "absent_route": 0.046875,
+                "absent_stop": 0.046875,
+                "decoy_unchanged": 0.6953125,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0.0078125
+              },
+              "far": {
+                "route": 0.5,
+                "exact": 0.03125,
+                "joint": 0,
+                "oracle_exact": 0.15625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.0625,
+                "absent_stop": 0.0625,
+                "decoy_unchanged": 0.6875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.46875,
+                "exact": 0.078125,
+                "joint": 0,
+                "oracle_exact": 0.125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0625,
+                "absent_route": 0.03125,
+                "absent_stop": 0.03125,
+                "decoy_unchanged": 0.703125,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0.015625
+              }
+            },
+            {
+              "all": {
+                "route": 0.6796875,
+                "exact": 0.015625,
+                "joint": 0,
+                "oracle_exact": 0.0390625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0078125,
+                "absent_route": 0.265625,
+                "absent_stop": 0.265625,
+                "decoy_unchanged": 0.921875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.65625,
+                "exact": 0.015625,
+                "joint": 0,
+                "oracle_exact": 0.03125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.234375,
+                "absent_stop": 0.234375,
+                "decoy_unchanged": 0.9375,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.703125,
+                "exact": 0.015625,
+                "joint": 0,
+                "oracle_exact": 0.046875,
+                "oracle_joint": 0,
+                "wrong_exact": 0,
+                "absent_route": 0.296875,
+                "absent_stop": 0.296875,
+                "decoy_unchanged": 0.90625,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            },
+            {
+              "all": {
+                "route": 0.578125,
+                "exact": 0.0390625,
+                "joint": 0,
+                "oracle_exact": 0.0390625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0234375,
+                "absent_route": 0.046875,
+                "absent_stop": 0.046875,
+                "decoy_unchanged": 0.921875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.625,
+                "exact": 0.0625,
+                "joint": 0,
+                "oracle_exact": 0.0625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.046875,
+                "absent_stop": 0.046875,
+                "decoy_unchanged": 0.921875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.53125,
+                "exact": 0.015625,
+                "joint": 0,
+                "oracle_exact": 0.015625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.046875,
+                "absent_stop": 0.046875,
+                "decoy_unchanged": 0.921875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            }
+          ],
+          "C": [
+            {
+              "all": {
+                "route": 1,
+                "exact": 0.75,
+                "joint": 0.1640625,
+                "oracle_exact": 0.75,
+                "oracle_joint": 0.1640625,
+                "wrong_exact": 0,
+                "absent_route": 0.8359375,
+                "absent_stop": 0.8359375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.4921875,
+                  0.4609375,
+                  0.6171875
+                ],
+                "key_flip": 0.5859375
+              },
+              "far": {
+                "route": 1,
+                "exact": 0.734375,
+                "joint": 0.109375,
+                "oracle_exact": 0.734375,
+                "oracle_joint": 0.109375,
+                "wrong_exact": 0,
+                "absent_route": 0.859375,
+                "absent_stop": 0.859375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.484375,
+                  0.46875,
+                  0.578125
+                ],
+                "key_flip": 0.546875
+              },
+              "near": {
+                "route": 1,
+                "exact": 0.765625,
+                "joint": 0.21875,
+                "oracle_exact": 0.765625,
+                "oracle_joint": 0.21875,
+                "wrong_exact": 0,
+                "absent_route": 0.8125,
+                "absent_stop": 0.8125,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.5,
+                  0.453125,
+                  0.65625
+                ],
+                "key_flip": 0.625
+              }
+            },
+            {
+              "all": {
+                "route": 0.9921875,
+                "exact": 0.140625,
+                "joint": 0,
+                "oracle_exact": 0.140625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.6328125,
+                "absent_stop": 0.6328125,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 0.9921875,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.015625,
+                  0.0078125,
+                  0.0078125
+                ],
+                "key_flip": 0.0078125
+              },
+              "far": {
+                "route": 1,
+                "exact": 0.15625,
+                "joint": 0,
+                "oracle_exact": 0.15625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.640625,
+                "absent_stop": 0.640625,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.015625,
+                  0.015625,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.984375,
+                "exact": 0.125,
+                "joint": 0,
+                "oracle_exact": 0.125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.625,
+                "absent_stop": 0.625,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 0.984375,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.015625,
+                  0,
+                  0.015625
+                ],
+                "key_flip": 0.015625
+              }
+            },
+            {
+              "all": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.96875,
+                "absent_stop": 0.96875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              },
+              "far": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.96875,
+                "absent_stop": 0.96875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              },
+              "near": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.96875,
+                "absent_stop": 0.96875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              }
+            }
+          ]
+        },
+        "comparisons": {
+          "joint": {
+            "C_minus_B": 0.3880208333333333,
+            "bootstrap95": [
+              0.3671875,
+              0.40885416666666663
+            ],
+            "per_seed": [
+              0.1640625,
+              0,
+              1
+            ]
+          },
+          "oracle_joint": {
+            "C_minus_B": 0.3880208333333333,
+            "bootstrap95": [
+              0.3671875,
+              0.40885416666666663
+            ],
+            "per_seed": [
+              0.1640625,
+              0,
+              1
+            ]
+          },
+          "route": {
+            "C_minus_B": 0.41666666666666663,
+            "bootstrap95": [
+              0.3671875,
+              0.46875
+            ],
+            "per_seed": [
+              0.515625,
+              0.3125,
+              0.421875
+            ]
+          },
+          "boundary_pair_oracle": {
+            "C_minus_B": 1,
+            "bootstrap95": [
+              1,
+              1
+            ],
+            "per_seed": [
+              1,
+              1,
+              1
+            ]
+          },
+          "boundary_pair_routed": {
+            "C_minus_B": 0.9973958333333334,
+            "bootstrap95": [
+              0.9921875,
+              1
+            ],
+            "per_seed": [
+              1,
+              0.9921875,
+              1
+            ]
+          }
+        }
+      },
+      "64": {
+        "scores": {
+          "B": [
+            {
+              "all": {
+                "route": 0.328125,
+                "exact": 0.0234375,
+                "joint": 0,
+                "oracle_exact": 0.078125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.015625,
+                "absent_stop": 0.015625,
+                "decoy_unchanged": 0.7890625,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 0.3333333333333333,
+                "field_pairs": [
+                  0,
+                  0.0078125,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.296875,
+                "exact": 0.015625,
+                "joint": 0,
+                "oracle_exact": 0.09375,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.015625,
+                "absent_stop": 0.015625,
+                "decoy_unchanged": 0.75,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 0,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.359375,
+                "exact": 0.03125,
+                "joint": 0,
+                "oracle_exact": 0.0625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.015625,
+                "absent_stop": 0.015625,
+                "decoy_unchanged": 0.828125,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 0.5,
+                "field_pairs": [
+                  0,
+                  0.015625,
+                  0
+                ],
+                "key_flip": 0
+              }
+            },
+            {
+              "all": {
+                "route": 0.46875,
+                "exact": 0.046875,
+                "joint": 0,
+                "oracle_exact": 0.046875,
+                "oracle_joint": 0,
+                "wrong_exact": 0.0234375,
+                "absent_route": 0.140625,
+                "absent_stop": 0.140625,
+                "decoy_unchanged": 0.90625,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 0.6666666666666666,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.484375,
+                "exact": 0.0625,
+                "joint": 0,
+                "oracle_exact": 0.0625,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.15625,
+                "absent_stop": 0.15625,
+                "decoy_unchanged": 0.9375,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 0.75,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.453125,
+                "exact": 0.03125,
+                "joint": 0,
+                "oracle_exact": 0.03125,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.125,
+                "absent_stop": 0.125,
+                "decoy_unchanged": 0.875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 0.5,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              }
+            },
+            {
+              "all": {
+                "route": 0.390625,
+                "exact": 0.03125,
+                "joint": 0,
+                "oracle_exact": 0.0234375,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.015625,
+                "absent_stop": 0.015625,
+                "decoy_unchanged": 0.9375,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0.0078125,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "far": {
+                "route": 0.421875,
+                "exact": 0,
+                "joint": 0,
+                "oracle_exact": 0,
+                "oracle_joint": 0,
+                "wrong_exact": 0.03125,
+                "absent_route": 0.015625,
+                "absent_stop": 0.015625,
+                "decoy_unchanged": 0.953125,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": null,
+                "field_pairs": [
+                  0,
+                  0,
+                  0
+                ],
+                "key_flip": 0
+              },
+              "near": {
+                "route": 0.359375,
+                "exact": 0.0625,
+                "joint": 0,
+                "oracle_exact": 0.046875,
+                "oracle_joint": 0,
+                "wrong_exact": 0,
+                "absent_route": 0.015625,
+                "absent_stop": 0.015625,
+                "decoy_unchanged": 0.921875,
+                "first_slot_changed": 0,
+                "boundary_pair_oracle": 0,
+                "boundary_pair_routed": 0,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0.015625,
+                  0
+                ],
+                "key_flip": 0
+              }
+            }
+          ],
+          "C": [
+            {
+              "all": {
+                "route": 0.9921875,
+                "exact": 0.6171875,
+                "joint": 0.125,
+                "oracle_exact": 0.625,
+                "oracle_joint": 0.1328125,
+                "wrong_exact": 0.0078125,
+                "absent_route": 0.734375,
+                "absent_stop": 0.734375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.984375,
+                "boundary_pair_routed": 0.96875,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.4453125,
+                  0.3671875,
+                  0.484375
+                ],
+                "key_flip": 0.375
+              },
+              "far": {
+                "route": 0.984375,
+                "exact": 0.546875,
+                "joint": 0.109375,
+                "oracle_exact": 0.5625,
+                "oracle_joint": 0.125,
+                "wrong_exact": 0,
+                "absent_route": 0.703125,
+                "absent_stop": 0.703125,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.96875,
+                "boundary_pair_routed": 0.9375,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.359375,
+                  0.359375,
+                  0.453125
+                ],
+                "key_flip": 0.34375
+              },
+              "near": {
+                "route": 1,
+                "exact": 0.6875,
+                "joint": 0.140625,
+                "oracle_exact": 0.6875,
+                "oracle_joint": 0.140625,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.765625,
+                "absent_stop": 0.765625,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.53125,
+                  0.375,
+                  0.515625
+                ],
+                "key_flip": 0.40625
+              }
+            },
+            {
+              "all": {
+                "route": 1,
+                "exact": 0.109375,
+                "joint": 0,
+                "oracle_exact": 0.109375,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.640625,
+                "absent_stop": 0.640625,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.9921875,
+                "boundary_pair_routed": 0.984375,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.0078125,
+                  0,
+                  0.0078125
+                ],
+                "key_flip": 0.0234375
+              },
+              "far": {
+                "route": 1,
+                "exact": 0.109375,
+                "joint": 0,
+                "oracle_exact": 0.109375,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.625,
+                "absent_stop": 0.625,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0,
+                  0,
+                  0.015625
+                ],
+                "key_flip": 0.03125
+              },
+              "near": {
+                "route": 1,
+                "exact": 0.109375,
+                "joint": 0,
+                "oracle_exact": 0.109375,
+                "oracle_joint": 0,
+                "wrong_exact": 0.015625,
+                "absent_route": 0.65625,
+                "absent_stop": 0.65625,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 0.984375,
+                "boundary_pair_routed": 0.96875,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  0.015625,
+                  0,
+                  0
+                ],
+                "key_flip": 0.015625
+              }
+            },
+            {
+              "all": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.9296875,
+                "absent_stop": 0.9296875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              },
+              "far": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.984375,
+                "absent_stop": 0.984375,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              },
+              "near": {
+                "route": 1,
+                "exact": 1,
+                "joint": 1,
+                "oracle_exact": 1,
+                "oracle_joint": 1,
+                "wrong_exact": 0,
+                "absent_route": 0.875,
+                "absent_stop": 0.875,
+                "decoy_unchanged": 1,
+                "first_slot_changed": 1,
+                "boundary_pair_oracle": 1,
+                "boundary_pair_routed": 1,
+                "decoy_retention_given_correct": 1,
+                "field_pairs": [
+                  1,
+                  1,
+                  1
+                ],
+                "key_flip": 1
+              }
+            }
+          ]
+        },
+        "comparisons": {
+          "joint": {
+            "C_minus_B": 0.375,
+            "bootstrap95": [
+              0.3567708333333333,
+              0.3958333333333333
+            ],
+            "per_seed": [
+              0.125,
+              0,
+              1
+            ]
+          },
+          "oracle_joint": {
+            "C_minus_B": 0.37760416666666663,
+            "bootstrap95": [
+              0.359375,
+              0.3984375
+            ],
+            "per_seed": [
+              0.1328125,
+              0,
+              1
+            ]
+          },
+          "route": {
+            "C_minus_B": 0.6015625,
+            "bootstrap95": [
+              0.5494791666666666,
+              0.6510416666666666
+            ],
+            "per_seed": [
+              0.6640625,
+              0.53125,
+              0.609375
+            ]
+          },
+          "boundary_pair_oracle": {
+            "C_minus_B": 0.9921875,
+            "bootstrap95": [
+              0.9817708333333334,
+              1
+            ],
+            "per_seed": [
+              0.984375,
+              0.9921875,
+              1
+            ]
+          },
+          "boundary_pair_routed": {
+            "C_minus_B": 0.984375,
+            "bootstrap95": [
+              0.9713541666666666,
+              0.9947916666666666
+            ],
+            "per_seed": [
+              0.96875,
+              0.984375,
+              1
+            ]
+          }
+        }
+      }
+    }
+  }
+}
