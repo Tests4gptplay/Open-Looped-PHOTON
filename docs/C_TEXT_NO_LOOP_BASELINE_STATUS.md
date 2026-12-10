@@ -41,7 +41,11 @@ A later workspace attachment returned the older sealed update-176 checkpoint,
 not the previously verified update-1,024 or update-1,040 restorable files.
 Their measurements and digests are historical and remain valid; those files
 are not currently accessible. The same no-Loop schedule restarted from the
-available update-176 checkpoint. No off-workspace backup was confirmed.
+available update-176 checkpoint. Update 1,024 has since been rebuilt and
+independently reloaded, with the four published book means exactly reproduced.
+The new serialized checkpoint SHA-256 is
+`28d20ea5c61ed6bd76f6770b02db317ea68ec26580856ee25da51861f12e2866`.
+Append-only continuation resumed from it. No off-workspace backup was confirmed.
 
 ### Matched comparison at 1,024 updates
 
