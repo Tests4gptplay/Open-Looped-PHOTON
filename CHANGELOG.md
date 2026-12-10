@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Blind prefix transfer and explicit cue-switch audit
+
+- Two unseen books retain next-character gains but miss the full-suffix transfer criterion. Explicit anchor switches locate both competing slots, but the unchanged readout does not pass paired whole-suffix accuracy. [Protocol, raw panels and no-promotion decision](docs/PREFIX_ANCHOR_RESULTS.md).
+
 ## 2026-12-10 — Opt-in visible-prefix natural continuation
 
 - A naturally observed word prefix addresses two latent slots. A conservative probability mix clears the held correct/wrong/survey gate; the more aggressive mode does not. [Tested checkpoint, opt-in command and limitations](docs/NATURAL_PREFIX_ADDRESS.md). No default change.

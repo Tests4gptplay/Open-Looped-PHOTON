@@ -1,0 +1,34 @@
+{
+  "blind_pass": {
+    "1342": false,
+    "113": false
+  },
+  "explicit": {
+    "alice": {
+      "address_pair": 1.0,
+      "exact_pair": 0.07017543990361064,
+      "other_pair": 0.0,
+      "zero_pair": 0.0,
+      "nll_gain": 0.04434158456952948,
+      "negative_unchanged": 1.0,
+      "pairs": 114,
+      "negative_rows": 342,
+      "worst_harm": 0.00903940200805664,
+      "pass": false
+    },
+    "oz": {
+      "address_pair": 1.0,
+      "exact_pair": 0.09482758864760399,
+      "other_pair": 0.0,
+      "zero_pair": 0.0,
+      "nll_gain": 0.05014318998517661,
+      "negative_unchanged": 1.0,
+      "pairs": 116,
+      "negative_rows": 348,
+      "worst_harm": 0.009040355682373047,
+      "pass": false
+    }
+  },
+  "anchor_optin": false,
+  "head_sha": "ad30d8b84dc4bc0512cbf659dd7c752f3dc53381547a2d8dd2f2e8b736d4b9c3"
+}

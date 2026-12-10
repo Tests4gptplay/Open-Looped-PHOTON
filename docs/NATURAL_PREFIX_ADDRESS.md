@@ -66,3 +66,5 @@ python experiments/verify_natural_prefix_optin.py alice.txt oz.txt \
   checkpoints/natural-top2-width/natural-top2-16-1501.pt \
   checkpoints/natural-prefix-address/cue-1501.pt results/natural-prefix-address/seed-1501.json
 ```
+
+[Later blind transfer: next-character gains hold on two new books, but full-suffix validation does not](PREFIX_ANCHOR_RESULTS.md). This remains a narrow experimental opt-in.
