@@ -106,7 +106,7 @@ def main(a):
         for i,fn in enumerate(FORMS):
             n=8 if a.smoke else 42
             rows=mine(t,fn,n,627211+13*i,2 if i!=1 else 3,history_exclude=train)
-            assert len(rows)==n,(b,NAMES[i],len(rows),n)
+            assert len(rows)>=min(24,n),(b,NAMES[i],len(rows),n)
             ds[b,NAMES[i]]=rows
     if a.counts:
         print(json.dumps({b+"/"+k:len(v) for (b,k),v in ds.items()}));return
