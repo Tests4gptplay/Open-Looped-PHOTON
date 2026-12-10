@@ -1,5 +1,7 @@
 # v0.8-C: named accepted-blend baseline
 
+The default for subsequent **marked-key retrieval** is the paired C writer and trained reader in the [marked retrieval baseline](MARKED_RETRIEVAL_BASELINE.md). This document describes the original writer-only baseline; it remains available unchanged.
+
 **C is an opt-in, writer-only research baseline, not the default.** B and C use identical 43,001-parameter backbone tensors from the [existing pinned bundle](../checkpoints/natural-top2-width/natural-top2-16-1501.pt) (SHA-256 `78445346339fb1893acedf064dd8ecdeb4ad23d45f01c231af5a1932eba70244`). Do not use the extra reader in that bundle for this baseline. No duplicate weights, new parameters, permanently allocated extra slots or alternate generation default.
 
 - **B:** commit the already predicted bottleneck at the boundary, before it could observe the final accepted character.

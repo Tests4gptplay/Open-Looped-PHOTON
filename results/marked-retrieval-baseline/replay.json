@@ -1,0 +1,22 @@
+{
+  "C": {
+    "40": {
+      "rows": 896,
+      "routes_and_output_exact": true
+    },
+    "64": {
+      "rows": 896,
+      "routes_and_output_exact": true
+    }
+  },
+  "B": {
+    "40": {
+      "rows": 896,
+      "routes_and_output_exact": true
+    },
+    "64": {
+      "rows": 896,
+      "routes_and_output_exact": true
+    }
+  }
+}

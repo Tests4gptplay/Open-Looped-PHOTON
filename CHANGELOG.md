@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — C is the marked-key retrieval research baseline
+
+- Added a [hash-pinned C retrieval entry point](docs/MARKED_RETRIEVAL_BASELINE.md) using the validated 3,300-update reader. B remains an explicit matched control. No changes to the ordinary generator or existing weights.
+
 ## 2026-12-10 — B versus C with two Loop passes fixed
 
 - Compare matched 43K B/C continuation on unseen natural prose and fully autonomous counterfactuals without the extra reader. Neither clears the natural superiority criterion; the prior C writer result is not an end-to-end win. [Reports, reloaded weights and timing](docs/BC_FIXED_LOOP.md).

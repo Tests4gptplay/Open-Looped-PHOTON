@@ -1,0 +1,25 @@
+{
+  "schema": "marked-retrieval-baseline-v1",
+  "scope": "explicit-key-marked-retrieval",
+  "default_arm": "C",
+  "loop_depth": 2,
+  "reader_updates": 3300,
+  "seed": 8441,
+  "evaluated_context_chars": [
+    40,
+    64
+  ],
+  "arms": {
+    "B": {
+      "reader": "checkpoints/bc-matched-reader-extension/B-8441.extended.pt",
+      "reader_sha256": "9fe03778f0385ea7e5e4b68055cdd0001c8e84d92b765a3cf6b06d212853e72a",
+      "writer_sha256": "9a6093c2719808a8d49bc18484395002969de29592bfc4fcc0d44c51d16a7525"
+    },
+    "C": {
+      "reader": "checkpoints/bc-matched-reader-extension/C-8441.extended.pt",
+      "reader_sha256": "8c9ead0bab143121243a1707979138b15a4b34c11bf8ebad1f875a7761338722",
+      "writer_sha256": "3a2c5edde2c0a5a70e516496a3dab24ff67703a75bc19e1b6fb5cfc339a3b3f2"
+    }
+  },
+  "evidence_commit": "a38fe42310172c2cf2ef59c730e825c28f48b69e"
+}

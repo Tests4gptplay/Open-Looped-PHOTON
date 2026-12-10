@@ -4,6 +4,8 @@
 
 An independent research prototype integrating recurrent computation into PHOTON’s hierarchical language modeling, with separate state for internal loops and recursive generation.
 
+**Current marked-retrieval baseline: C.** [Run the pinned 3,300-update reader or compare with B](docs/MARKED_RETRIEVAL_BASELINE.md). The ordinary text generator is unchanged.
+
 ## Architecture
 
 The prototype encodes tokens bottom-up into two levels of context and decodes top-down. Reconstruction feedback refines the internal states while the observed prefix stays fixed. **RecGen commits one new top-level KV entry only after a complete meta-context has been accepted.** Speculative work during an internal loop does not modify the committed cache.
