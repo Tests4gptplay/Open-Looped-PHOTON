@@ -1,0 +1,300 @@
+{
+  "format": "text-c-independent-confirmation-v1",
+  "context": 128,
+  "seed": 918277,
+  "training_manifest_sha256": "25486b023c9c3d2adeaeadd9c2973ff258031a2b6b3b51454b339c00b1db3b64",
+  "books": {
+    "145": {
+      "url": "https://www.gutenberg.org/ebooks/145",
+      "author": "George Eliot",
+      "source_sha256": "dc2e0107e6ae07e8e33da934b2ec4e8e600826a2e0cd48df265119cd02e5fb50",
+      "token_sha256": "1dbc913137d7763ccae8455208d65b8814f8208d1519f444619cda2fe1aaa354",
+      "tokens": 430920,
+      "windows": [
+        {
+          "offset": 53504,
+          "input_sha256": "9b45502c2dd1ebb8de9be723628c60bdf8caa721e39d57d44f01d04e1a5386a1"
+        },
+        {
+          "offset": 168704,
+          "input_sha256": "fa68a074ba84ab8444eadffbc694b371416fea76b99d15d05ea7cc723f61ba05"
+        },
+        {
+          "offset": 237312,
+          "input_sha256": "2f3fbe77434c638792d8d5b19aee54480343ec59abbdbe17fdcd77d65c8281ef"
+        },
+        {
+          "offset": 241024,
+          "input_sha256": "8c64dfbdf37417188e67634f187cd8df2c9fdc4ab8701eb60ea92b2e94fc293a"
+        },
+        {
+          "offset": 250880,
+          "input_sha256": "96fc5b9a799edfe94e848691efbb618acc1bf53500a3dfb8f3716a00d246c65b"
+        },
+        {
+          "offset": 254976,
+          "input_sha256": "9cbc22badc578094e9b075270e209f18d451822f189731466686ce59c73bfe68"
+        },
+        {
+          "offset": 280320,
+          "input_sha256": "8eab67e12650cadefee6a7a575155c18d88702b0434a4a89d14d402cd0a460b4"
+        },
+        {
+          "offset": 283008,
+          "input_sha256": "6e1ed1788bf9d0957928bf34c90dfacb503f17bf64f14ad89e6bf54d38bbc657"
+        },
+        {
+          "offset": 297472,
+          "input_sha256": "700cb1a5c824bfa0d3aaef59fb02631038ea0fbb21b0624fbf5b9e063ef330cf"
+        },
+        {
+          "offset": 302976,
+          "input_sha256": "3c1e5b340ac130964b86f024b14c40444042239e9f98cabb269a07130e09b599"
+        },
+        {
+          "offset": 317440,
+          "input_sha256": "602b938f964558b0050c3c408901193ebf22aab56b2dcda3346be6b1378616e2"
+        },
+        {
+          "offset": 350592,
+          "input_sha256": "255596ea61864368c8de028766373677ea1e8b635d14b3358f53b8880058eab1"
+        },
+        {
+          "offset": 359808,
+          "input_sha256": "d8570cb2c91be4ffc2362e4b2a4c9e33bd36b6a18df4631cd44a65d325d2195f"
+        },
+        {
+          "offset": 368256,
+          "input_sha256": "ab6e58a2de61744481d257415a2cc0b5fedcd54ed688349dbfcb2baaa0974e3e"
+        },
+        {
+          "offset": 392192,
+          "input_sha256": "3c7cec49394ef10b00f61413c2c8d615cb51d2058f66d734ce9652ac32ca2175"
+        },
+        {
+          "offset": 410368,
+          "input_sha256": "9754d5b9580a68fc11d70fe681be11c162c3d7d5c38a2b6ca3a64648163b6faf"
+        }
+      ]
+    },
+    "4217": {
+      "url": "https://www.gutenberg.org/ebooks/4217",
+      "author": "James Joyce",
+      "source_sha256": "1bd1403d4877d1bcc7b80df89acd291fec54d6bfb668013187f0ce301428f107",
+      "token_sha256": "1ff9e7c1a51735871af9a8e26a9fb10b2eff30c1505063d7b815913318157304",
+      "tokens": 112731,
+      "windows": [
+        {
+          "offset": 9088,
+          "input_sha256": "8ec92299f8eb9c7fbbd5d932d20b435e72b7c1063cdb8908277107106d4fe278"
+        },
+        {
+          "offset": 15488,
+          "input_sha256": "6da11596757f8ecaf56599d4e7bd0b669a0d7a68ab7199240f015db575d38a45"
+        },
+        {
+          "offset": 33024,
+          "input_sha256": "b21b1fec8160c6ab7c8a9757595c4e7006589033bbc217ee51c8437f003f2bba"
+        },
+        {
+          "offset": 41088,
+          "input_sha256": "ba9ad0b0eb1996dcc25f7f00446f21380face681c1d3c25f47a60fd0488c4f4a"
+        },
+        {
+          "offset": 51968,
+          "input_sha256": "cce34dcbc9b27b6c1f565fb03cc69101e43b0380fffe7b17ddac07ba0f3396c5"
+        },
+        {
+          "offset": 53632,
+          "input_sha256": "ad6f959c00edb26cae96399b23d8c822f797e2d1a429b510af08f839cb470b03"
+        },
+        {
+          "offset": 57088,
+          "input_sha256": "b7e08ce36e355619c782789dd68d55d7129b79ca0976638b04e1ec6e01c7d90c"
+        },
+        {
+          "offset": 58880,
+          "input_sha256": "fc1dc52a9b5b3c24d122f7b9a0016c2d815aff9b5fdf0ae49460f9df78dd0019"
+        },
+        {
+          "offset": 59008,
+          "input_sha256": "75ac1c368e30bcf4b4fa6e360fcc50f44b7b8adf794cdf887d7a2ff8f924e3cf"
+        },
+        {
+          "offset": 67456,
+          "input_sha256": "f37910eab74dd35910a812e929dc46e2e5ba9c6d235988e367178c0005824000"
+        },
+        {
+          "offset": 69632,
+          "input_sha256": "42f857773705fce8080862ca2ab783a02029d92f5a1039032279cb8e1bfb4677"
+        },
+        {
+          "offset": 76032,
+          "input_sha256": "d60fbb0c861d58beefd49554d19a0b0288adbfdb91e6e873fc49d80794f3e023"
+        },
+        {
+          "offset": 79232,
+          "input_sha256": "f7f9e17a71d481e2e11b28471eff9894a1437df70361c4f05552c898969a153b"
+        },
+        {
+          "offset": 99328,
+          "input_sha256": "64f5a0566fd7aa46e945544628c9a16cd9ad10c4fdf9e8dca56622c6a4c7e3f1"
+        },
+        {
+          "offset": 102784,
+          "input_sha256": "90118b441fa72bf946326daf1bcb2ed34dfced50365683d50b0a79d35cdc5c56"
+        },
+        {
+          "offset": 103040,
+          "input_sha256": "a403f86a0cb3106686f390639d9c199bd8007415e34910cd11d961fc7ca40a7e"
+        }
+      ]
+    },
+    "8164": {
+      "url": "https://www.gutenberg.org/ebooks/8164",
+      "author": "P. G. Wodehouse",
+      "source_sha256": "e8fff3273914c243fb8c0d35513e4397df4f64bf438e92c173d3ae13b000adb7",
+      "token_sha256": "b9ccc29227fd6dc03814878ab5b84952e6c08251ecd1f9db0914e1a29f945b30",
+      "tokens": 70118,
+      "windows": [
+        {
+          "offset": 768,
+          "input_sha256": "9c1d4e7448c9e204aa2398a8904b150c05ab9d189a468f665f50ba75b1e1a02d"
+        },
+        {
+          "offset": 1024,
+          "input_sha256": "ff2f297f9e2d4f5e864242e1552e083e0b9cbcce1ff048e14235cee0fc15caa4"
+        },
+        {
+          "offset": 1280,
+          "input_sha256": "5a08839eca78b8cf676200bcdd8da8eb08d8869dc110ab7426b120dc9292e3b9"
+        },
+        {
+          "offset": 4992,
+          "input_sha256": "852ce10d30638fc0ee619a823cb7e78ddd6154ef6dfa4e4d302dcfe3fcbf2e0f"
+        },
+        {
+          "offset": 8192,
+          "input_sha256": "88fc33863f4ea861817dc4f96367f51cc061de4878cd1bc0ef60591bf8e8b6b3"
+        },
+        {
+          "offset": 27392,
+          "input_sha256": "35880c514f8c1f3d26fd89fdd01f622aa97a512fa50ed622ae6a67e8fe16df3e"
+        },
+        {
+          "offset": 27520,
+          "input_sha256": "a5827e1b8596ce1e928497467fce732bf314fb8f2fa0ea31044cddf1efd732a8"
+        },
+        {
+          "offset": 27776,
+          "input_sha256": "853bed85c455ae81bb923d60f55bb3abf7a14d482224c0dbcc9c4cfd19835b0d"
+        },
+        {
+          "offset": 29568,
+          "input_sha256": "5d374c8a90baffc2bf6cb1480758c455599fa75c6190ee0f4df275f58cd71cf6"
+        },
+        {
+          "offset": 43904,
+          "input_sha256": "b32ef0c28e466db89215a0b8049ae9a33d67a323668c67134ef15bbc141da28e"
+        },
+        {
+          "offset": 49920,
+          "input_sha256": "1aa49d47adc2f8748c2eed9132311106f830a4ad1de1cc1baf47059ff1e309c3"
+        },
+        {
+          "offset": 51328,
+          "input_sha256": "763b6af8e3c45bdd306434132c2f320655696534a840209b98d5c1a1bb6c9c34"
+        },
+        {
+          "offset": 52224,
+          "input_sha256": "17fbaa988dd05e277890000b25f17dc42a57479d09b02a7070e45282b3ae4ddc"
+        },
+        {
+          "offset": 56320,
+          "input_sha256": "54400d0f6d6f0480b11a3845b9794dbf10a60e99f9037e22c1b5cf41a4ffedc5"
+        },
+        {
+          "offset": 63872,
+          "input_sha256": "5842f111346c6ab4aff4da7cb7d64bf6fd7e1d483944acaa86b2b435a0f68698"
+        },
+        {
+          "offset": 68736,
+          "input_sha256": "34092ebaa605573828626912295ef13d4fc7b234c1c611c05f76fae10428836e"
+        }
+      ]
+    },
+    "148": {
+      "url": "https://www.gutenberg.org/ebooks/148",
+      "author": "Benjamin Franklin",
+      "source_sha256": "32b5b6ba76ad51ec1f5630836a5da2f733e893d885772f846bd62f2111ec6eae",
+      "token_sha256": "a758b8a299ed02ea6eb0c4f7b7ae0fc7a92ecb1b26f17dacbd8484faf3f25d33",
+      "tokens": 89875,
+      "windows": [
+        {
+          "offset": 10368,
+          "input_sha256": "55df3c366ccaaad490de9a9ee8bffefcb793d6caf354d0cd2721725a3596ebe7"
+        },
+        {
+          "offset": 12160,
+          "input_sha256": "759351d827a92e480f74ef0a8a777dccbc2dbdb8276aa222f2ffd9d4c834b44c"
+        },
+        {
+          "offset": 16128,
+          "input_sha256": "cc2e8181711636a8301b925e30edde9d7b8c3d75e0ca5411e3fd7e4b3dd47a38"
+        },
+        {
+          "offset": 19584,
+          "input_sha256": "89ecc6a9e8049699c60edab6700dac6edf27ecf7df59383df85b347eb7b23f86"
+        },
+        {
+          "offset": 23168,
+          "input_sha256": "8d7add4a102c1e98f70c3b50e499bc4ebae684b3177400037e5b47cc29a1d000"
+        },
+        {
+          "offset": 24960,
+          "input_sha256": "846ae0db17e01c1ad5e775cec01374c4f8fe3f6c02bde07aab1f5329e32b1ac0"
+        },
+        {
+          "offset": 25088,
+          "input_sha256": "afa4649ead0ca62c248e709cead8698184a91f666093dd91b1f48bb486279649"
+        },
+        {
+          "offset": 25344,
+          "input_sha256": "5243e03f010016983fda22555cdc4584d78980792f47c49ee8b814f357b5c3ea"
+        },
+        {
+          "offset": 34048,
+          "input_sha256": "a203cfc7a38ebf8f07874a72661c09ead3b02cae319c615efb0e983ccaf8c514"
+        },
+        {
+          "offset": 35840,
+          "input_sha256": "4eaf3c2e599c06b692033e6c4d3dc3e62a22ccf70ecb08bd855d1b0d686d03ff"
+        },
+        {
+          "offset": 57344,
+          "input_sha256": "210b709088a8b2d6d5ce6914892659f76cdb64bb013db14906d352516e218f4f"
+        },
+        {
+          "offset": 58112,
+          "input_sha256": "6939aa7d7c19fb657a410710553d5e4a0ca54bfc3d93ee50f3a9d6b10835c57c"
+        },
+        {
+          "offset": 68480,
+          "input_sha256": "6b075caabd44acd1a89a4bc1c1a5ae8940e7448909a011aa5f2e0a66430dea11"
+        },
+        {
+          "offset": 81024,
+          "input_sha256": "08262d0b76e46a0760f8e7e721ab25bc55b496eb0c25a004306212d99db7764e"
+        },
+        {
+          "offset": 82176,
+          "input_sha256": "1ff6d3e325d70d73af3dbb1ba979fe0599cd08fa8d1bd98016d798595151127e"
+        },
+        {
+          "offset": 87040,
+          "input_sha256": "ae31c317f1af0c2f42738aa194cbce15a195d6d37d4c4a27ed85c685c8aaadd8"
+        }
+      ]
+    }
+  }
+}
