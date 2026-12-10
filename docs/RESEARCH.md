@@ -32,4 +32,8 @@ python experiments/looped_photon_v08_oz_replication.py oz-pg55.txt --transfer al
 python experiments/open_looped_photon_recgen_metrics.py oz-pg55.txt checkpoints/v08-B-7407.pt
 ```
 
-Run A with `--arm A`; repeat with seeds 7417 and 7433 for the paired average. The portable checkpoints are the first prespecified seed, not the best result. [Raw JSON](../results/) records held-out metrics, failure-sensitive stream assertions, and samples. [Checksums](../checkpoints/SHA256SUMS.txt) cover all four weights.
+Run A with `--arm A`; repeat with seeds 7417 and 7433 for the paired average. The portable checkpoints are the first prespecified seed, not the best result. [Raw JSON](../results/) records held-out metrics, failure-sensitive stream assertions, and samples. [Checksums](../checkpoints/SHA256SUMS.txt) cover the published checkpoints.
+
+## Experimental RecGen KV repair
+
+See [the dedicated report](KV_REPAIR.md) for the FP64 diagnosis, completed-group value write, learned reader, failure controls, and synthetic retrieval results. The default character model above is not replaced.

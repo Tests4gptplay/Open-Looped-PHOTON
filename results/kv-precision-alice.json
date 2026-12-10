@@ -1,0 +1,30 @@
+[
+  {
+    "dtype": "torch.float32",
+    "oracle": false,
+    "source_slot_max_delta": 0.0,
+    "later_slots_max_delta": 0.25819891691207886,
+    "downstream_max_delta": 9.5367431640625e-06
+  },
+  {
+    "dtype": "torch.float32",
+    "oracle": true,
+    "source_slot_max_delta": 1.1446750164031982,
+    "later_slots_max_delta": 0.2839854955673218,
+    "downstream_max_delta": 8.630752563476562e-05
+  },
+  {
+    "dtype": "torch.float64",
+    "oracle": false,
+    "source_slot_max_delta": 0.0,
+    "later_slots_max_delta": 0.2581990594457755,
+    "downstream_max_delta": 9.677189192203173e-06
+  },
+  {
+    "dtype": "torch.float64",
+    "oracle": true,
+    "source_slot_max_delta": 1.1446752600432661,
+    "later_slots_max_delta": 0.28398550924892685,
+    "downstream_max_delta": 8.636688265495351e-05
+  }
+]

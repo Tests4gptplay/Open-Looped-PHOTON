@@ -1,0 +1,34 @@
+{
+  "4": {
+    "free": {
+      "accuracy": 0.98828125,
+      "binary_accuracy": 0.98828125,
+      "paired": 0.9765625,
+      "ce": 0.039557646960020065
+    },
+    "swapped": {
+      "accuracy": 0.98828125,
+      "binary_accuracy": 0.98828125,
+      "paired": 0.9765625,
+      "ce": 0.039582181721925735
+    },
+    "both_original_and_donor_correct": 0.9765625,
+    "changed_answers": 0.9765625
+  },
+  "32": {
+    "free": {
+      "accuracy": 0.99609375,
+      "binary_accuracy": 0.99609375,
+      "paired": 0.9921875,
+      "ce": 0.012597155757248402
+    },
+    "swapped": {
+      "accuracy": 0.99609375,
+      "binary_accuracy": 0.99609375,
+      "paired": 0.9921875,
+      "ce": 0.012600318528711796
+    },
+    "both_original_and_donor_correct": 0.9921875,
+    "changed_answers": 0.9921875
+  }
+}

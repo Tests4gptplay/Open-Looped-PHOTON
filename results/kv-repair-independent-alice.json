@@ -1,0 +1,421 @@
+{
+  "base_sha256": "4c2db4d10667370d4efdcdfeec78232fecdf0d0e63c37693c144bd0093ecb9ca",
+  "trained_on": "independent matched-pair distractor",
+  "direct_value": true,
+  "native": false,
+  "steps": 900,
+  "runs": [
+    {
+      "seed": 9011,
+      "metrics": {
+        "1": {
+          "full": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.0281095989048481
+          },
+          "swapped": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.028109600767493248
+          },
+          "source_slot_swap": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.027472009882330894
+          },
+          "no_kv": {
+            "accuracy": 0.5,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 1.6216636896133423
+          },
+          "untrained_base": {
+            "accuracy": 0.0,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 4.624969959259033
+          },
+          "source_slot_max_delta": 6.765151500701904
+        },
+        "4": {
+          "full": {
+            "accuracy": 0.98046875,
+            "binary_accuracy": 0.98046875,
+            "paired": 0.9609375,
+            "ce": 0.05310504138469696
+          },
+          "swapped": {
+            "accuracy": 0.98046875,
+            "binary_accuracy": 0.98046875,
+            "paired": 0.9609375,
+            "ce": 0.05310504510998726
+          },
+          "source_slot_swap": {
+            "accuracy": 0.98046875,
+            "binary_accuracy": 0.98046875,
+            "paired": 0.9609375,
+            "ce": 0.053140971809625626
+          },
+          "no_kv": {
+            "accuracy": 0.5,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 1.6010525226593018
+          },
+          "untrained_base": {
+            "accuracy": 0.0,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 4.625829219818115
+          },
+          "source_slot_max_delta": 6.780623435974121
+        },
+        "16": {
+          "full": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.0124431811273098
+          },
+          "swapped": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.0124431811273098
+          },
+          "source_slot_swap": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.012496214359998703
+          },
+          "no_kv": {
+            "accuracy": 0.5,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 1.6065750122070312
+          },
+          "untrained_base": {
+            "accuracy": 0.0,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 4.626247406005859
+          },
+          "source_slot_max_delta": 6.758353233337402
+        },
+        "32": {
+          "full": {
+            "accuracy": 0.98828125,
+            "binary_accuracy": 0.98828125,
+            "paired": 0.9765625,
+            "ce": 0.01896722801029682
+          },
+          "swapped": {
+            "accuracy": 0.98828125,
+            "binary_accuracy": 0.98828125,
+            "paired": 0.9765625,
+            "ce": 0.01896722987294197
+          },
+          "source_slot_swap": {
+            "accuracy": 0.98828125,
+            "binary_accuracy": 0.98828125,
+            "paired": 0.9765625,
+            "ce": 0.018964514136314392
+          },
+          "no_kv": {
+            "accuracy": 0.5,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 1.624901294708252
+          },
+          "untrained_base": {
+            "accuracy": 0.0,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 4.622368335723877
+          },
+          "source_slot_max_delta": 6.759173393249512
+        }
+      }
+    },
+    {
+      "seed": 9021,
+      "metrics": {
+        "1": {
+          "full": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.017124993726611137
+          },
+          "swapped": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.017124991863965988
+          },
+          "source_slot_swap": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.015272512100636959
+          },
+          "no_kv": {
+            "accuracy": 0.5,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 1.2395586967468262
+          },
+          "untrained_base": {
+            "accuracy": 0.0,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 4.624969959259033
+          },
+          "source_slot_max_delta": 6.765151500701904
+        },
+        "4": {
+          "full": {
+            "accuracy": 0.9921875,
+            "binary_accuracy": 0.9921875,
+            "paired": 0.984375,
+            "ce": 0.039877552539110184
+          },
+          "swapped": {
+            "accuracy": 0.9921875,
+            "binary_accuracy": 0.9921875,
+            "paired": 0.984375,
+            "ce": 0.039877548813819885
+          },
+          "source_slot_swap": {
+            "accuracy": 0.9921875,
+            "binary_accuracy": 0.9921875,
+            "paired": 0.984375,
+            "ce": 0.040096208453178406
+          },
+          "no_kv": {
+            "accuracy": 0.5,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 1.2222886085510254
+          },
+          "untrained_base": {
+            "accuracy": 0.0,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 4.625829219818115
+          },
+          "source_slot_max_delta": 6.780623435974121
+        },
+        "16": {
+          "full": {
+            "accuracy": 1.0,
+            "binary_accuracy": 1.0,
+            "paired": 1.0,
+            "ce": 0.0005509087932296097
+          },
+          "swapped": {
+            "accuracy": 1.0,
+            "binary_accuracy": 1.0,
+            "paired": 1.0,
+            "ce": 0.0005509088514372706
+          },
+          "source_slot_swap": {
+            "accuracy": 1.0,
+            "binary_accuracy": 1.0,
+            "paired": 1.0,
+            "ce": 0.0005627034697681665
+          },
+          "no_kv": {
+            "accuracy": 0.5,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 1.2263022661209106
+          },
+          "untrained_base": {
+            "accuracy": 0.0,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 4.626247406005859
+          },
+          "source_slot_max_delta": 6.758353233337402
+        },
+        "32": {
+          "full": {
+            "accuracy": 1.0,
+            "binary_accuracy": 1.0,
+            "paired": 1.0,
+            "ce": 0.005217430181801319
+          },
+          "swapped": {
+            "accuracy": 1.0,
+            "binary_accuracy": 1.0,
+            "paired": 1.0,
+            "ce": 0.005217429716140032
+          },
+          "source_slot_swap": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.005456170998513699
+          },
+          "no_kv": {
+            "accuracy": 0.5,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 1.2451902627944946
+          },
+          "untrained_base": {
+            "accuracy": 0.0,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 4.622368335723877
+          },
+          "source_slot_max_delta": 6.759173393249512
+        }
+      }
+    },
+    {
+      "seed": 9031,
+      "metrics": {
+        "1": {
+          "full": {
+            "accuracy": 0.9921875,
+            "binary_accuracy": 0.9921875,
+            "paired": 0.984375,
+            "ce": 0.017339292913675308
+          },
+          "swapped": {
+            "accuracy": 0.9921875,
+            "binary_accuracy": 0.9921875,
+            "paired": 0.984375,
+            "ce": 0.017339294776320457
+          },
+          "source_slot_swap": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.014409076422452927
+          },
+          "no_kv": {
+            "accuracy": 0.5,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 1.419967770576477
+          },
+          "untrained_base": {
+            "accuracy": 0.0,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 4.624969959259033
+          },
+          "source_slot_max_delta": 6.765151500701904
+        },
+        "4": {
+          "full": {
+            "accuracy": 0.9921875,
+            "binary_accuracy": 0.9921875,
+            "paired": 0.984375,
+            "ce": 0.0320475697517395
+          },
+          "swapped": {
+            "accuracy": 0.9921875,
+            "binary_accuracy": 0.9921875,
+            "paired": 0.984375,
+            "ce": 0.0320475697517395
+          },
+          "source_slot_swap": {
+            "accuracy": 0.9921875,
+            "binary_accuracy": 0.9921875,
+            "paired": 0.984375,
+            "ce": 0.03204722702503204
+          },
+          "no_kv": {
+            "accuracy": 0.5,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 1.4026297330856323
+          },
+          "untrained_base": {
+            "accuracy": 0.0,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 4.625829219818115
+          },
+          "source_slot_max_delta": 6.780623435974121
+        },
+        "16": {
+          "full": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.007074658293277025
+          },
+          "swapped": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.007074657827615738
+          },
+          "source_slot_swap": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.007221967447549105
+          },
+          "no_kv": {
+            "accuracy": 0.5,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 1.4070523977279663
+          },
+          "untrained_base": {
+            "accuracy": 0.0,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 4.626247406005859
+          },
+          "source_slot_max_delta": 6.758353233337402
+        },
+        "32": {
+          "full": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.014987410977482796
+          },
+          "swapped": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.014987410977482796
+          },
+          "source_slot_swap": {
+            "accuracy": 0.99609375,
+            "binary_accuracy": 0.99609375,
+            "paired": 0.9921875,
+            "ce": 0.01491074450314045
+          },
+          "no_kv": {
+            "accuracy": 0.5,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 1.4238845109939575
+          },
+          "untrained_base": {
+            "accuracy": 0.0,
+            "binary_accuracy": 0.5,
+            "paired": 0.0,
+            "ce": 4.622368335723877
+          },
+          "source_slot_max_delta": 6.759173393249512
+        }
+      }
+    }
+  ],
+  "checkpoint_sha256": "a86b49c35cce8572d76931e07a3b82fc58f9e6eb51059338324d07a68830d36b"
+}

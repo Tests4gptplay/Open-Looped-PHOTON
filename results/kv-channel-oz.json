@@ -1,0 +1,1672 @@
+{
+  "checkpoint_sha256": "da91984e8f696200a8a26cd56b9c45ad9fe610d8c4f2535c7b9be4437eea872e",
+  "torch_version": "2.10.0+cpu",
+  "train_pairs": 256,
+  "test_pairs": 128,
+  "results": [
+    {
+      "chars": "az",
+      "zero_based_source_position": 1,
+      "write_mode": "native",
+      "cases": [
+        {
+          "lag_blocks": 1,
+          "source_slot_max_delta": 1.5904572010040283,
+          "later_slots_max_delta": 0.47848251461982727,
+          "downstream_max_delta": 0.00115203857421875,
+          "lm_max_logit_delta": 0.0010700225830078125,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.53515625,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.026602735742926598
+            },
+            "g2": {
+              "absolute_accuracy": 0.5234375,
+              "pair_centered_accuracy": 0.9765625,
+              "signal_rms_over_across_prompt_rms": 0.010824235156178474
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.5546875,
+              "signal_rms_over_across_prompt_rms": 4.756648559123278e-05
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 0.0030915422830730677,
+            "mean_donor_minus_recipient_margin": 0.006183084566146135
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.1430121958255768e-05,
+            "mean_donor_minus_recipient_margin": 2.2860243916511536e-05
+          },
+          "source_slot_probe": {
+            "accuracy": 0.875,
+            "both_pair_members_correct": 0.75,
+            "mean_signed_margin": 0.517853489813993,
+            "mean_donor_minus_recipient_margin": 1.0357069796279859
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.54296875,
+            "both_pair_members_correct": 0.09375,
+            "mean_signed_margin": 0.026156525439277878,
+            "mean_donor_minus_recipient_margin": 0.052313050878555756
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 2.6002609348821756e-09,
+            "mean_donor_minus_recipient_margin": 5.200521869764457e-09
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 2.6002609348820167e-09,
+            "mean_donor_minus_recipient_margin": -5.200521869764457e-09
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 4.518323332074947e-09,
+            "mean_donor_minus_recipient_margin": -9.03664666415143e-09
+          }
+        },
+        {
+          "lag_blocks": 4,
+          "source_slot_max_delta": 1.5904572010040283,
+          "later_slots_max_delta": 0.47848251461982727,
+          "downstream_max_delta": 0.0005936622619628906,
+          "lm_max_logit_delta": 0.0006387233734130859,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.50390625,
+              "pair_centered_accuracy": 0.96875,
+              "signal_rms_over_across_prompt_rms": 0.015239649452269077
+            },
+            "g2": {
+              "absolute_accuracy": 0.4921875,
+              "pair_centered_accuracy": 0.9609375,
+              "signal_rms_over_across_prompt_rms": 0.004430729430168867
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.5546875,
+              "signal_rms_over_across_prompt_rms": 2.7337115170666948e-05
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.239741686731577e-05,
+            "mean_donor_minus_recipient_margin": 2.479483373463154e-05
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.1187861673533916e-05,
+            "mean_donor_minus_recipient_margin": 2.2375723347067833e-05
+          },
+          "source_slot_probe": {
+            "accuracy": 0.875,
+            "both_pair_members_correct": 0.75,
+            "mean_signed_margin": 0.517853489813993,
+            "mean_donor_minus_recipient_margin": 1.0357069796279859
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.5390625,
+            "both_pair_members_correct": 0.0859375,
+            "mean_signed_margin": 0.013137422196271625,
+            "mean_donor_minus_recipient_margin": 0.026274844392543253
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 8.112109099822858e-10,
+            "mean_donor_minus_recipient_margin": 1.622421819964479e-09
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 8.112109099824777e-10,
+            "mean_donor_minus_recipient_margin": -1.622421819964479e-09
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.2433834168381148e-09,
+            "mean_donor_minus_recipient_margin": -2.486766833676428e-09
+          }
+        },
+        {
+          "lag_blocks": 16,
+          "source_slot_max_delta": 1.5904572010040283,
+          "later_slots_max_delta": 0.47848251461982727,
+          "downstream_max_delta": 0.0001640915870666504,
+          "lm_max_logit_delta": 0.00016999244689941406,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.5078125,
+              "pair_centered_accuracy": 0.984375,
+              "signal_rms_over_across_prompt_rms": 0.006260587368160486
+            },
+            "g2": {
+              "absolute_accuracy": 0.515625,
+              "pair_centered_accuracy": 0.953125,
+              "signal_rms_over_across_prompt_rms": 0.0019987556152045727
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.546875,
+              "signal_rms_over_across_prompt_rms": 8.765338861849159e-06
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.2055272236466408e-05,
+            "mean_donor_minus_recipient_margin": 2.4110544472932816e-05
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 2.2783642634749413e-06,
+            "mean_donor_minus_recipient_margin": 4.5567285269498825e-06
+          },
+          "source_slot_probe": {
+            "accuracy": 0.875,
+            "both_pair_members_correct": 0.75,
+            "mean_signed_margin": 0.517853489813993,
+            "mean_donor_minus_recipient_margin": 1.0357069796279859
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.53515625,
+            "both_pair_members_correct": 0.0703125,
+            "mean_signed_margin": 0.005364086667845195,
+            "mean_donor_minus_recipient_margin": 0.010728173335690388
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.3325751700040087e-10,
+            "mean_donor_minus_recipient_margin": 2.6651503400111937e-10
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.3325751700077144e-10,
+            "mean_donor_minus_recipient_margin": -2.6651503400111937e-10
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 2.0328351632881126e-10,
+            "mean_donor_minus_recipient_margin": -4.0656703265714605e-10
+          }
+        }
+      ]
+    },
+    {
+      "chars": "az",
+      "zero_based_source_position": 1,
+      "write_mode": "reencode",
+      "cases": [
+        {
+          "lag_blocks": 1,
+          "source_slot_max_delta": 1.9079766273498535,
+          "later_slots_max_delta": 0.5388240814208984,
+          "downstream_max_delta": 0.0011097192764282227,
+          "lm_max_logit_delta": 0.0008158683776855469,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.640625,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.03238791227340698
+            },
+            "g2": {
+              "absolute_accuracy": 0.58203125,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.014644420705735683
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.9609375,
+              "signal_rms_over_across_prompt_rms": 6.351836782414466e-05
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 0.003246550215408206,
+            "mean_donor_minus_recipient_margin": 0.006493100896477699
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 4.074594471603632e-05,
+            "mean_donor_minus_recipient_margin": 8.149188943207264e-05
+          },
+          "source_slot_probe": {
+            "accuracy": 0.96875,
+            "both_pair_members_correct": 0.9375,
+            "mean_signed_margin": 0.7173703274755553,
+            "mean_donor_minus_recipient_margin": 1.4347406549511106
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.7109375,
+            "both_pair_members_correct": 0.421875,
+            "mean_signed_margin": 0.23556700239537626,
+            "mean_donor_minus_recipient_margin": 0.4711340047907525
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 2.1708947010938073e-08,
+            "mean_donor_minus_recipient_margin": 4.3417894021875405e-08
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 2.170894701093855e-08,
+            "mean_donor_minus_recipient_margin": -4.3417894021875405e-08
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 2.5848891774775833e-08,
+            "mean_donor_minus_recipient_margin": -5.169778354955018e-08
+          }
+        },
+        {
+          "lag_blocks": 4,
+          "source_slot_max_delta": 1.9079766273498535,
+          "later_slots_max_delta": 0.5388240814208984,
+          "downstream_max_delta": 0.0004526972770690918,
+          "lm_max_logit_delta": 0.0004749298095703125,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.609375,
+              "pair_centered_accuracy": 1.0,
+              "signal_rms_over_across_prompt_rms": 0.021040180698037148
+            },
+            "g2": {
+              "absolute_accuracy": 0.56640625,
+              "pair_centered_accuracy": 0.984375,
+              "signal_rms_over_across_prompt_rms": 0.006622156593948603
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.921875,
+              "signal_rms_over_across_prompt_rms": 3.826777538051829e-05
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 5.363661330193281e-05,
+            "mean_donor_minus_recipient_margin": 0.00010727322660386562
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 3.009673673659563e-05,
+            "mean_donor_minus_recipient_margin": 6.019347347319126e-05
+          },
+          "source_slot_probe": {
+            "accuracy": 0.96875,
+            "both_pair_members_correct": 0.9375,
+            "mean_signed_margin": 0.7173703274755553,
+            "mean_donor_minus_recipient_margin": 1.4347406549511106
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.69140625,
+            "both_pair_members_correct": 0.3828125,
+            "mean_signed_margin": 0.2257704244526345,
+            "mean_donor_minus_recipient_margin": 0.45154084890526897
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 7.430120000752079e-09,
+            "mean_donor_minus_recipient_margin": 1.486024000150374e-08
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 7.430120000752238e-09,
+            "mean_donor_minus_recipient_margin": -1.486024000150374e-08
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 8.571195857427891e-09,
+            "mean_donor_minus_recipient_margin": -1.7142391714855558e-08
+          }
+        },
+        {
+          "lag_blocks": 16,
+          "source_slot_max_delta": 1.9079766273498535,
+          "later_slots_max_delta": 0.5388240814208984,
+          "downstream_max_delta": 0.0001894831657409668,
+          "lm_max_logit_delta": 0.0002741813659667969,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.5625,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.0098824892193079
+            },
+            "g2": {
+              "absolute_accuracy": 0.53125,
+              "pair_centered_accuracy": 0.984375,
+              "signal_rms_over_across_prompt_rms": 0.003528494155034423
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.9296875,
+              "signal_rms_over_across_prompt_rms": 1.672083635639865e-05
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 3.779795952141285e-05,
+            "mean_donor_minus_recipient_margin": 7.55959190428257e-05
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.360021997243166e-05,
+            "mean_donor_minus_recipient_margin": 2.720043994486332e-05
+          },
+          "source_slot_probe": {
+            "accuracy": 0.96875,
+            "both_pair_members_correct": 0.9375,
+            "mean_signed_margin": 0.7173703274755553,
+            "mean_donor_minus_recipient_margin": 1.4347406549511106
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.69140625,
+            "both_pair_members_correct": 0.3828125,
+            "mean_signed_margin": 0.21000618824343495,
+            "mean_donor_minus_recipient_margin": 0.42001237648686984
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.4815173403424187e-09,
+            "mean_donor_minus_recipient_margin": 2.9630346806847447e-09
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.4815173403425113e-09,
+            "mean_donor_minus_recipient_margin": -2.9630346806847447e-09
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.6679248806054763e-09,
+            "mean_donor_minus_recipient_margin": -3.33584976121086e-09
+          }
+        }
+      ]
+    },
+    {
+      "chars": "az",
+      "zero_based_source_position": 3,
+      "write_mode": "native",
+      "cases": [
+        {
+          "lag_blocks": 1,
+          "source_slot_max_delta": 0.0,
+          "later_slots_max_delta": 1.5882205963134766,
+          "downstream_max_delta": 0.0054934024810791016,
+          "lm_max_logit_delta": 0.0052111148834228516,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.515625,
+              "pair_centered_accuracy": 0.953125,
+              "signal_rms_over_across_prompt_rms": 0.017187990248203278
+            },
+            "g2": {
+              "absolute_accuracy": 0.515625,
+              "pair_centered_accuracy": 0.953125,
+              "signal_rms_over_across_prompt_rms": 0.012276694178581238
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.6484375,
+              "signal_rms_over_across_prompt_rms": 0.00012398631952237338
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -0.00644989765714854,
+            "mean_donor_minus_recipient_margin": -0.012899795547127724
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.76865141838789e-05,
+            "mean_donor_minus_recipient_margin": 3.53730283677578e-05
+          },
+          "source_slot_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 5.585196838722984e-33,
+            "mean_donor_minus_recipient_margin": 0.0
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.515625,
+            "both_pair_members_correct": 0.03125,
+            "mean_signed_margin": 0.002047337810167793,
+            "mean_donor_minus_recipient_margin": 0.004094675620335587
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.156057218896682e-09,
+            "mean_donor_minus_recipient_margin": 2.3121144377936286e-09
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.1560572188968672e-09,
+            "mean_donor_minus_recipient_margin": -2.3121144377936286e-09
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -1.156057218896682e-09,
+            "mean_donor_minus_recipient_margin": 2.3121144377936286e-09
+          }
+        },
+        {
+          "lag_blocks": 4,
+          "source_slot_max_delta": 0.0,
+          "later_slots_max_delta": 1.5882205963134766,
+          "downstream_max_delta": 0.0006422996520996094,
+          "lm_max_logit_delta": 0.0008046627044677734,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.50390625,
+              "pair_centered_accuracy": 0.9453125,
+              "signal_rms_over_across_prompt_rms": 0.008126686327159405
+            },
+            "g2": {
+              "absolute_accuracy": 0.50390625,
+              "pair_centered_accuracy": 0.953125,
+              "signal_rms_over_across_prompt_rms": 0.0022399139124900103
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.5859375,
+              "signal_rms_over_across_prompt_rms": 1.5196213098533917e-05
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 3.79031989723444e-05,
+            "mean_donor_minus_recipient_margin": 7.58063979446888e-05
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 6.732181645929813e-06,
+            "mean_donor_minus_recipient_margin": 1.3464363291859627e-05
+          },
+          "source_slot_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 5.585196838722984e-33,
+            "mean_donor_minus_recipient_margin": 0.0
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.515625,
+            "both_pair_members_correct": 0.03125,
+            "mean_signed_margin": 0.00097034291681446,
+            "mean_donor_minus_recipient_margin": 0.00194068583362892
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.0499996885297059e-10,
+            "mean_donor_minus_recipient_margin": 2.0999993770594117e-10
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.0499996885297059e-10,
+            "mean_donor_minus_recipient_margin": -2.0999993770594117e-10
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -1.0499996885297059e-10,
+            "mean_donor_minus_recipient_margin": 2.0999993770594117e-10
+          }
+        },
+        {
+          "lag_blocks": 16,
+          "source_slot_max_delta": 0.0,
+          "later_slots_max_delta": 1.5882205963134766,
+          "downstream_max_delta": 0.0001964569091796875,
+          "lm_max_logit_delta": 0.00024271011352539062,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.50390625,
+              "pair_centered_accuracy": 0.9765625,
+              "signal_rms_over_across_prompt_rms": 0.0032037775963544846
+            },
+            "g2": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.921875,
+              "signal_rms_over_across_prompt_rms": 0.0010282914154231548
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.5703125,
+              "signal_rms_over_across_prompt_rms": 4.920657374896109e-06
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 7.498892955482006e-06,
+            "mean_donor_minus_recipient_margin": 1.4997785910964012e-05
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.902109943330288e-06,
+            "mean_donor_minus_recipient_margin": 3.804219886660576e-06
+          },
+          "source_slot_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 5.585196838722984e-33,
+            "mean_donor_minus_recipient_margin": 0.0
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.50390625,
+            "both_pair_members_correct": 0.0078125,
+            "mean_signed_margin": 0.00036224060709389556,
+            "mean_donor_minus_recipient_margin": 0.0007244812141877918
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.9961096784929998e-11,
+            "mean_donor_minus_recipient_margin": 3.992219356986589e-11
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.9961096784935892e-11,
+            "mean_donor_minus_recipient_margin": -3.992219356986589e-11
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -1.9961096784929998e-11,
+            "mean_donor_minus_recipient_margin": 3.992219356986589e-11
+          }
+        }
+      ]
+    },
+    {
+      "chars": "az",
+      "zero_based_source_position": 3,
+      "write_mode": "reencode",
+      "cases": [
+        {
+          "lag_blocks": 1,
+          "source_slot_max_delta": 1.439948320388794,
+          "later_slots_max_delta": 1.6035666465759277,
+          "downstream_max_delta": 0.007418513298034668,
+          "lm_max_logit_delta": 0.00715184211730957,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.5703125,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.039002299308776855
+            },
+            "g2": {
+              "absolute_accuracy": 0.55859375,
+              "pair_centered_accuracy": 0.96875,
+              "signal_rms_over_across_prompt_rms": 0.018650611862540245
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.703125,
+              "signal_rms_over_across_prompt_rms": 0.00017473130719736218
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -0.006408903398551047,
+            "mean_donor_minus_recipient_margin": -0.01281780656427145
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 3.1446805223822594e-05,
+            "mean_donor_minus_recipient_margin": 6.289361044764519e-05
+          },
+          "source_slot_probe": {
+            "accuracy": 0.92578125,
+            "both_pair_members_correct": 0.8515625,
+            "mean_signed_margin": 0.5590652565210636,
+            "mean_donor_minus_recipient_margin": 1.118130513042127
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.71875,
+            "both_pair_members_correct": 0.4375,
+            "mean_signed_margin": 0.2335425341956241,
+            "mean_donor_minus_recipient_margin": 0.4670850683912482
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 7.381457364908738e-09,
+            "mean_donor_minus_recipient_margin": 1.4762914729818111e-08
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 7.381457364908525e-09,
+            "mean_donor_minus_recipient_margin": -1.4762914729818111e-08
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 6.137649530586137e-10,
+            "mean_donor_minus_recipient_margin": -1.2275299061170968e-09
+          }
+        },
+        {
+          "lag_blocks": 4,
+          "source_slot_max_delta": 1.439948320388794,
+          "later_slots_max_delta": 1.6035666465759277,
+          "downstream_max_delta": 0.0007402896881103516,
+          "lm_max_logit_delta": 0.0009176731109619141,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.53125,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.022127661854028702
+            },
+            "g2": {
+              "absolute_accuracy": 0.52734375,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.005120564717799425
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.6875,
+              "signal_rms_over_across_prompt_rms": 3.109359386144206e-05
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.19735486805439e-05,
+            "mean_donor_minus_recipient_margin": 2.39470973610878e-05
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.3162847608327866e-05,
+            "mean_donor_minus_recipient_margin": 2.632569521665573e-05
+          },
+          "source_slot_probe": {
+            "accuracy": 0.92578125,
+            "both_pair_members_correct": 0.8515625,
+            "mean_signed_margin": 0.5590652565210636,
+            "mean_donor_minus_recipient_margin": 1.118130513042127
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.671875,
+            "both_pair_members_correct": 0.34375,
+            "mean_signed_margin": 0.19887069882682695,
+            "mean_donor_minus_recipient_margin": 0.3977413976536539
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 8.102889659548819e-10,
+            "mean_donor_minus_recipient_margin": 1.6205779319100815e-09
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 8.102889659548687e-10,
+            "mean_donor_minus_recipient_margin": -1.6205779319100815e-09
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.0141972792311459e-10,
+            "mean_donor_minus_recipient_margin": -2.0283945584641447e-10
+          }
+        },
+        {
+          "lag_blocks": 16,
+          "source_slot_max_delta": 1.439948320388794,
+          "later_slots_max_delta": 1.6035666465759277,
+          "downstream_max_delta": 0.0002295970916748047,
+          "lm_max_logit_delta": 0.00028395652770996094,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.51171875,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.009619338437914848
+            },
+            "g2": {
+              "absolute_accuracy": 0.515625,
+              "pair_centered_accuracy": 0.96875,
+              "signal_rms_over_across_prompt_rms": 0.0025894695427268744
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.5859375,
+              "signal_rms_over_across_prompt_rms": 1.100176086765714e-05
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 7.874332368373871e-07,
+            "mean_donor_minus_recipient_margin": 1.5748664736747742e-06
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.6945414245128632e-06,
+            "mean_donor_minus_recipient_margin": 3.3890828490257263e-06
+          },
+          "source_slot_probe": {
+            "accuracy": 0.92578125,
+            "both_pair_members_correct": 0.8515625,
+            "mean_signed_margin": 0.5590652565210636,
+            "mean_donor_minus_recipient_margin": 1.118130513042127
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.6953125,
+            "both_pair_members_correct": 0.390625,
+            "mean_signed_margin": 0.1771503875975205,
+            "mean_donor_minus_recipient_margin": 0.354300775195041
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 7.110508043327408e-11,
+            "mean_donor_minus_recipient_margin": 1.4221016086662757e-10
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 7.11050804333204e-11,
+            "mean_donor_minus_recipient_margin": -1.4221016086662757e-10
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -1.5499958842256535e-11,
+            "mean_donor_minus_recipient_margin": 3.0999917684367486e-11
+          }
+        }
+      ]
+    },
+    {
+      "chars": "ex",
+      "zero_based_source_position": 1,
+      "write_mode": "native",
+      "cases": [
+        {
+          "lag_blocks": 1,
+          "source_slot_max_delta": 0.19865888357162476,
+          "later_slots_max_delta": 0.22474932670593262,
+          "downstream_max_delta": 0.0008071660995483398,
+          "lm_max_logit_delta": 0.0007128715515136719,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.5078125,
+              "pair_centered_accuracy": 0.984375,
+              "signal_rms_over_across_prompt_rms": 0.0035959130618721247
+            },
+            "g2": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.953125,
+              "signal_rms_over_across_prompt_rms": 0.0021375338546931744
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.5234375,
+              "signal_rms_over_across_prompt_rms": 1.777537545422092e-05
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -0.0009609470143914223,
+            "mean_donor_minus_recipient_margin": -0.0019218940287828445
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.6624107956886292e-06,
+            "mean_donor_minus_recipient_margin": 3.3248215913772583e-06
+          },
+          "source_slot_probe": {
+            "accuracy": 0.7421875,
+            "both_pair_members_correct": 0.484375,
+            "mean_signed_margin": 0.25613199394208763,
+            "mean_donor_minus_recipient_margin": 0.5122639878841753
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.5078125,
+            "both_pair_members_correct": 0.0234375,
+            "mean_signed_margin": 0.0009997572573371637,
+            "mean_donor_minus_recipient_margin": 0.0019995145146743274
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -1.8720366766816415e-12,
+            "mean_donor_minus_recipient_margin": -3.744073353386444e-12
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -1.8720366767048025e-12,
+            "mean_donor_minus_recipient_margin": 3.744073353386444e-12
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -8.979279787605457e-13,
+            "mean_donor_minus_recipient_margin": 1.7958559575111652e-12
+          }
+        },
+        {
+          "lag_blocks": 4,
+          "source_slot_max_delta": 0.19865888357162476,
+          "later_slots_max_delta": 0.22474932670593262,
+          "downstream_max_delta": 0.00010061264038085938,
+          "lm_max_logit_delta": 0.0001232624053955078,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.0018451281357556581
+            },
+            "g2": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.9609375,
+              "signal_rms_over_across_prompt_rms": 0.000503695395309478
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.5390625,
+              "signal_rms_over_across_prompt_rms": 3.4978163512278115e-06
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 3.166496753692627e-06,
+            "mean_donor_minus_recipient_margin": 6.332993507385254e-06
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 5.466863512992859e-07,
+            "mean_donor_minus_recipient_margin": 1.0933727025985718e-06
+          },
+          "source_slot_probe": {
+            "accuracy": 0.7421875,
+            "both_pair_members_correct": 0.484375,
+            "mean_signed_margin": 0.25613199394208763,
+            "mean_donor_minus_recipient_margin": 0.5122639878841753
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.50390625,
+            "both_pair_members_correct": 0.0078125,
+            "mean_signed_margin": 0.0007808045556097188,
+            "mean_donor_minus_recipient_margin": 0.0015616091112194376
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -2.244086086933868e-12,
+            "mean_donor_minus_recipient_margin": -4.488172173873837e-12
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -2.2440860869399686e-12,
+            "mean_donor_minus_recipient_margin": 4.488172173873837e-12
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 3.470835203718855e-13,
+            "mean_donor_minus_recipient_margin": -6.941670407498714e-13
+          }
+        },
+        {
+          "lag_blocks": 16,
+          "source_slot_max_delta": 0.19865888357162476,
+          "later_slots_max_delta": 0.22474932670593262,
+          "downstream_max_delta": 2.8371810913085938e-05,
+          "lm_max_logit_delta": 2.562999725341797e-05,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.984375,
+              "signal_rms_over_across_prompt_rms": 0.0007310197106562555
+            },
+            "g2": {
+              "absolute_accuracy": 0.50390625,
+              "pair_centered_accuracy": 0.9765625,
+              "signal_rms_over_across_prompt_rms": 0.00022173739853315055
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.5,
+              "signal_rms_over_across_prompt_rms": 1.0533000249779434e-06
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 3.343448042869568e-07,
+            "mean_donor_minus_recipient_margin": 6.686896085739136e-07
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.210719347000122e-08,
+            "mean_donor_minus_recipient_margin": 2.421438694000244e-08
+          },
+          "source_slot_probe": {
+            "accuracy": 0.7421875,
+            "both_pair_members_correct": 0.484375,
+            "mean_signed_margin": 0.25613199394208763,
+            "mean_donor_minus_recipient_margin": 0.5122639878841753
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.5078125,
+            "both_pair_members_correct": 0.015625,
+            "mean_signed_margin": 0.0005538892397489434,
+            "mean_donor_minus_recipient_margin": 0.0011077784794978872
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -3.914349285948776e-12,
+            "mean_donor_minus_recipient_margin": -7.828698571901585e-12
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -3.9143492859528085e-12,
+            "mean_donor_minus_recipient_margin": 7.828698571901585e-12
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 5.18001429640223e-12,
+            "mean_donor_minus_recipient_margin": -1.0360028592808492e-11
+          }
+        }
+      ]
+    },
+    {
+      "chars": "ex",
+      "zero_based_source_position": 1,
+      "write_mode": "reencode",
+      "cases": [
+        {
+          "lag_blocks": 1,
+          "source_slot_max_delta": 0.4784078001976013,
+          "later_slots_max_delta": 0.256491482257843,
+          "downstream_max_delta": 0.0008394718170166016,
+          "lm_max_logit_delta": 0.0007748603820800781,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.52734375,
+              "pair_centered_accuracy": 1.0,
+              "signal_rms_over_across_prompt_rms": 0.011372685432434082
+            },
+            "g2": {
+              "absolute_accuracy": 0.56640625,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.0031527169048786163
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.9375,
+              "signal_rms_over_across_prompt_rms": 2.124402999470476e-05
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -0.0009091347455978394,
+            "mean_donor_minus_recipient_margin": -0.0018182694911956787
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.1692754924297333e-05,
+            "mean_donor_minus_recipient_margin": 2.3385509848594666e-05
+          },
+          "source_slot_probe": {
+            "accuracy": 0.8125,
+            "both_pair_members_correct": 0.625,
+            "mean_signed_margin": 0.4024525330425314,
+            "mean_donor_minus_recipient_margin": 0.8049050660850628
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.640625,
+            "both_pair_members_correct": 0.28125,
+            "mean_signed_margin": 0.11937612646253346,
+            "mean_donor_minus_recipient_margin": 0.23875225292506688
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 5.233195075334069e-10,
+            "mean_donor_minus_recipient_margin": 1.0466390150665556e-09
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 5.233195075331686e-10,
+            "mean_donor_minus_recipient_margin": -1.0466390150665556e-09
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 5.10216526613951e-10,
+            "mean_donor_minus_recipient_margin": -1.0204330532277763e-09
+          }
+        },
+        {
+          "lag_blocks": 4,
+          "source_slot_max_delta": 0.4784078001976013,
+          "later_slots_max_delta": 0.256491482257843,
+          "downstream_max_delta": 0.00010402500629425049,
+          "lm_max_logit_delta": 0.0001323223114013672,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.5234375,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.006800631061196327
+            },
+            "g2": {
+              "absolute_accuracy": 0.51953125,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.0012526055797934532
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.96875,
+              "signal_rms_over_across_prompt_rms": 6.674842552456539e-06
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 9.206123650074005e-06,
+            "mean_donor_minus_recipient_margin": 1.841224730014801e-05
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 3.8547441363334656e-06,
+            "mean_donor_minus_recipient_margin": 7.709488272666931e-06
+          },
+          "source_slot_probe": {
+            "accuracy": 0.8125,
+            "both_pair_members_correct": 0.625,
+            "mean_signed_margin": 0.4024525330425314,
+            "mean_donor_minus_recipient_margin": 0.8049050660850628
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.65625,
+            "both_pair_members_correct": 0.3125,
+            "mean_signed_margin": 0.11567065813378777,
+            "mean_donor_minus_recipient_margin": 0.23134131626757554
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.2528727162943448e-10,
+            "mean_donor_minus_recipient_margin": 2.505745432585931e-10
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.2528727162919832e-10,
+            "mean_donor_minus_recipient_margin": -2.505745432585931e-10
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.1463992321409111e-10,
+            "mean_donor_minus_recipient_margin": -2.2927984642855073e-10
+          }
+        },
+        {
+          "lag_blocks": 16,
+          "source_slot_max_delta": 0.4784078001976013,
+          "later_slots_max_delta": 0.256491482257843,
+          "downstream_max_delta": 0.00010088086128234863,
+          "lm_max_logit_delta": 9.441375732421875e-05,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.51953125,
+              "pair_centered_accuracy": 1.0,
+              "signal_rms_over_across_prompt_rms": 0.002850527176633477
+            },
+            "g2": {
+              "absolute_accuracy": 0.51171875,
+              "pair_centered_accuracy": 0.984375,
+              "signal_rms_over_across_prompt_rms": 0.0006120867910794914
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.9296875,
+              "signal_rms_over_across_prompt_rms": 3.266409748903243e-06
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.0699033737182617e-05,
+            "mean_donor_minus_recipient_margin": 2.1398067474365234e-05
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.4575198292732239e-06,
+            "mean_donor_minus_recipient_margin": 2.9150396585464478e-06
+          },
+          "source_slot_probe": {
+            "accuracy": 0.8125,
+            "both_pair_members_correct": 0.625,
+            "mean_signed_margin": 0.4024525330425314,
+            "mean_donor_minus_recipient_margin": 0.8049050660850628
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.6328125,
+            "both_pair_members_correct": 0.265625,
+            "mean_signed_margin": 0.11052475086292798,
+            "mean_donor_minus_recipient_margin": 0.22104950172585597
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.7363555631609883e-11,
+            "mean_donor_minus_recipient_margin": 3.472711126325916e-11
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.7363555631622807e-11,
+            "mean_donor_minus_recipient_margin": -3.472711126325916e-11
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.6925984748608143e-11,
+            "mean_donor_minus_recipient_margin": -3.385196949718351e-11
+          }
+        }
+      ]
+    },
+    {
+      "chars": "ex",
+      "zero_based_source_position": 3,
+      "write_mode": "native",
+      "cases": [
+        {
+          "lag_blocks": 1,
+          "source_slot_max_delta": 0.0,
+          "later_slots_max_delta": 0.9696710109710693,
+          "downstream_max_delta": 0.0029665231704711914,
+          "lm_max_logit_delta": 0.002714395523071289,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.7734375,
+              "signal_rms_over_across_prompt_rms": 0.009037318639457226
+            },
+            "g2": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.71875,
+              "signal_rms_over_across_prompt_rms": 0.006994740571826696
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.640625,
+              "signal_rms_over_across_prompt_rms": 6.583286449313164e-05
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 0.0008047716692090034,
+            "mean_donor_minus_recipient_margin": 0.001609543338418007
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -2.034008502960205e-06,
+            "mean_donor_minus_recipient_margin": -4.06801700592041e-06
+          },
+          "source_slot_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 5.585196838722984e-33,
+            "mean_donor_minus_recipient_margin": 0.0
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.50390625,
+            "both_pair_members_correct": 0.015625,
+            "mean_signed_margin": 0.0001438817966969544,
+            "mean_donor_minus_recipient_margin": 0.00028776359339390895
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.1755426343056184e-10,
+            "mean_donor_minus_recipient_margin": 2.3510852686112037e-10
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.175542634305519e-10,
+            "mean_donor_minus_recipient_margin": -2.3510852686112037e-10
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -1.1755426343056184e-10,
+            "mean_donor_minus_recipient_margin": 2.3510852686112037e-10
+          }
+        },
+        {
+          "lag_blocks": 4,
+          "source_slot_max_delta": 0.0,
+          "later_slots_max_delta": 0.9696710109710693,
+          "downstream_max_delta": 0.00037217140197753906,
+          "lm_max_logit_delta": 0.00046706199645996094,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.78125,
+              "signal_rms_over_across_prompt_rms": 0.0043397508561611176
+            },
+            "g2": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.7578125,
+              "signal_rms_over_across_prompt_rms": 0.0011861500097438693
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.5859375,
+              "signal_rms_over_across_prompt_rms": 8.281260306830518e-06
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -1.0959804058074951e-05,
+            "mean_donor_minus_recipient_margin": -2.1919608116149902e-05
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -1.7024576663970947e-06,
+            "mean_donor_minus_recipient_margin": -3.4049153327941895e-06
+          },
+          "source_slot_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 5.585196838722984e-33,
+            "mean_donor_minus_recipient_margin": 0.0
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.50390625,
+            "both_pair_members_correct": 0.0078125,
+            "mean_signed_margin": 6.591097752906412e-05,
+            "mean_donor_minus_recipient_margin": 0.00013182195505812835
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.286614325759643e-11,
+            "mean_donor_minus_recipient_margin": 2.5732286515204442e-11
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.2866143257608011e-11,
+            "mean_donor_minus_recipient_margin": -2.5732286515204442e-11
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -1.286614325759643e-11,
+            "mean_donor_minus_recipient_margin": 2.5732286515204442e-11
+          }
+        },
+        {
+          "lag_blocks": 16,
+          "source_slot_max_delta": 0.0,
+          "later_slots_max_delta": 0.9696710109710693,
+          "downstream_max_delta": 8.487701416015625e-05,
+          "lm_max_logit_delta": 0.00010466575622558594,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.796875,
+              "signal_rms_over_across_prompt_rms": 0.0016894264845177531
+            },
+            "g2": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.765625,
+              "signal_rms_over_across_prompt_rms": 0.0004993369220755994
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.5546875,
+              "signal_rms_over_across_prompt_rms": 2.1372525225160643e-06
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -2.3692846298217773e-06,
+            "mean_donor_minus_recipient_margin": -4.738569259643555e-06
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -3.548339009284973e-07,
+            "mean_donor_minus_recipient_margin": -7.096678018569946e-07
+          },
+          "source_slot_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 5.585196838722984e-33,
+            "mean_donor_minus_recipient_margin": 0.0
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.5078125,
+            "both_pair_members_correct": 0.015625,
+            "mean_signed_margin": 2.4673603174773663e-05,
+            "mean_donor_minus_recipient_margin": 4.93472063495473e-05
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.2229873438044082e-12,
+            "mean_donor_minus_recipient_margin": 2.4459746876004413e-12
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 1.2229873437943787e-12,
+            "mean_donor_minus_recipient_margin": -2.4459746876004413e-12
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -1.2229873438044082e-12,
+            "mean_donor_minus_recipient_margin": 2.4459746876004413e-12
+          }
+        }
+      ]
+    },
+    {
+      "chars": "ex",
+      "zero_based_source_position": 3,
+      "write_mode": "reencode",
+      "cases": [
+        {
+          "lag_blocks": 1,
+          "source_slot_max_delta": 0.7940264940261841,
+          "later_slots_max_delta": 0.9889184236526489,
+          "downstream_max_delta": 0.003123164176940918,
+          "lm_max_logit_delta": 0.0030412673950195312,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.51171875,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.014068011194467545
+            },
+            "g2": {
+              "absolute_accuracy": 0.515625,
+              "pair_centered_accuracy": 0.9765625,
+              "signal_rms_over_across_prompt_rms": 0.008189707063138485
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.9140625,
+              "signal_rms_over_across_prompt_rms": 7.376661960734054e-05
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 0.000782242976129055,
+            "mean_donor_minus_recipient_margin": 0.00156448595225811
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -4.254281520843506e-06,
+            "mean_donor_minus_recipient_margin": -8.508563041687012e-06
+          },
+          "source_slot_probe": {
+            "accuracy": 0.87890625,
+            "both_pair_members_correct": 0.7578125,
+            "mean_signed_margin": 0.520116667206511,
+            "mean_donor_minus_recipient_margin": 1.0402333344130221
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.671875,
+            "both_pair_members_correct": 0.34375,
+            "mean_signed_margin": 0.16133125554218355,
+            "mean_donor_minus_recipient_margin": 0.3226625110843671
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 2.3062375634710744e-09,
+            "mean_donor_minus_recipient_margin": 4.6124751269418676e-09
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 2.3062375634705417e-09,
+            "mean_donor_minus_recipient_margin": -4.6124751269418676e-09
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 6.007020867323316e-10,
+            "mean_donor_minus_recipient_margin": -1.2014041734654076e-09
+          }
+        },
+        {
+          "lag_blocks": 4,
+          "source_slot_max_delta": 0.7940264940261841,
+          "later_slots_max_delta": 0.9889184236526489,
+          "downstream_max_delta": 0.00040268898010253906,
+          "lm_max_logit_delta": 0.0005009174346923828,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.52734375,
+              "pair_centered_accuracy": 1.0,
+              "signal_rms_over_across_prompt_rms": 0.007806599605828524
+            },
+            "g2": {
+              "absolute_accuracy": 0.515625,
+              "pair_centered_accuracy": 0.9921875,
+              "signal_rms_over_across_prompt_rms": 0.0021603174973279238
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.9609375,
+              "signal_rms_over_across_prompt_rms": 1.2594104191521183e-05
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -5.945563316345215e-06,
+            "mean_donor_minus_recipient_margin": -1.189112663269043e-05
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -2.064742147922516e-06,
+            "mean_donor_minus_recipient_margin": -4.129484295845032e-06
+          },
+          "source_slot_probe": {
+            "accuracy": 0.87890625,
+            "both_pair_members_correct": 0.7578125,
+            "mean_signed_margin": 0.520116667206511,
+            "mean_donor_minus_recipient_margin": 1.0402333344130221
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.66015625,
+            "both_pair_members_correct": 0.3203125,
+            "mean_signed_margin": 0.1542125276719723,
+            "mean_donor_minus_recipient_margin": 0.3084250553439445
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 4.3791173740318557e-10,
+            "mean_donor_minus_recipient_margin": 8.758234748062845e-10
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 4.3791173740311216e-10,
+            "mean_donor_minus_recipient_margin": -8.758234748062845e-10
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 2.376094332152649e-10,
+            "mean_donor_minus_recipient_margin": -4.752188664305172e-10
+          }
+        },
+        {
+          "lag_blocks": 16,
+          "source_slot_max_delta": 0.7940264940261841,
+          "later_slots_max_delta": 0.9889184236526489,
+          "downstream_max_delta": 9.322166442871094e-05,
+          "lm_max_logit_delta": 0.00011229515075683594,
+          "stages": {
+            "f2": {
+              "absolute_accuracy": 0.50390625,
+              "pair_centered_accuracy": 1.0,
+              "signal_rms_over_across_prompt_rms": 0.003267133142799139
+            },
+            "g2": {
+              "absolute_accuracy": 0.51953125,
+              "pair_centered_accuracy": 0.9765625,
+              "signal_rms_over_across_prompt_rms": 0.0009659999050199986
+            },
+            "downstream": {
+              "absolute_accuracy": 0.5,
+              "pair_centered_accuracy": 0.9140625,
+              "signal_rms_over_across_prompt_rms": 4.397563770908164e-06
+            }
+          },
+          "direct_known_source_control": 1.0,
+          "original_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 6.922520697116852e-06,
+            "mean_donor_minus_recipient_margin": 1.3845041394233704e-05
+          },
+          "kv_isolated_lm_head": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": -3.9208680391311646e-07,
+            "mean_donor_minus_recipient_margin": -7.841736078262329e-07
+          },
+          "source_slot_probe": {
+            "accuracy": 0.87890625,
+            "both_pair_members_correct": 0.7578125,
+            "mean_signed_margin": 0.520116667206511,
+            "mean_donor_minus_recipient_margin": 1.0402333344130221
+          },
+          "pooled_kv_probe": {
+            "accuracy": 0.62890625,
+            "both_pair_members_correct": 0.2578125,
+            "mean_signed_margin": 0.15009525149101924,
+            "mean_donor_minus_recipient_margin": 0.30019050298203853
+          },
+          "downstream_probe": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 3.9882048825071317e-11,
+            "mean_donor_minus_recipient_margin": 7.976409765004999e-11
+          },
+          "downstream_full_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 3.988204882500514e-11,
+            "mean_donor_minus_recipient_margin": -7.976409765004999e-11
+          },
+          "downstream_source_slot_swap_donor": {
+            "accuracy": 0.5,
+            "both_pair_members_correct": 0.0,
+            "mean_signed_margin": 2.1351319889404112e-11,
+            "mean_donor_minus_recipient_margin": -4.2702639778808225e-11
+          }
+        }
+      ]
+    }
+  ]
+}

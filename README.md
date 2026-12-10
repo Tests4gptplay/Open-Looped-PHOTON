@@ -36,9 +36,13 @@ python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --ch
 
 Use `--greedy` for greedy decoding. The [checkpoints](checkpoints/) include the first preselected seed for both A/B arms on Alice and Oz. See [the research and reproduction notes](docs/RESEARCH.md) for the dataset hashes, experiments and limits.
 
-## Next questions
+## Experimental RecGen KV repair
 
-Measure how much information survives each RecGen commit over a longer trajectory. Then compare the same hierarchy with and without internal loops while controlling initialization, data, parameters and compute.
+The candidate writes the last accepted character into the current value slot and adds an opt-in reader. In the lag-32 synthetic test with independent distractors, swapping only the addressed slot gave **99.3% / 99.6%** correct donor answers (Alice / Oz); removing KV returned both to **50%**. This is fixed-address retrieval, not a natural-language result. Default v0.8-B generation is unchanged.
+
+[Report and reproduction](docs/KV_REPAIR.md) · [Changelog](CHANGELOG.md)
+
+Next: test multiple queried addresses and independent values before changing the default model.
 
 ## License
 
