@@ -1,0 +1,24 @@
+{
+  "metrics": {
+    "count": 96,
+    "answer": 1.0,
+    "route": 1.0,
+    "oracle_block_answer": 1.0,
+    "target_pair": 1.0,
+    "irrelevant_unchanged": 1.0,
+    "irrelevant_and_correct": 1.0,
+    "no_kv": 0.15625,
+    "familiar_and_current_correct": 1.0,
+    "same_greedy_as_familiar": 1.0,
+    "logit_max_delta_vs_familiar": 9.5367431640625e-06
+  },
+  "stream": {
+    "initial_slots": 2,
+    "final_native_slots": 38,
+    "final_shadow_slots": 38,
+    "shadow_width": 16,
+    "query_added_slots": 0,
+    "batch_vs_stream_max_logits": 4.291534423828125e-06,
+    "reversed_same_multiset_kv_delta": 0.0
+  }
+}

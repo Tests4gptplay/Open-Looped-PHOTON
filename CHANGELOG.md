@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 — Answer pairs without slot labels
+
+- Ran the [locked protocol](docs/ANSWER_PAIRS_PROTOCOL.md): IID answer control, matched triplet CE, and an output-pair objective, without slot labels in training.
+- Published [mixed results and all seeds](docs/KV_ANSWER_PAIRS.md), a split audit and two preselected adapters including a failed run. No Top-K or default model change.
+
 ## 2026-12-10 — Dense field-rearrangement test
 
 - Ran the [locked paired layout protocol](docs/FIELD_REARRANGEMENT_PROTOCOL.md) with equal-size flat and invariant coarse probes, a fine-token reader, and target/irrelevant slot changes.

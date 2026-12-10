@@ -1,0 +1,21 @@
+{
+  "train": {
+    "2": {
+      "episodes": 640,
+      "triplets": 1280,
+      "digest": "1f6c1e0852075dd7e6d5975a6252f9beabcfa75e6b0f84dff76a642a0797b10d"
+    },
+    "6": {
+      "episodes": 640,
+      "triplets": 1280,
+      "digest": "2ca2959f2c1ac059f2674a2f842c8b417559f31b7298807b1446d6a749533fac"
+    }
+  },
+  "eval": {
+    "episodes": 128,
+    "queries": 256,
+    "familiar_digest": "551a4ec9046e49fbafbaf4163369835ff285bcb0a617a8daf40a581c325be690",
+    "rearranged_digest": "a1ff50eea00b447b8846c8451df4975655ff8eca5b3bd9122076f805baf72df0",
+    "same_records_queries_and_labels": true
+  }
+}

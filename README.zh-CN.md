@@ -64,6 +64,10 @@ python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --ch
 
 不依赖位置的汇总配合槽位监督，在合成任务中通过重排和换槽测试；只给答案训练时，仍找不准槽。[完整对照与复现](docs/FIELD_REARRANGEMENT.md)。未引入稀疏索引，也未替换默认模型。
 
+### 不标槽位的成对训练（实验）
+
+在相同改写样本上，成对损失优于只学答案；但相比等量独立样本训练，并未稳定占优。[所有种子与负对照](docs/KV_ANSWER_PAIRS.md)。未引入稀疏索引，也未改默认模型。
+
 ## 许可证
 
 本库发布的自研代码和从头训练的模型权重采用 [Apache-2.0](LICENSE)。Open Looped-PHOTON 是独立研究项目，不是 Qwen 的发行版本，当前权重不包含 Qwen 权重。第三方依赖、引用论文和训练文本不由本库授权，适用各自的许可或使用条款。
