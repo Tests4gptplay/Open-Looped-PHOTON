@@ -23,6 +23,8 @@ Both frozen readers score 100% with the gold explicit header on the fresh contex
 
 Keep exact identity and candidate intersection for explicit symbolic records; learning that equality check added failure modes without improving this task. The reader and its selected slot are learned, but rule search is explicitly structured, limited to six layouts and pre-parsed labeled examples. This is neither unrestricted in-context learning nor a natural-language test. The next meaningful challenge is to make the evidence semantically informative without exposing direct token equality, with exact identity preserved as a control and independent evidence checks before any hard selection.
 
+Follow-up: [ground aliases through held-out descriptions](GROUNDED_ALIASES.md).
+
 ## Reproduce
 
 ```bash

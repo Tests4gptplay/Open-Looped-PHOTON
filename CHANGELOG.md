@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Grounded aliases and paraphrases
+
+- A trained two-attribute decoder recovered all candidate layouts across held-out description templates and attribute combinations. Single-attribute controls confused contradictions; a matched negation probe exposed the bag-of-words limit. [Protocol and results](docs/GROUNDED_ALIASES.md). No default-model changes.
+
 ## 2026-12-10 — Inferring record schema from labeled examples
 
 - Removed the external schema header. Single unambiguous or two complementary cues recovered the layout; exact matching abstained under ambiguity or contradiction. The learned matcher with two held-out symbols falsely accepted some contradictions. [Results and limits](docs/DEMONSTRATION_SCHEMA.md). No change to the default model.

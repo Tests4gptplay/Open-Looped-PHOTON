@@ -1,0 +1,455 @@
+{
+  "surface_exact": {
+    "single": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "complementary": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "conflict": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    },
+    "misleading": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "ambiguous": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "missing_glossary": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    },
+    "corrupted_glossary": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "none": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    }
+  },
+  "jaccard": {
+    "single": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "complementary": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "conflict": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    },
+    "misleading": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "ambiguous": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "missing_glossary": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    },
+    "corrupted_glossary": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "none": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    }
+  },
+  "material_only": {
+    "single": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "complementary": {
+      "queries": 1024,
+      "accepted": 736,
+      "correct": 736,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 736,
+      "exact_candidate_set": 736
+    },
+    "conflict": {
+      "queries": 1024,
+      "accepted": 736,
+      "correct": 0,
+      "wrong": 736,
+      "opposite": 736,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "misleading": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "ambiguous": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    },
+    "missing_glossary": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    },
+    "corrupted_glossary": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "none": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    }
+  },
+  "shape_only": {
+    "single": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "complementary": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "conflict": {
+      "queries": 1024,
+      "accepted": 240,
+      "correct": 240,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 240,
+      "exact_candidate_set": 748
+    },
+    "misleading": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "ambiguous": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "missing_glossary": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    },
+    "corrupted_glossary": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 0
+    },
+    "none": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    }
+  },
+  "learned": {
+    "single": {
+      "queries": 3072,
+      "accepted": 3072,
+      "correct": 3072,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 3072,
+      "exact_candidate_set": 3072
+    },
+    "complementary": {
+      "queries": 3072,
+      "accepted": 3072,
+      "correct": 3072,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 3072,
+      "exact_candidate_set": 3072
+    },
+    "conflict": {
+      "queries": 3072,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 3072
+    },
+    "misleading": {
+      "queries": 3072,
+      "accepted": 3072,
+      "correct": 0,
+      "wrong": 3072,
+      "opposite": 3072,
+      "right_slot": 0,
+      "exact_candidate_set": 3072
+    },
+    "ambiguous": {
+      "queries": 3072,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 3072
+    },
+    "missing_glossary": {
+      "queries": 3072,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 3072
+    },
+    "corrupted_glossary": {
+      "queries": 3072,
+      "accepted": 3072,
+      "correct": 0,
+      "wrong": 3072,
+      "opposite": 3072,
+      "right_slot": 0,
+      "exact_candidate_set": 3072
+    },
+    "none": {
+      "queries": 3072,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 3072
+    },
+    "parser": {
+      "negation_cases": 18,
+      "negation_joint": 0.5,
+      "train_descriptions": 96,
+      "test_descriptions": 144,
+      "held_attribute_pairs": 48,
+      "all_joint": 1.0,
+      "held_joint": 1.0
+    }
+  },
+  "oracle": {
+    "single": {
+      "queries": 1024,
+      "accepted": 1024,
+      "correct": 1024,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 1024,
+      "exact_candidate_set": 1024
+    },
+    "complementary": {
+      "queries": 1024,
+      "accepted": 1024,
+      "correct": 1024,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 1024,
+      "exact_candidate_set": 1024
+    },
+    "conflict": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    },
+    "misleading": {
+      "queries": 1024,
+      "accepted": 1024,
+      "correct": 0,
+      "wrong": 1024,
+      "opposite": 1024,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    },
+    "ambiguous": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    },
+    "missing_glossary": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    },
+    "corrupted_glossary": {
+      "queries": 1024,
+      "accepted": 1024,
+      "correct": 0,
+      "wrong": 1024,
+      "opposite": 1024,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    },
+    "none": {
+      "queries": 1024,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "opposite": 0,
+      "right_slot": 0,
+      "exact_candidate_set": 1024
+    }
+  }
+}
