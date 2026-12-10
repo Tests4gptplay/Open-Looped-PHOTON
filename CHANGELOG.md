@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Zero-shot Top-2 transfer test
+
+- The published reader re-passed the exact format but stayed inactive on two English paraphrases and a pinned LAMBADA subset. Forced-key and forced-slot diagnostics isolated both query recognition and format-shift readout failure. [Protocol and results](docs/TOP2_TRANSFER.md).
+
 ## 2026-12-10 — Top-2 with learned key agreement
 
 - Gate the extra value read on matching decoded keys. The controlled and replay tests pass; the failed first gate remains documented. Added a base-matched opt-in reader without changing defaults. [Results, remaining misses and scope](docs/CERTIFIED_TOP2.md).

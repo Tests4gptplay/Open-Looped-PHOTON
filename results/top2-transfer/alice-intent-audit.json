@@ -1,0 +1,50 @@
+{
+  "book": "alice",
+  "questions": {
+    "first": {
+      "which": {
+        "pairs": 64,
+        "decoded_query_none": 1.0,
+        "decoded_query_correct": 0.0,
+        "source_tag_correct": 1.0,
+        "oracle_query_activated": 1.0,
+        "oracle_query_paired": 0.65625,
+        "force_true_slot_paired": 0.65625,
+        "multiple_matches": 0.0
+      },
+      "tell": {
+        "pairs": 64,
+        "decoded_query_none": 1.0,
+        "decoded_query_correct": 0.0,
+        "source_tag_correct": 1.0,
+        "oracle_query_activated": 1.0,
+        "oracle_query_paired": 0.65625,
+        "force_true_slot_paired": 0.65625,
+        "multiple_matches": 0.0
+      }
+    },
+    "last": {
+      "which": {
+        "pairs": 64,
+        "decoded_query_none": 1.0,
+        "decoded_query_correct": 0.0,
+        "source_tag_correct": 1.0,
+        "oracle_query_activated": 1.0,
+        "oracle_query_paired": 0.0625,
+        "force_true_slot_paired": 0.0625,
+        "multiple_matches": 0.0
+      },
+      "tell": {
+        "pairs": 64,
+        "decoded_query_none": 1.0,
+        "decoded_query_correct": 0.0,
+        "source_tag_correct": 1.0,
+        "oracle_query_activated": 1.0,
+        "oracle_query_paired": 0.0625,
+        "force_true_slot_paired": 0.0625,
+        "multiple_matches": 0.0
+      }
+    }
+  },
+  "lambada_exact_window_plus_target_in_training": 0
+}

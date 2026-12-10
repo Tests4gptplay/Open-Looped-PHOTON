@@ -23,6 +23,8 @@ The first stage learns ranking, source readout and identities, the second stage 
 - The gate controls output, not storage traffic: it still scans eligible K/V before choosing values, and the native dense attention still runs. This is not a storage I/O or runtime speedup claim.
 - Live predict/accept and the generation CLI were checked. The CLI rejects the failed V1 weights, a reader trained for a different base, or a reader without accepted-blend.
 
+Follow-up: [zero-shot natural-question and natural-prose validation](TOP2_TRANSFER.md) did not show transfer.
+
 ## Use
 
 ```bash
