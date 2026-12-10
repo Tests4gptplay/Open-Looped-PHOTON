@@ -18,6 +18,7 @@ Checkpoint hashes and metrics may appear here; model and optimizer files never d
 | 256-update recovery checkpoint | 32,512 scored expansion tokens; four-book held NLL 7.5393, reproducing the earlier 256-update result | Verified by the runner after a second recovery from update 176; SHA-256 `93c885e215f1f84b67ddab36d6d8ea1e4de0aa6d0c937ec3341c07e951e393a3`. Local only. |
 | 384-update rebuilt checkpoint | 48,768 scored expansion tokens; four-book held NLL 7.3902, matching the previously observed value | Independently verified checksum, reload, and optimizer cursor. New serialized checkpoint SHA-256 `2ad36776f01f9867c6a6affd1894b44437a3802b5274abe304c983f29c93cf54`; not the lost historical file. No off-machine backup. |
 | 512-update checkpoint | 65,024 scored expansion tokens; four-book held NLL **7.2886**, down 0.1016 from update 384 | Independently verified checksum, reload and optimizer cursor. SHA-256 `7cea2b542031cac13eaa679ceae1ef4696a898511f86097784b5a2e978d9ed98`. Local only; private backup not yet verified. |
+| 768-update checkpoint | 97,536 scored expansion tokens; four-book held NLL **7.0961**, down 0.1925 from update 512 | Verified by the checkpoint runner. SHA-256 `8f6210343c41d55fbd8872433680f4f5557f05f45aae6a9418de6bcc3ece2e6b`; local only. |
 | 1,024-update replay | Continuing with frozen ordering; target 130,048 scored expansion tokens | Qwen comparison pending; no claim of parity. |
 
 The first persistent replay stopped with 40 updates in the trace and no new
