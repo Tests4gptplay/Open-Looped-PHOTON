@@ -1,0 +1,38 @@
+{
+  "task": "single",
+  "mode": "reader",
+  "seed": 3701,
+  "steps": 300,
+  "params": 20548,
+  "after": {
+    "contexts": 89,
+    "value_correct": 89,
+    "exact": 89,
+    "swapped_exact": 89,
+    "exact_both": 89,
+    "longer_16_exact": 89,
+    "longer_total": 89,
+    "cache_interventions": {
+      "target": {
+        "total": 89,
+        "value_correct": 89,
+        "orig_exact_and_intervention_correct": 89,
+        "unchanged_output_value": 0
+      },
+      "non_target": {
+        "total": 89,
+        "value_correct": 89,
+        "orig_exact_and_intervention_correct": 89,
+        "unchanged_output_value": 89
+      }
+    }
+  },
+  "losses": [
+    0.4914054274559021,
+    0.25673171877861023,
+    0.10851257294416428,
+    0.04671449959278107,
+    0.003956058993935585,
+    0.0007044237572699785
+  ]
+}

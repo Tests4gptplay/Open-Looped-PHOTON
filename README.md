@@ -42,7 +42,7 @@ The candidate writes the last accepted character into the current value slot and
 
 [Report and reproduction](docs/KV_REPAIR.md) · [Changelog](CHANGELOG.md)
 
-Next: test multiple queried addresses and independent values before changing the default model.
+[Older-task regression and paired book retraining](docs/KV_REGRESSION.md): the new reader recovered single-key retrieval, but two-key interference remained and Alice/Oz did not improve. Next: test multiple queried addresses and independent values before changing the default model.
 
 ## License
 

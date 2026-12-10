@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-10 — RecGen KV regression across tasks
+
+- Reproduced legacy bulk-prefill binding results and all six native Alice/Oz runs; added matched streaming interventions so both records actually exercise the changed writer.
+- Published [the regression report](docs/KV_REGRESSION.md), five reproduction scripts, and raw results. Single-key retrieval reached 89/89 with a task reader; two-key non-target swaps still changed 33/94 answers. Matched book retraining did not improve mean held-out cross-entropy.
+- Kept default v0.8-B, existing checkpoints, and licensing unchanged.
+
 ## 2026-12-10 — RecGen KV repair (experimental)
 
 - Published the controlled RecGen write/read diagnosis, including the FP32/FP64 check and staged decoder measurements.

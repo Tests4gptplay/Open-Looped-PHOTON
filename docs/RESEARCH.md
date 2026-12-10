@@ -37,3 +37,5 @@ Run A with `--arm A`; repeat with seeds 7417 and 7433 for the paired average. Th
 ## Experimental RecGen KV repair
 
 See [the dedicated report](KV_REPAIR.md) for the FP64 diagnosis, completed-group value write, learned reader, failure controls, and synthetic retrieval results. The default character model above is not replaced.
+
+See also [older binding tasks and paired book retraining](KV_REGRESSION.md) for the cross-task regression, including the failed two-key and natural-text promotion checks.

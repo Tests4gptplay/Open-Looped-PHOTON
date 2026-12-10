@@ -42,7 +42,7 @@ python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --ch
 
 [报告与复现说明](docs/KV_REPAIR.md) · [更新记录](CHANGELOG.md)
 
-下一步验证多个查询键和独立取值，再决定是否更新默认模型。
+[旧任务与文本配对复训](docs/KV_REGRESSION.md)显示单键读取改善，但双键仍会串键，Alice / Oz 未改善。下一步验证多个查询键和独立取值，再决定是否更新默认模型。
 
 ## 许可证
 

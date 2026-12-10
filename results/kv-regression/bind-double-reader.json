@@ -1,0 +1,221 @@
+{
+  "task": "double",
+  "mode": "reader",
+  "seed": 7307,
+  "steps": 200,
+  "params": 20548,
+  "after": {
+    "prompts": 94,
+    "value_accuracy": 0.7021276354789734,
+    "full_exact": 0.7021276354789734,
+    "both_queries_exact": 0.40425533056259155,
+    "swapped_value_accuracy": 0.6702127456665039,
+    "exact_both_original_and_swapped": 0.3723404109477997,
+    "trace": [
+      [
+        3,
+        3,
+        4,
+        2
+      ],
+      [
+        3,
+        3,
+        4,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        0
+      ]
+    ],
+    "examples": [
+      {
+        "prompt": [
+          "BLUE",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "GREEN",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "FILL1",
+          "ASK_A"
+        ],
+        "expected": [
+          "ANSWER",
+          "BLUE",
+          "END"
+        ],
+        "actual": [
+          "ANSWER",
+          "BLUE",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "BLUE",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "GREEN",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "FILL1",
+          "ASK_B"
+        ],
+        "expected": [
+          "ANSWER",
+          "GREEN",
+          "END"
+        ],
+        "actual": [
+          "ANSWER",
+          "BLUE",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "BLUE",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "GREEN",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "FILL1",
+          "FILL1",
+          "SEP",
+          "SEP",
+          "ASK_A"
+        ],
+        "expected": [
+          "ANSWER",
+          "BLUE",
+          "END"
+        ],
+        "actual": [
+          "ANSWER",
+          "BLUE",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "BLUE",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "GREEN",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "FILL1",
+          "FILL1",
+          "SEP",
+          "SEP",
+          "ASK_B"
+        ],
+        "expected": [
+          "ANSWER",
+          "GREEN",
+          "END"
+        ],
+        "actual": [
+          "ANSWER",
+          "BLUE",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "GREEN",
+          "SEP",
+          "FILL2",
+          "FILL2",
+          "GOLD",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "FILL2",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "ASK_A"
+        ],
+        "expected": [
+          "ANSWER",
+          "GREEN",
+          "END"
+        ],
+        "actual": [
+          "ANSWER",
+          "GOLD",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "GREEN",
+          "SEP",
+          "FILL2",
+          "FILL2",
+          "GOLD",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "FILL2",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "ASK_B"
+        ],
+        "expected": [
+          "ANSWER",
+          "GOLD",
+          "END"
+        ],
+        "actual": [
+          "ANSWER",
+          "GOLD",
+          "END"
+        ]
+      }
+    ],
+    "longer_16_exact": 59,
+    "longer_total": 94,
+    "cache_interventions": {
+      "target": {
+        "total": 94,
+        "value_correct": 61,
+        "orig_exact_and_intervention_correct": 38,
+        "unchanged_output_value": 16
+      },
+      "non_target": {
+        "total": 94,
+        "value_correct": 61,
+        "orig_exact_and_intervention_correct": 55,
+        "unchanged_output_value": 61
+      }
+    }
+  },
+  "losses": [
+    0.4948521554470062,
+    0.4438451826572418,
+    0.2811679542064667,
+    0.26690414547920227
+  ]
+}

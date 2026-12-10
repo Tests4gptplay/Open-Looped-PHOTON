@@ -1,0 +1,336 @@
+{
+  "books": {
+    "alice": {
+      "pairs": [
+        {
+          "seed": 7407,
+          "native": {
+            "ce": 2.5598981380462646,
+            "acc": 0.28173828125,
+            "count": 2048
+          },
+          "write": {
+            "ce": 2.583925649523735,
+            "acc": 0.2822265625,
+            "count": 2048
+          },
+          "delta": 0.024027511477470398,
+          "native_phases": [
+            2.5659077167510986,
+            2.5730602741241455,
+            2.5504310131073,
+            2.5501933097839355
+          ],
+          "write_phases": [
+            2.6030919551849365,
+            2.5651650428771973,
+            2.5794332027435303,
+            2.588012218475342
+          ]
+        },
+        {
+          "seed": 7417,
+          "native": {
+            "ce": 2.5733765065670013,
+            "acc": 0.27734375,
+            "count": 2048
+          },
+          "write": {
+            "ce": 2.5690231174230576,
+            "acc": 0.2802734375,
+            "count": 2048
+          },
+          "delta": -0.004353389143943787,
+          "native_phases": [
+            2.5901541709899902,
+            2.5652196407318115,
+            2.545563220977783,
+            2.59256911277771
+          ],
+          "write_phases": [
+            2.5855929851531982,
+            2.5639097690582275,
+            2.541872501373291,
+            2.584717273712158
+          ]
+        },
+        {
+          "seed": 7433,
+          "native": {
+            "ce": 2.5950473695993423,
+            "acc": 0.26416015625,
+            "count": 2048
+          },
+          "write": {
+            "ce": 2.5962604582309723,
+            "acc": 0.26416015625,
+            "count": 2048
+          },
+          "delta": 0.0012130886316299438,
+          "native_phases": [
+            2.6260390281677246,
+            2.5707879066467285,
+            2.569533109664917,
+            2.6138296127319336
+          ],
+          "write_phases": [
+            2.6281375885009766,
+            2.5712149143218994,
+            2.5712921619415283,
+            2.614396572113037
+          ]
+        }
+      ],
+      "mean_native_ce": 2.5761073380708694,
+      "mean_write_ce": 2.5830697417259216,
+      "mean_native_accuracy": 0.2744140625,
+      "mean_write_accuracy": 0.2755533854166667,
+      "phase_delta": [
+        0.011573870976765951,
+        -0.002926031748453776,
+        0.009023507436116537,
+        0.010178009668986002
+      ]
+    },
+    "oz": {
+      "pairs": [
+        {
+          "seed": 7407,
+          "native": {
+            "ce": 2.4217665642499924,
+            "acc": 0.3154296875,
+            "count": 2048
+          },
+          "write": {
+            "ce": 2.4278329610824585,
+            "acc": 0.31103515625,
+            "count": 2048
+          },
+          "delta": 0.0060663968324661255,
+          "native_phases": [
+            2.3142848014831543,
+            2.494615077972412,
+            2.435051918029785,
+            2.443114757537842
+          ],
+          "write_phases": [
+            2.3224735260009766,
+            2.4912362098693848,
+            2.4382004737854004,
+            2.459420919418335
+          ]
+        },
+        {
+          "seed": 7417,
+          "native": {
+            "ce": 2.4533836394548416,
+            "acc": 0.2998046875,
+            "count": 2048
+          },
+          "write": {
+            "ce": 2.45450422167778,
+            "acc": 0.30126953125,
+            "count": 2048
+          },
+          "delta": 0.0011205822229385376,
+          "native_phases": [
+            2.3576507568359375,
+            2.504988670349121,
+            2.4737017154693604,
+            2.477193593978882
+          ],
+          "write_phases": [
+            2.365246534347534,
+            2.493910789489746,
+            2.480863094329834,
+            2.477996587753296
+          ]
+        },
+        {
+          "seed": 7433,
+          "native": {
+            "ce": 2.488889902830124,
+            "acc": 0.2900390625,
+            "count": 2048
+          },
+          "write": {
+            "ce": 2.4939459413290024,
+            "acc": 0.2880859375,
+            "count": 2048
+          },
+          "delta": 0.005056038498878479,
+          "native_phases": [
+            2.425387144088745,
+            2.5231454372406006,
+            2.4839272499084473,
+            2.523099899291992
+          ],
+          "write_phases": [
+            2.431326150894165,
+            2.518822193145752,
+            2.4979708194732666,
+            2.5276646614074707
+          ]
+        }
+      ],
+      "mean_native_ce": 2.4546800355116525,
+      "mean_write_ce": 2.4587610413630805,
+      "mean_native_accuracy": 0.3017578125,
+      "mean_write_accuracy": 0.3001302083333333,
+      "phase_delta": [
+        0.007241169611612956,
+        -0.006259997685750325,
+        0.0081178347269694,
+        0.007224639256795247
+      ]
+    }
+  },
+  "binding": {
+    "single": {
+      "legacy": {
+        "n": 89,
+        "exact": 68,
+        "swapped": 67,
+        "paired": 46
+      },
+      "native": {
+        "n": 89,
+        "exact": 20,
+        "swapped": 16,
+        "paired": 0,
+        "longer_16_exact": 20,
+        "cache_interventions": {
+          "target": {
+            "total": 89,
+            "value_correct": 25,
+            "orig_exact_and_intervention_correct": 0,
+            "unchanged_output_value": 89
+          },
+          "non_target": {
+            "total": 89,
+            "value_correct": 20,
+            "orig_exact_and_intervention_correct": 20,
+            "unchanged_output_value": 89
+          }
+        }
+      },
+      "write": {
+        "n": 89,
+        "exact": 67,
+        "swapped": 57,
+        "paired": 35,
+        "longer_16_exact": 47,
+        "cache_interventions": {
+          "target": {
+            "total": 89,
+            "value_correct": 72,
+            "orig_exact_and_intervention_correct": 50,
+            "unchanged_output_value": 6
+          },
+          "non_target": {
+            "total": 89,
+            "value_correct": 67,
+            "orig_exact_and_intervention_correct": 67,
+            "unchanged_output_value": 89
+          }
+        }
+      },
+      "reader": {
+        "n": 89,
+        "exact": 89,
+        "swapped": 89,
+        "paired": 89,
+        "longer_16_exact": 89,
+        "cache_interventions": {
+          "target": {
+            "total": 89,
+            "value_correct": 89,
+            "orig_exact_and_intervention_correct": 89,
+            "unchanged_output_value": 0
+          },
+          "non_target": {
+            "total": 89,
+            "value_correct": 89,
+            "orig_exact_and_intervention_correct": 89,
+            "unchanged_output_value": 89
+          }
+        }
+      }
+    },
+    "double": {
+      "legacy": {
+        "n": 94,
+        "exact": 50,
+        "swapped_value": 43,
+        "paired": 13,
+        "both_questions": 10
+      },
+      "native": {
+        "n": 94,
+        "exact": 28,
+        "swapped_value": 30,
+        "paired": 5,
+        "both_questions": 0,
+        "longer_16_exact": 26,
+        "cache_interventions": {
+          "target": {
+            "total": 94,
+            "value_correct": 37,
+            "orig_exact_and_intervention_correct": 9,
+            "unchanged_output_value": 73
+          },
+          "non_target": {
+            "total": 94,
+            "value_correct": 31,
+            "orig_exact_and_intervention_correct": 26,
+            "unchanged_output_value": 75
+          }
+        }
+      },
+      "write": {
+        "n": 94,
+        "exact": 25,
+        "swapped_value": 24,
+        "paired": 0,
+        "both_questions": 0,
+        "longer_16_exact": 26,
+        "cache_interventions": {
+          "target": {
+            "total": 94,
+            "value_correct": 29,
+            "orig_exact_and_intervention_correct": 2,
+            "unchanged_output_value": 90
+          },
+          "non_target": {
+            "total": 94,
+            "value_correct": 26,
+            "orig_exact_and_intervention_correct": 25,
+            "unchanged_output_value": 93
+          }
+        }
+      },
+      "reader": {
+        "n": 94,
+        "exact": 66,
+        "swapped_value": 63,
+        "paired": 35,
+        "both_questions": 19,
+        "longer_16_exact": 59,
+        "cache_interventions": {
+          "target": {
+            "total": 94,
+            "value_correct": 61,
+            "orig_exact_and_intervention_correct": 38,
+            "unchanged_output_value": 16
+          },
+          "non_target": {
+            "total": 94,
+            "value_correct": 61,
+            "orig_exact_and_intervention_correct": 55,
+            "unchanged_output_value": 61
+          }
+        }
+      }
+    }
+  }
+}

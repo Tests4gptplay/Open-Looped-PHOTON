@@ -1,0 +1,427 @@
+{
+  "steps": 200,
+  "train_contexts": 256,
+  "heldout_contexts": 47,
+  "guesses_uniform_value_chance": 0.25,
+  "query_blind_max_accuracy": 0.5,
+  "parameter_count": 11473,
+  "losses": [
+    [
+      25,
+      1.0975252389907837
+    ],
+    [
+      50,
+      0.6350769996643066
+    ],
+    [
+      75,
+      0.5328153967857361
+    ],
+    [
+      100,
+      0.4934455156326294
+    ],
+    [
+      125,
+      0.4447067677974701
+    ],
+    [
+      150,
+      0.405501127243042
+    ],
+    [
+      175,
+      0.34046462178230286
+    ],
+    [
+      200,
+      0.3551957309246063
+    ]
+  ],
+  "before": {
+    "prompts": 94,
+    "value_accuracy": 0.05319149047136307,
+    "full_exact": 0.0,
+    "both_queries_exact": 0.0,
+    "swapped_value_accuracy": 0.03191489353775978,
+    "exact_both_original_and_swapped": 0.0,
+    "trace": [
+      [
+        0,
+        3,
+        4,
+        2
+      ],
+      [
+        0,
+        3,
+        4,
+        3
+      ],
+      [
+        1,
+        4,
+        4,
+        0
+      ]
+    ],
+    "examples": [
+      {
+        "prompt": [
+          "BLUE",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "GREEN",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "FILL1",
+          "ASK_A"
+        ],
+        "expected": [
+          "ANSWER",
+          "BLUE",
+          "END"
+        ],
+        "actual": [
+          "BLUE",
+          "SEP",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "BLUE",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "GREEN",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "FILL1",
+          "ASK_B"
+        ],
+        "expected": [
+          "ANSWER",
+          "GREEN",
+          "END"
+        ],
+        "actual": [
+          "END",
+          "ASK_B",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "BLUE",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "GREEN",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "FILL1",
+          "FILL1",
+          "SEP",
+          "SEP",
+          "ASK_A"
+        ],
+        "expected": [
+          "ANSWER",
+          "BLUE",
+          "END"
+        ],
+        "actual": [
+          "BLUE",
+          "SEP",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "BLUE",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "GREEN",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "FILL1",
+          "FILL1",
+          "SEP",
+          "SEP",
+          "ASK_B"
+        ],
+        "expected": [
+          "ANSWER",
+          "GREEN",
+          "END"
+        ],
+        "actual": [
+          "END",
+          "ASK_B",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "GREEN",
+          "SEP",
+          "FILL2",
+          "FILL2",
+          "GOLD",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "FILL2",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "ASK_A"
+        ],
+        "expected": [
+          "ANSWER",
+          "GREEN",
+          "END"
+        ],
+        "actual": [
+          "BLUE",
+          "SEP",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "GREEN",
+          "SEP",
+          "FILL2",
+          "FILL2",
+          "GOLD",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "FILL2",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "ASK_B"
+        ],
+        "expected": [
+          "ANSWER",
+          "GOLD",
+          "END"
+        ],
+        "actual": [
+          "END",
+          "ASK_B",
+          "END"
+        ]
+      }
+    ]
+  },
+  "after": {
+    "prompts": 94,
+    "value_accuracy": 0.5319148898124695,
+    "full_exact": 0.5319148898124695,
+    "both_queries_exact": 0.21276596188545227,
+    "swapped_value_accuracy": 0.457446813583374,
+    "exact_both_original_and_swapped": 0.13829787075519562,
+    "trace": [
+      [
+        0,
+        3,
+        4,
+        2
+      ],
+      [
+        0,
+        3,
+        4,
+        3
+      ],
+      [
+        1,
+        4,
+        4,
+        0
+      ]
+    ],
+    "examples": [
+      {
+        "prompt": [
+          "BLUE",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "GREEN",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "FILL1",
+          "ASK_A"
+        ],
+        "expected": [
+          "ANSWER",
+          "BLUE",
+          "END"
+        ],
+        "actual": [
+          "ANSWER",
+          "GOLD",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "BLUE",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "GREEN",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "FILL1",
+          "ASK_B"
+        ],
+        "expected": [
+          "ANSWER",
+          "GREEN",
+          "END"
+        ],
+        "actual": [
+          "ANSWER",
+          "GOLD",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "BLUE",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "GREEN",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "FILL1",
+          "FILL1",
+          "SEP",
+          "SEP",
+          "ASK_A"
+        ],
+        "expected": [
+          "ANSWER",
+          "BLUE",
+          "END"
+        ],
+        "actual": [
+          "ANSWER",
+          "GOLD",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "BLUE",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "GREEN",
+          "SEP",
+          "SEP",
+          "FILL1",
+          "FILL1",
+          "FILL1",
+          "SEP",
+          "SEP",
+          "ASK_B"
+        ],
+        "expected": [
+          "ANSWER",
+          "GREEN",
+          "END"
+        ],
+        "actual": [
+          "ANSWER",
+          "GOLD",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "GREEN",
+          "SEP",
+          "FILL2",
+          "FILL2",
+          "GOLD",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "FILL2",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "ASK_A"
+        ],
+        "expected": [
+          "ANSWER",
+          "GREEN",
+          "END"
+        ],
+        "actual": [
+          "ANSWER",
+          "GOLD",
+          "END"
+        ]
+      },
+      {
+        "prompt": [
+          "GREEN",
+          "SEP",
+          "FILL2",
+          "FILL2",
+          "GOLD",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "FILL2",
+          "SEP",
+          "FILL2",
+          "FILL1",
+          "ASK_B"
+        ],
+        "expected": [
+          "ANSWER",
+          "GOLD",
+          "END"
+        ],
+        "actual": [
+          "ANSWER",
+          "GOLD",
+          "END"
+        ]
+      }
+    ]
+  },
+  "checkpoint_exact_replay": true
+}

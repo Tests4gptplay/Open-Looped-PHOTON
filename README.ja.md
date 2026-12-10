@@ -42,7 +42,7 @@ python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --ch
 
 [実験報告と再現手順](docs/KV_REPAIR.md) · [変更履歴](CHANGELOG.md)
 
-次は複数の検索キーと独立した値に対応できるかを検証します。
+[既存タスクと書籍での再検証](docs/KV_REGRESSION.md)では、単一キーの検索は改善しましたが、二つのキーで干渉が残り、Alice / Oz も改善しませんでした。次は複数の検索キーと独立した値に対応できるかを検証します。
 
 ## ライセンス
 

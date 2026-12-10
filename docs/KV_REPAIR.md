@@ -39,3 +39,5 @@ python experiments/kv_repair_distractor.py checkpoints/v08-oz-B-7407.pt --indepe
 ```
 
 [Unmodified write/read diagnosis](../experiments/open_looped_photon_kv_channel_probe.py) · [Alice final results](../results/kv-repair-independent-alice.json) · [Oz final results](../results/kv-repair-independent-oz.json) · [Alice greedy check](../results/kv-repair-free-independent-alice.json) · [Oz greedy check](../results/kv-repair-free-independent-oz.json) · [Raw results and controls](../results/).
+
+See also [older binding tasks and paired book retraining](KV_REGRESSION.md) for the cross-task regression, including the failed two-key and natural-text promotion checks.

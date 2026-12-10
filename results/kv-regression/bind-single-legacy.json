@@ -1,0 +1,46 @@
+{
+  "slot": 0,
+  "steps": 300,
+  "train_contexts": 320,
+  "before": {
+    "contexts": 89,
+    "value_correct": 2,
+    "exact": 0,
+    "swapped_exact": 0,
+    "exact_both": 0
+  },
+  "after": {
+    "contexts": 89,
+    "value_correct": 68,
+    "exact": 68,
+    "swapped_exact": 67,
+    "exact_both": 46
+  },
+  "loss": [
+    [
+      50,
+      0.7193513512611389
+    ],
+    [
+      100,
+      0.38773298263549805
+    ],
+    [
+      150,
+      0.12971748411655426
+    ],
+    [
+      200,
+      0.1271279752254486
+    ],
+    [
+      250,
+      0.1601988673210144
+    ],
+    [
+      300,
+      0.15945984423160553
+    ]
+  ],
+  "checkpoint_exact_replay": true
+}

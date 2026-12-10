@@ -1,0 +1,38 @@
+{
+  "task": "single",
+  "mode": "native",
+  "seed": 3701,
+  "steps": 300,
+  "params": 11473,
+  "after": {
+    "contexts": 89,
+    "value_correct": 20,
+    "exact": 20,
+    "swapped_exact": 16,
+    "exact_both": 0,
+    "longer_16_exact": 20,
+    "longer_total": 89,
+    "cache_interventions": {
+      "target": {
+        "total": 89,
+        "value_correct": 25,
+        "orig_exact_and_intervention_correct": 0,
+        "unchanged_output_value": 89
+      },
+      "non_target": {
+        "total": 89,
+        "value_correct": 20,
+        "orig_exact_and_intervention_correct": 20,
+        "unchanged_output_value": 89
+      }
+    }
+  },
+  "losses": [
+    0.722005307674408,
+    0.4546531140804291,
+    0.22654050588607788,
+    0.4862428903579712,
+    0.4954627752304077,
+    0.4538363218307495
+  ]
+}
