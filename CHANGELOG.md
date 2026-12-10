@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Cue binding and complementary evidence
+
+- Attached polarity cues to shape mentions and intersected candidate layout sets. The controlled sidecar passes the clean and conflict gates. A simple clause rule matched the trained relation scorer. [Results and remaining integration gate](docs/CUE_BINDING.md). No default-model changes.
+
 ## 2026-12-10 — Ordered negation and factorized polarity
 
 - Measured a weak direct sequence baseline, then factored affirmation scope from lexical identity. Held-combination accuracy improved, but template transfer and complementary-cue retrieval did not pass. [Both protocols and results](docs/ORDERED_NEGATION.md). No default-model changes.

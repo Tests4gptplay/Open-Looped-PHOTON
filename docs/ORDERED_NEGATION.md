@@ -39,6 +39,8 @@ Entries are coverage / correct answer rate over all queries, except the last col
 
 No new default or native RecGen path. These adapters operate on a controlled material/shape ontology and an explicit episode-local glossary. The results do not establish natural-language modeling improvements. Because the same parser training and contexts are reused across the frozen Alice/Oz readers, seed-by-query counts are descriptive, not independent observations.
 
+Follow-up: [cue-to-mention binding and candidate-set intersection](CUE_BINDING.md).
+
 ## Reproduce
 
 ```bash
