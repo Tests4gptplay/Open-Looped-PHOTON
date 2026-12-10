@@ -56,3 +56,5 @@ PY
 ```
 
 Every seed passed live logits matching, exact greedy replay and future-token causality checks; the added reader leaves the originally committed cache unchanged on a fixed accepted prefix. Both archived bundles passed exact reload. The complete smoke run was reproduced byte-for-byte in a clean clone. This is a character-level study, not an evaluation of reasoning, coherent whole-word generation, or KV I/O throughput.
+
+[Follow-up audit of both released readers and the slot handoff](TOP2_WIDTH_AUDIT.md).

@@ -1,0 +1,6 @@
+{
+  "stage": "backbone",
+  "batch_sha": "8ebc31824078606aa84812bb881c8248b886e334721550d1b1963969f92b384f",
+  "tensors": 81,
+  "max_abs_diff": 0.0
+}

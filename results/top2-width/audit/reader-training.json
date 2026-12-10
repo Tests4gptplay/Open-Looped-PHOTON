@@ -1,0 +1,17 @@
+{
+  "stage": "readers",
+  "results": {
+    "16": {
+      "minibatch_sha": "f991fc83bb60079e036fb916c41c170638da5b102ebbffdc62fffaf00e5a2562",
+      "trace_exact": true,
+      "tensors": 24,
+      "max_abs_diff": 0.0
+    },
+    "64": {
+      "minibatch_sha": "f991fc83bb60079e036fb916c41c170638da5b102ebbffdc62fffaf00e5a2562",
+      "trace_exact": true,
+      "tensors": 24,
+      "max_abs_diff": 0.0
+    }
+  }
+}

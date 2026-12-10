@@ -1,0 +1,29 @@
+# Top-2 width audit: can either reader silently lose or block data?
+
+Audit target: [width experiment](TOP2_WIDTH.md) at `4ac717e198ae71319b157b683e49e9c96d2d3533`. Treat input/label substitution, altered weights, asymmetric scoring, stripped slots, output suppression, and undocumented capacity caps as hypotheses to test. This is an audit of the published source and artifacts, not a claim about intent or hidden historical systems.
+
+## Findings
+
+- **No reader source change between protocol and result.** No Python files changed from the preregistration commit to the results commit. The comparison did not edit the old default generator or native RecGen implementation. All three seed comparisons have matching recorded training-batch hashes within pair. Independently aggregated all **23,046** published held per-item loss values; all recorded mode/dataset means matched, and the off-arm loss matched sample by sample across widths. This arithmetic check on the unexported seeds is not inference replay.
+- **Exact shared base weights.** There are 81 base tensors in each seed-1501 export. They match each other and a fresh backbone replay from the pinned Alice training input, with maximum difference zero.
+- **Exact reader retraining, not just file comparison.** Independently recovered all 1,024 positive and 1,024 negative Alice training rows from the recorded positions. Replayed the frozen 400-update recipe for seed 1501. Both model widths match every 24-tensor reader state exactly; the minibatch hashes and stored training traces match as well. Seeds 1517/1531 have no archived weights and were checked for scoring arithmetic only.
+- **Rebuilt input and checked the full inference handoff.** Recovered the held positive/negative word boundaries from manifest positions in the original books and recovered LAMBADA entries from the SHA-pinned JSONL. Scored **973 held examples per reader**. The audit computes the query/key scores, rank, softmax, value aggregation and residual independently of the original scoring function, and checks the real `predict` result. The largest per-row loss difference from the original artifacts is **1.91e-6 nats**. At prompt lengths 12–20, it checks every four-character write phase, no write before acceptance, no changed committed KV between native and add-on stream, and same decision source. The smaller reader was active on 402 rows and the larger on 493; **all** active rows changed actual logits, and inactive rows exactly matched the base. Under fixed scores, perturbing the selected second value affects the readout on every audited row, while perturbing an unselected value never changes it. No second selected weight fell below 1%; the observed minima were 12.94% and 10.32%.
+- **There are explicit restrictions; don't confuse them with hidden ones.** The experimental path ranks only committed history, excludes the newest two committed slots from the *extra* read, and waits for at least four commits to ensure two eligible slots. This mask does not remove those slots from native F2. The experiment used 256-character prompts, so the extra reader has 62 candidates rather than 64. Its direct query feature covers the last four accepted characters plus the native hidden state, and the learned gate below zero switches off the extra residual. Scores are normalized cosine scores multiplied by eight; there is no accuracy limit or final residual clipping branch.
+- **Bypass tests.** All 461 labeled evidence sources per reader were already inside the 62 candidates, so the fixed recent-slot mask did not hide the labeled answer slots. Giving the same weights all 64 candidates changed held mean NLL by at most **0.00259 nats** across the five panels and two released checkpoints. Removing the gate entirely was already tested in the original per-item data; in both widths and every panel, always-on reading is worse on average than the learned live gate across seeds. These are bypass tests on the existing weights; they cannot rule out the improvement from retraining with a different candidate policy.
+
+## What the original experiment did not justify
+
+The earlier task defined the correct address from the future word, then asked a model seeing only an ordinary prefix to infer that address. There is not necessarily a unique observable answer before the target appears. The result is a constrained test of lexical prediction on this particular supervision, not a validated upper limit on Top-2 retrieval. It also measured one next character rather than whole-word completion. Finally, the training code gives negative samples a gate loss but does not train the residual on those samples to preserve base prediction if the gate fires, and the two widths were only tested at one schedule (400 updates, one learning rate). These are concrete design and evaluation weaknesses, not proof of intentional sabotage.
+
+A stronger next test would pair the same observable query with two counterfactual source values and same-distance foils, add a loss for preservation where the added read should not intervene, and use a separate validation set for training-budget selection. Report whole-value exact match separately from natural next-character NLL, and disclose the availability mask and gate before scoring. No default code or archived weights were changed by the audit.
+
+[Independent inference audit](../experiments/audit_top2_width.py) · [Per-panel diagnostics](../results/top2-width/audit/seed-1501-inference.json) · [Backbone replay](../results/top2-width/audit/backbone-training.json) · [Reader replays](../results/top2-width/audit/reader-training.json).
+
+
+Run from the repo root with PyTorch 2.10.0 CPU and the same three pinned texts:
+
+```bash
+python experiments/audit_top2_width.py alice.txt oz.txt lambada_test.jsonl
+python experiments/replay_top2_width_training.py alice.txt backbone
+python experiments/replay_top2_width_training.py alice.txt readers
+```
