@@ -48,6 +48,10 @@ The candidate writes the last accepted character into the current value slot and
 
 On structured four-key records, the tied token matcher retrieved both trained and held-out keys. It also followed target-slot swaps without changing predictions when unrelated slots were swapped. [Multikey report, controls, and runnable adapters](docs/KV_MULTIKEY.md). The default language model is unchanged.
 
+### Composite keys with variable fields (experimental)
+
+Two-token keys worked on unseen compositions and a held-out record rotation **with a visible delimiter**. Fixed-position and order-insensitive controls failed, and removing the marker put the candidate near chance. [Protocol, results and reproduction](docs/KV_COMPOSITE_KEYS.md).
+
 ## License
 
 The original code and from-scratch checkpoints distributed in this repository are licensed under [Apache-2.0](LICENSE). Open Looped-PHOTON is an independent research project, not a Qwen release, and these checkpoints contain no Qwen weights. Third-party dependencies, referenced papers, and training texts are not licensed by this repository; their own terms apply.

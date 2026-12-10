@@ -1,0 +1,112 @@
+{
+  "train": [
+    {
+      "contexts": 256,
+      "sequences": 48,
+      "key_compositions": 24,
+      "key_tokens": "abcdefgh",
+      "marker_count": 1024,
+      "selected_marker_count": 1024,
+      "rotation_histogram": [
+        359,
+        351,
+        314,
+        0
+      ],
+      "value_alphabet": "abcdefgh",
+      "distinct_reversal_values": 878,
+      "tensor_sha256": "db3c37ffe2eff7ae849c22b641b73f02b30bdbc7f2a000be3e5a45ff4125846c"
+    },
+    {
+      "contexts": 256,
+      "sequences": 56,
+      "key_compositions": 24,
+      "key_tokens": "abcdefgh",
+      "marker_count": 1024,
+      "selected_marker_count": 1024,
+      "rotation_histogram": [
+        337,
+        364,
+        323,
+        0
+      ],
+      "value_alphabet": "abcdefgh",
+      "distinct_reversal_values": 886,
+      "tensor_sha256": "b64a7a0f1e4c5233d74c6d13c8ec9e806c3f22a86340996fb5815e8db5734a87"
+    }
+  ],
+  "tests": {
+    "seen_grammar": {
+      "contexts": 96,
+      "sequences": 56,
+      "key_compositions": 24,
+      "key_tokens": "abcdefgh",
+      "marker_count": 384,
+      "selected_marker_count": 384,
+      "rotation_histogram": [
+        129,
+        114,
+        141,
+        0
+      ],
+      "value_alphabet": "abcdefgh",
+      "distinct_reversal_values": 342,
+      "tensor_sha256": "f9c552df2d065242c629627c19fb52b0f9db7da0311177b74eb70aa75b400a88",
+      "seen_training_key_compositions": 24
+    },
+    "unseen_pairs": {
+      "contexts": 96,
+      "sequences": 56,
+      "key_compositions": 32,
+      "key_tokens": "abcdefgh",
+      "marker_count": 384,
+      "selected_marker_count": 384,
+      "rotation_histogram": [
+        129,
+        114,
+        141,
+        0
+      ],
+      "value_alphabet": "abcdefgh",
+      "distinct_reversal_values": 342,
+      "tensor_sha256": "efe2c550d9b62659d3db6d7c5eb894987211ccf3678fd4b410e0028880e1a106",
+      "seen_training_key_compositions": 0
+    },
+    "unseen_rotation_far": {
+      "contexts": 96,
+      "sequences": 88,
+      "key_compositions": 32,
+      "key_tokens": "abcdefgh",
+      "marker_count": 384,
+      "selected_marker_count": 384,
+      "rotation_histogram": [
+        0,
+        0,
+        0,
+        384
+      ],
+      "value_alphabet": "abcdefgh",
+      "distinct_reversal_values": 342,
+      "tensor_sha256": "09746a28a9ac0defbcfa524a8d17a2db891e636095083ab99f1d9e842a8374c9",
+      "seen_training_key_compositions": 0
+    },
+    "without_marker": {
+      "contexts": 96,
+      "sequences": 88,
+      "key_compositions": 32,
+      "key_tokens": "abcdefgh",
+      "marker_count": 0,
+      "selected_marker_count": 0,
+      "rotation_histogram": [
+        0,
+        0,
+        0,
+        384
+      ],
+      "value_alphabet": "abcdefgh",
+      "distinct_reversal_values": 342,
+      "tensor_sha256": "f2268f8df288620d4eb521a412b07c3742e4f3db43dd410a3e8ab0b1d44384cf",
+      "seen_training_key_compositions": 0
+    }
+  }
+}

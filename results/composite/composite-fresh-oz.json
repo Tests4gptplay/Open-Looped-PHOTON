@@ -1,0 +1,13 @@
+{
+  "positions": 128,
+  "answer": 1.0,
+  "all_four": 1.0,
+  "target_pair_correct": 0.9921875,
+  "irrelevant_unchanged": 1.0,
+  "irrelevant_and_correct": 1.0,
+  "reversal_distinct_n": 112,
+  "reversal_both_correct": 1.0,
+  "no_kv": 0.140625,
+  "attention_target": 1.0,
+  "ce": 0.003265485167503357
+}

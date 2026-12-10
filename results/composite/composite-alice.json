@@ -1,0 +1,538 @@
+{
+  "torch_version": "2.10.0+cpu",
+  "base_sha256": "4c2db4d10667370d4efdcdfeec78232fecdf0d0e63c37693c144bd0093ecb9ca",
+  "steps": 600,
+  "runs": [
+    {
+      "mode": "fixed",
+      "seed": 1501,
+      "results": {
+        "seen_grammar": {
+          "positions": 384,
+          "answer": 0.3697916567325592,
+          "all_four": 0.03125,
+          "target_pair_correct": 0.2708333432674408,
+          "irrelevant_unchanged": 0.9270833134651184,
+          "irrelevant_and_correct": 0.359375,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.1461988240480423,
+          "no_kv": 0.1067708358168602,
+          "attention_target": 0.375,
+          "ce": 2.0492770671844482
+        },
+        "unseen_pairs": {
+          "positions": 384,
+          "answer": 0.3984375,
+          "all_four": 0.03125,
+          "target_pair_correct": 0.3046875,
+          "irrelevant_unchanged": 0.890625,
+          "irrelevant_and_correct": 0.3828125,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.16374269127845764,
+          "no_kv": 0.1276041716337204,
+          "attention_target": 0.3619791567325592,
+          "ce": 1.9722576141357422
+        },
+        "unseen_rotation_far": {
+          "positions": 384,
+          "answer": 0.1484375,
+          "all_four": 0.0,
+          "target_pair_correct": 0.0,
+          "irrelevant_unchanged": 0.9375,
+          "irrelevant_and_correct": 0.1354166716337204,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.017543859779834747,
+          "no_kv": 0.1458333283662796,
+          "attention_target": 0.0598958320915699,
+          "ce": 2.625828981399536
+        },
+        "without_marker": {
+          "positions": 384,
+          "answer": 0.1302083283662796,
+          "all_four": 0.0,
+          "target_pair_correct": 0.0,
+          "irrelevant_unchanged": 0.9791666865348816,
+          "irrelevant_and_correct": 0.1223958358168602,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.017543859779834747,
+          "no_kv": 0.1458333283662796,
+          "attention_target": 0.013020833022892475,
+          "ce": 2.5675201416015625
+        }
+      },
+      "adapter_sha256": "7beffb00b33eea30500737e2bf59ad7f9487cf5fdaa80afbcda6a3398af8bdfe"
+    },
+    {
+      "mode": "fixed",
+      "seed": 1517,
+      "results": {
+        "seen_grammar": {
+          "positions": 384,
+          "answer": 0.3880208432674408,
+          "all_four": 0.0416666679084301,
+          "target_pair_correct": 0.2786458432674408,
+          "irrelevant_unchanged": 0.9192708134651184,
+          "irrelevant_and_correct": 0.3697916567325592,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.16374269127845764,
+          "no_kv": 0.0859375,
+          "attention_target": 0.375,
+          "ce": 2.0365726947784424
+        },
+        "unseen_pairs": {
+          "positions": 384,
+          "answer": 0.3828125,
+          "all_four": 0.02083333395421505,
+          "target_pair_correct": 0.2994791567325592,
+          "irrelevant_unchanged": 0.921875,
+          "irrelevant_and_correct": 0.3697916567325592,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.15789473056793213,
+          "no_kv": 0.09375,
+          "attention_target": 0.3619791567325592,
+          "ce": 1.9458671808242798
+        },
+        "unseen_rotation_far": {
+          "positions": 384,
+          "answer": 0.1380208283662796,
+          "all_four": 0.0,
+          "target_pair_correct": 0.0,
+          "irrelevant_unchanged": 0.9505208134651184,
+          "irrelevant_and_correct": 0.1328125,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.017543859779834747,
+          "no_kv": 0.1145833358168602,
+          "attention_target": 0.0598958320915699,
+          "ce": 2.646333694458008
+        },
+        "without_marker": {
+          "positions": 384,
+          "answer": 0.1458333283662796,
+          "all_four": 0.0,
+          "target_pair_correct": 0.0026041667442768812,
+          "irrelevant_unchanged": 1.0,
+          "irrelevant_and_correct": 0.1458333283662796,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.017543859779834747,
+          "no_kv": 0.1145833358168602,
+          "attention_target": 0.013020833022892475,
+          "ce": 2.549847364425659
+        }
+      },
+      "adapter_sha256": null
+    },
+    {
+      "mode": "fixed",
+      "seed": 1531,
+      "results": {
+        "seen_grammar": {
+          "positions": 384,
+          "answer": 0.3880208432674408,
+          "all_four": 0.03125,
+          "target_pair_correct": 0.3098958432674408,
+          "irrelevant_unchanged": 0.9322916865348816,
+          "irrelevant_and_correct": 0.3802083432674408,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.15789473056793213,
+          "no_kv": 0.0859375,
+          "attention_target": 0.375,
+          "ce": 2.0003790855407715
+        },
+        "unseen_pairs": {
+          "positions": 384,
+          "answer": 0.4010416567325592,
+          "all_four": 0.02083333395421505,
+          "target_pair_correct": 0.3177083432674408,
+          "irrelevant_unchanged": 0.9114583134651184,
+          "irrelevant_and_correct": 0.3828125,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.17543859779834747,
+          "no_kv": 0.0911458358168602,
+          "attention_target": 0.3619791567325592,
+          "ce": 1.9544039964675903
+        },
+        "unseen_rotation_far": {
+          "positions": 384,
+          "answer": 0.1484375,
+          "all_four": 0.0,
+          "target_pair_correct": 0.0,
+          "irrelevant_unchanged": 0.9375,
+          "irrelevant_and_correct": 0.1354166716337204,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.017543859779834747,
+          "no_kv": 0.1015625,
+          "attention_target": 0.0598958320915699,
+          "ce": 2.608288526535034
+        },
+        "without_marker": {
+          "positions": 384,
+          "answer": 0.140625,
+          "all_four": 0.0,
+          "target_pair_correct": 0.0,
+          "irrelevant_unchanged": 0.984375,
+          "irrelevant_and_correct": 0.1380208283662796,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.035087719559669495,
+          "no_kv": 0.1015625,
+          "attention_target": 0.013020833022892475,
+          "ce": 2.5501716136932373
+        }
+      },
+      "adapter_sha256": null
+    },
+    {
+      "mode": "unordered",
+      "seed": 1501,
+      "results": {
+        "seen_grammar": {
+          "positions": 384,
+          "answer": 0.5546875,
+          "all_four": 0.0416666679084301,
+          "target_pair_correct": 0.3541666567325592,
+          "irrelevant_unchanged": 0.6796875,
+          "irrelevant_and_correct": 0.46875,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.17543859779834747,
+          "no_kv": 0.1067708358168602,
+          "attention_target": 0.5,
+          "ce": 0.961017906665802
+        },
+        "unseen_pairs": {
+          "positions": 384,
+          "answer": 0.5598958134651184,
+          "all_four": 0.0520833320915699,
+          "target_pair_correct": 0.3932291567325592,
+          "irrelevant_unchanged": 0.6796875,
+          "irrelevant_and_correct": 0.4739583432674408,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.1812865436077118,
+          "no_kv": 0.1171875,
+          "attention_target": 0.5,
+          "ce": 0.9016318917274475
+        },
+        "unseen_rotation_far": {
+          "positions": 384,
+          "answer": 0.5625,
+          "all_four": 0.09375,
+          "target_pair_correct": 0.3723958432674408,
+          "irrelevant_unchanged": 0.6744791865348816,
+          "irrelevant_and_correct": 0.4661458432674408,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.1812865436077118,
+          "no_kv": 0.1432291716337204,
+          "attention_target": 0.5,
+          "ce": 0.9926469326019287
+        },
+        "without_marker": {
+          "positions": 384,
+          "answer": 0.140625,
+          "all_four": 0.0,
+          "target_pair_correct": 0.0,
+          "irrelevant_unchanged": 0.9739583134651184,
+          "irrelevant_and_correct": 0.1380208283662796,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.011695906519889832,
+          "no_kv": 0.1432291716337204,
+          "attention_target": 0.015625,
+          "ce": 3.1534526348114014
+        }
+      },
+      "adapter_sha256": "15e230ec6b04e8b9d7431da7efde2b2686c4c699d94487a95207050e72b82b1c"
+    },
+    {
+      "mode": "unordered",
+      "seed": 1517,
+      "results": {
+        "seen_grammar": {
+          "positions": 384,
+          "answer": 0.5651041865348816,
+          "all_four": 0.1041666641831398,
+          "target_pair_correct": 0.3854166567325592,
+          "irrelevant_unchanged": 0.6822916865348816,
+          "irrelevant_and_correct": 0.4557291567325592,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.21052631735801697,
+          "no_kv": 0.0859375,
+          "attention_target": 0.5,
+          "ce": 0.9379729628562927
+        },
+        "unseen_pairs": {
+          "positions": 384,
+          "answer": 0.5390625,
+          "all_four": 0.0833333358168602,
+          "target_pair_correct": 0.3802083432674408,
+          "irrelevant_unchanged": 0.6979166865348816,
+          "irrelevant_and_correct": 0.4661458432674408,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.21052631735801697,
+          "no_kv": 0.0911458358168602,
+          "attention_target": 0.5,
+          "ce": 0.865266740322113
+        },
+        "unseen_rotation_far": {
+          "positions": 384,
+          "answer": 0.5390625,
+          "all_four": 0.0729166641831398,
+          "target_pair_correct": 0.3828125,
+          "irrelevant_unchanged": 0.6614583134651184,
+          "irrelevant_and_correct": 0.4583333432674408,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.17543859779834747,
+          "no_kv": 0.1015625,
+          "attention_target": 0.5,
+          "ce": 0.9836850166320801
+        },
+        "without_marker": {
+          "positions": 384,
+          "answer": 0.1588541716337204,
+          "all_four": 0.0,
+          "target_pair_correct": 0.0,
+          "irrelevant_unchanged": 0.9791666865348816,
+          "irrelevant_and_correct": 0.1484375,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.011695906519889832,
+          "no_kv": 0.1015625,
+          "attention_target": 0.015625,
+          "ce": 3.6070404052734375
+        }
+      },
+      "adapter_sha256": null
+    },
+    {
+      "mode": "unordered",
+      "seed": 1531,
+      "results": {
+        "seen_grammar": {
+          "positions": 384,
+          "answer": 0.5364583134651184,
+          "all_four": 0.03125,
+          "target_pair_correct": 0.3776041567325592,
+          "irrelevant_unchanged": 0.6640625,
+          "irrelevant_and_correct": 0.4296875,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.1871345043182373,
+          "no_kv": 0.0729166641831398,
+          "attention_target": 0.5,
+          "ce": 0.9308175444602966
+        },
+        "unseen_pairs": {
+          "positions": 384,
+          "answer": 0.5338541865348816,
+          "all_four": 0.0520833320915699,
+          "target_pair_correct": 0.3776041567325592,
+          "irrelevant_unchanged": 0.671875,
+          "irrelevant_and_correct": 0.4453125,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.1812865436077118,
+          "no_kv": 0.0885416641831398,
+          "attention_target": 0.5,
+          "ce": 0.8706004023551941
+        },
+        "unseen_rotation_far": {
+          "positions": 384,
+          "answer": 0.5651041865348816,
+          "all_four": 0.0625,
+          "target_pair_correct": 0.3828125,
+          "irrelevant_unchanged": 0.6927083134651184,
+          "irrelevant_and_correct": 0.5026041865348816,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.2222222238779068,
+          "no_kv": 0.1119791641831398,
+          "attention_target": 0.5,
+          "ce": 0.9904908537864685
+        },
+        "without_marker": {
+          "positions": 384,
+          "answer": 0.1588541716337204,
+          "all_four": 0.0,
+          "target_pair_correct": 0.0,
+          "irrelevant_unchanged": 0.9791666865348816,
+          "irrelevant_and_correct": 0.1536458283662796,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.005847953259944916,
+          "no_kv": 0.1119791641831398,
+          "attention_target": 0.015625,
+          "ce": 3.4620940685272217
+        }
+      },
+      "adapter_sha256": null
+    },
+    {
+      "mode": "ordered",
+      "seed": 1501,
+      "results": {
+        "seen_grammar": {
+          "positions": 384,
+          "answer": 1.0,
+          "all_four": 1.0,
+          "target_pair_correct": 1.0,
+          "irrelevant_unchanged": 1.0,
+          "irrelevant_and_correct": 1.0,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 1.0,
+          "no_kv": 0.0963541641831398,
+          "attention_target": 1.0,
+          "ce": 0.0003648852289188653
+        },
+        "unseen_pairs": {
+          "positions": 384,
+          "answer": 1.0,
+          "all_four": 1.0,
+          "target_pair_correct": 1.0,
+          "irrelevant_unchanged": 1.0,
+          "irrelevant_and_correct": 1.0,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 1.0,
+          "no_kv": 0.1328125,
+          "attention_target": 1.0,
+          "ce": 0.0012470564106479287
+        },
+        "unseen_rotation_far": {
+          "positions": 384,
+          "answer": 1.0,
+          "all_four": 1.0,
+          "target_pair_correct": 1.0,
+          "irrelevant_unchanged": 1.0,
+          "irrelevant_and_correct": 1.0,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 1.0,
+          "no_kv": 0.1484375,
+          "attention_target": 1.0,
+          "ce": 0.0005029575549997389
+        },
+        "without_marker": {
+          "positions": 384,
+          "answer": 0.1328125,
+          "all_four": 0.0,
+          "target_pair_correct": 0.0,
+          "irrelevant_unchanged": 0.9765625,
+          "irrelevant_and_correct": 0.1302083283662796,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.005847953259944916,
+          "no_kv": 0.1484375,
+          "attention_target": 0.013020833022892475,
+          "ce": 4.516653537750244
+        }
+      },
+      "adapter_sha256": "d75ce4fd1150a3f2941528f0fd359846819a76972c1bbb7dcac40ad5a724650b"
+    },
+    {
+      "mode": "ordered",
+      "seed": 1517,
+      "results": {
+        "seen_grammar": {
+          "positions": 384,
+          "answer": 1.0,
+          "all_four": 1.0,
+          "target_pair_correct": 1.0,
+          "irrelevant_unchanged": 1.0,
+          "irrelevant_and_correct": 1.0,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 1.0,
+          "no_kv": 0.0859375,
+          "attention_target": 1.0,
+          "ce": 0.0004013291036244482
+        },
+        "unseen_pairs": {
+          "positions": 384,
+          "answer": 0.9973958134651184,
+          "all_four": 0.9895833134651184,
+          "target_pair_correct": 0.9973958134651184,
+          "irrelevant_unchanged": 1.0,
+          "irrelevant_and_correct": 0.9973958134651184,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.9941520690917969,
+          "no_kv": 0.1041666641831398,
+          "attention_target": 1.0,
+          "ce": 0.003858393058180809
+        },
+        "unseen_rotation_far": {
+          "positions": 384,
+          "answer": 1.0,
+          "all_four": 1.0,
+          "target_pair_correct": 1.0,
+          "irrelevant_unchanged": 1.0,
+          "irrelevant_and_correct": 1.0,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 1.0,
+          "no_kv": 0.1171875,
+          "attention_target": 1.0,
+          "ce": 0.000836448569316417
+        },
+        "without_marker": {
+          "positions": 384,
+          "answer": 0.1510416716337204,
+          "all_four": 0.0,
+          "target_pair_correct": 0.0,
+          "irrelevant_unchanged": 0.9817708134651184,
+          "irrelevant_and_correct": 0.1510416716337204,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.005847953259944916,
+          "no_kv": 0.1171875,
+          "attention_target": 0.013020833022892475,
+          "ce": 8.301365852355957
+        }
+      },
+      "adapter_sha256": null
+    },
+    {
+      "mode": "ordered",
+      "seed": 1531,
+      "results": {
+        "seen_grammar": {
+          "positions": 384,
+          "answer": 1.0,
+          "all_four": 1.0,
+          "target_pair_correct": 1.0,
+          "irrelevant_unchanged": 1.0,
+          "irrelevant_and_correct": 1.0,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 1.0,
+          "no_kv": 0.09375,
+          "attention_target": 1.0,
+          "ce": 0.00030520098516717553
+        },
+        "unseen_pairs": {
+          "positions": 384,
+          "answer": 0.9973958134651184,
+          "all_four": 0.9895833134651184,
+          "target_pair_correct": 0.9973958134651184,
+          "irrelevant_unchanged": 1.0,
+          "irrelevant_and_correct": 0.9973958134651184,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.9941520690917969,
+          "no_kv": 0.1145833358168602,
+          "attention_target": 1.0,
+          "ce": 0.006812407169491053
+        },
+        "unseen_rotation_far": {
+          "positions": 384,
+          "answer": 1.0,
+          "all_four": 1.0,
+          "target_pair_correct": 1.0,
+          "irrelevant_unchanged": 1.0,
+          "irrelevant_and_correct": 1.0,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 1.0,
+          "no_kv": 0.1145833358168602,
+          "attention_target": 1.0,
+          "ce": 0.000594363606069237
+        },
+        "without_marker": {
+          "positions": 384,
+          "answer": 0.1432291716337204,
+          "all_four": 0.0,
+          "target_pair_correct": 0.0,
+          "irrelevant_unchanged": 0.9739583134651184,
+          "irrelevant_and_correct": 0.140625,
+          "reversal_distinct_n": 342,
+          "reversal_both_correct": 0.017543859779834747,
+          "no_kv": 0.1145833358168602,
+          "attention_target": 0.013020833022892475,
+          "ce": 5.570053577423096
+        }
+      },
+      "adapter_sha256": null
+    }
+  ]
+}

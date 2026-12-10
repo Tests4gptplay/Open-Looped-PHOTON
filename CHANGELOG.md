@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 — Composite keys and variable fields (experimental)
+
+- Locked the [feasibility protocol](docs/COMPOSITE_KEY_PROTOCOL.md) before scoring; added unseen ordered key pairs, held-out field rotation, reversal collisions, and a marker-removal test.
+- Published [the measured results](docs/KV_COMPOSITE_KEYS.md), including failed fixed-position and unordered comparators, a split audit, and two preselected adapters. Marked records pass; removing the marker does not. Default v0.8-B generation is unchanged.
+
 ## 2026-12-10 — Multikey RecGen retrieval (experimental)
 
 - Added a completed-group key residual and a query-conditioned reader, with the original value-only writer as a matched control.

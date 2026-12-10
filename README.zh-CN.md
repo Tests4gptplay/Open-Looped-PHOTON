@@ -48,6 +48,10 @@ python experiments/generate.py checkpoints/v08-oz-B-7407.pt "once more the" --ch
 
 四键合成任务中，共享 token 嵌入的匹配方式能读取未参与训练的键；只换目标槽，答案随值更新，换无关槽则保持不变。[多键报告、对照和权重](docs/KV_MULTIKEY.md)。默认语言模型未变。
 
+### 组合键与可变字段位置（实验）
+
+在**有分隔符**的合成记录中，未见过的双 token 键组合和字段位置都能检索。固定位置、忽略顺序的对照不通过；拿掉分隔符则接近随机。[事前协议、结果及复现](docs/KV_COMPOSITE_KEYS.md)。
+
 ## 许可证
 
 本库发布的自研代码和从头训练的模型权重采用 [Apache-2.0](LICENSE)。Open Looped-PHOTON 是独立研究项目，不是 Qwen 的发行版本，当前权重不包含 Qwen 权重。第三方依赖、引用论文和训练文本不由本库授权，适用各自的许可或使用条款。
