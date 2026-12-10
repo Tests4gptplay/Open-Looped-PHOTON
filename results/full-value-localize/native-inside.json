@@ -1,0 +1,358 @@
+{
+  "writer": "native",
+  "layout": "inside",
+  "pairs_per_field": 96,
+  "fit": 384,
+  "writer_dig": "78445346339fb1893acedf064dd8ecdeb4ad23d45f01c231af5a1932eba70244",
+  "kv_counterfactuals": [
+    {
+      "same_first": 0.0,
+      "same_second": 0.0,
+      "same_exact_pair": 0.0,
+      "same_including_following": 0.0,
+      "later_changes": 1.0,
+      "max_exact_pair_abs_delta": 0.39146506786346436
+    },
+    {
+      "same_first": 1.0,
+      "same_second": 0.0,
+      "same_exact_pair": 0.0,
+      "same_including_following": 0.0,
+      "later_changes": 1.0,
+      "max_exact_pair_abs_delta": 0.05197189748287201
+    },
+    {
+      "same_first": 1.0,
+      "same_second": 0.0,
+      "same_exact_pair": 0.0,
+      "same_including_following": 0.0,
+      "later_changes": 1.0,
+      "max_exact_pair_abs_delta": 0.07217836380004883
+    }
+  ],
+  "runs": [
+    {
+      "seed": 1501,
+      "spans": {
+        "2": {
+          "trace": [
+            [
+              50,
+              5.416247367858887
+            ],
+            [
+              100,
+              5.046778678894043
+            ],
+            [
+              150,
+              5.011806964874268
+            ],
+            [
+              200,
+              4.925758361816406
+            ],
+            [
+              250,
+              4.872795104980469
+            ]
+          ],
+          "results": {
+            "full_oracle": 0.013020833022892475,
+            "full_learned": 0.010416666977107525,
+            "full_local": 0.0026041667442768812,
+            "full_foil": 0.0,
+            "route_both_slots": 0.3020833432674408,
+            "query_identity": 1.0,
+            "oracle_each": [
+              0.3125,
+              0.2369791716337204,
+              0.1640625
+            ],
+            "per_field": {
+              "0": {
+                "exact_oracle_pair": 0.0,
+                "exact_learned_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              },
+              "1": {
+                "exact_oracle_pair": 0.0,
+                "exact_learned_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              },
+              "2": {
+                "exact_oracle_pair": 0.0,
+                "exact_learned_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              }
+            },
+            "decoy_edit_held": 0.0,
+            "decoy_route_same": 0.90625
+          }
+        },
+        "3": {
+          "trace": [
+            [
+              50,
+              5.4086689949035645
+            ],
+            [
+              100,
+              5.063384056091309
+            ],
+            [
+              150,
+              5.001940727233887
+            ],
+            [
+              200,
+              4.890955924987793
+            ],
+            [
+              250,
+              4.904780387878418
+            ]
+          ],
+          "results": {
+            "full_oracle": 0.0052083334885537624,
+            "oracle_each": [
+              0.2526041567325592,
+              0.1666666716337204,
+              0.2083333283662796
+            ],
+            "per_field": {
+              "0": {
+                "exact_oracle_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              },
+              "1": {
+                "exact_oracle_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              },
+              "2": {
+                "exact_oracle_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1517,
+      "spans": {
+        "2": {
+          "trace": [
+            [
+              50,
+              5.477879524230957
+            ],
+            [
+              100,
+              5.1308722496032715
+            ],
+            [
+              150,
+              5.0037031173706055
+            ],
+            [
+              200,
+              4.88433837890625
+            ],
+            [
+              250,
+              4.8808183670043945
+            ]
+          ],
+          "results": {
+            "full_oracle": 0.013020833022892475,
+            "full_learned": 0.0052083334885537624,
+            "full_local": 0.0026041667442768812,
+            "full_foil": 0.0,
+            "route_both_slots": 0.3020833432674408,
+            "query_identity": 1.0,
+            "oracle_each": [
+              0.3619791567325592,
+              0.2057291716337204,
+              0.1979166716337204
+            ],
+            "per_field": {
+              "0": {
+                "exact_oracle_pair": 0.0,
+                "exact_learned_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              },
+              "1": {
+                "exact_oracle_pair": 0.0,
+                "exact_learned_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              },
+              "2": {
+                "exact_oracle_pair": 0.0,
+                "exact_learned_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              }
+            },
+            "decoy_edit_held": 0.0,
+            "decoy_route_same": 0.90625
+          }
+        },
+        "3": {
+          "trace": [
+            [
+              50,
+              5.4519853591918945
+            ],
+            [
+              100,
+              5.095850944519043
+            ],
+            [
+              150,
+              4.9785356521606445
+            ],
+            [
+              200,
+              4.868935585021973
+            ],
+            [
+              250,
+              4.878298282623291
+            ]
+          ],
+          "results": {
+            "full_oracle": 0.0078125,
+            "oracle_each": [
+              0.2526041567325592,
+              0.1614583283662796,
+              0.1614583283662796
+            ],
+            "per_field": {
+              "0": {
+                "exact_oracle_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              },
+              "1": {
+                "exact_oracle_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              },
+              "2": {
+                "exact_oracle_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1531,
+      "spans": {
+        "2": {
+          "trace": [
+            [
+              50,
+              5.3934431076049805
+            ],
+            [
+              100,
+              5.082724571228027
+            ],
+            [
+              150,
+              4.986233711242676
+            ],
+            [
+              200,
+              4.92448616027832
+            ],
+            [
+              250,
+              4.801753520965576
+            ]
+          ],
+          "results": {
+            "full_oracle": 0.02083333395421505,
+            "full_learned": 0.0052083334885537624,
+            "full_local": 0.0026041667442768812,
+            "full_foil": 0.0,
+            "route_both_slots": 0.2994791567325592,
+            "query_identity": 1.0,
+            "oracle_each": [
+              0.3645833432674408,
+              0.2604166567325592,
+              0.2291666716337204
+            ],
+            "per_field": {
+              "0": {
+                "exact_oracle_pair": 0.0,
+                "exact_learned_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              },
+              "1": {
+                "exact_oracle_pair": 0.0,
+                "exact_learned_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              },
+              "2": {
+                "exact_oracle_pair": 0.0,
+                "exact_learned_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              }
+            },
+            "decoy_edit_held": 0.0,
+            "decoy_route_same": 0.9166666865348816
+          }
+        },
+        "3": {
+          "trace": [
+            [
+              50,
+              5.388799667358398
+            ],
+            [
+              100,
+              5.101177215576172
+            ],
+            [
+              150,
+              4.990485668182373
+            ],
+            [
+              200,
+              4.870815277099609
+            ],
+            [
+              250,
+              4.811999797821045
+            ]
+          ],
+          "results": {
+            "full_oracle": 0.0078125,
+            "oracle_each": [
+              0.2578125,
+              0.1484375,
+              0.1770833283662796
+            ],
+            "per_field": {
+              "0": {
+                "exact_oracle_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              },
+              "1": {
+                "exact_oracle_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              },
+              "2": {
+                "exact_oracle_pair": 0.0,
+                "exact_value_only_pair": 0.0
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "torch": "2.10.0+cpu",
+  "smoke": false
+}

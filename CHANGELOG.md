@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Isolate whole-value Top-2 write loss
+
+- With an explicit visible query, native write loses a boundary field in the exact two-slot record. Accepted-blend removes those collisions and yields 99.6% controlled full-value accuracy; no default or natural-language claim. [Protocol, counterfactual controls and raw runs](docs/FULL_VALUE_LOCALIZE.md).
+
 ## 2026-12-10 — Wider full-alphabet Top-2 experiment
 
 - Trained 15,872- and 80,480-parameter readers on identical natural examples using one frozen 43,001-parameter base. Wider fits training better but misses held width-advancement gates. [Analysis, three seeds and two experimental checkpoints](docs/TOP2_WIDTH.md). No default change.
