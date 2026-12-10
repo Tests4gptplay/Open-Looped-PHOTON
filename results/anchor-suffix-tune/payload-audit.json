@@ -1,0 +1,50 @@
+{
+  "fit": {
+    "old": {
+      "pairs": 383,
+      "exact_both": 0.08093994855880737,
+      "follows_swapped_both": 0.08093994855880737,
+      "original_value_after_swap": 0.048302870243787766,
+      "both_logits_move": 1.0
+    },
+    "tuned": {
+      "pairs": 383,
+      "exact_both": 0.770235002040863,
+      "follows_swapped_both": 0.770235002040863,
+      "original_value_after_swap": 0.002610966097563505,
+      "both_logits_move": 1.0
+    }
+  },
+  "frankenstein": {
+    "old": {
+      "pairs": 46,
+      "exact_both": 0.10869564861059189,
+      "follows_swapped_both": 0.10869564861059189,
+      "original_value_after_swap": 0.1195652186870575,
+      "both_logits_move": 1.0
+    },
+    "tuned": {
+      "pairs": 46,
+      "exact_both": 0.5869565010070801,
+      "follows_swapped_both": 0.5869565010070801,
+      "original_value_after_swap": 0.010869565419852734,
+      "both_logits_move": 1.0
+    }
+  },
+  "sherlock": {
+    "old": {
+      "pairs": 38,
+      "exact_both": 0.07894736528396606,
+      "follows_swapped_both": 0.07894736528396606,
+      "original_value_after_swap": 0.10526315867900848,
+      "both_logits_move": 1.0
+    },
+    "tuned": {
+      "pairs": 38,
+      "exact_both": 0.5526315569877625,
+      "follows_swapped_both": 0.5526315569877625,
+      "original_value_after_swap": 0.0,
+      "both_logits_move": 1.0
+    }
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "meta": [
+    {
+      "fit": 1536,
+      "held": {
+        "frankenstein/0": 64,
+        "frankenstein/1": 64,
+        "frankenstein/2": 64,
+        "sherlock/0": 64,
+        "sherlock/1": 64,
+        "sherlock/2": 64
+      },
+      "fit_hash": "cb95353262307235b04fe3248a6d5797e8c779de23a9b6aeec4aaa465969ce4c",
+      "init_hash": "ad30d8b84dc4bc0512cbf659dd7c752f3dc53381547a2d8dd2f2e8b736d4b9c3",
+      "torch": "2.10.0+cpu",
+      "smoke": false
+    },
+    {
+      "fit": 1536,
+      "held": {
+        "frankenstein/0": 64,
+        "frankenstein/1": 64,
+        "frankenstein/2": 64,
+        "sherlock/0": 64,
+        "sherlock/1": 64,
+        "sherlock/2": 64
+      },
+      "fit_hash": "cb95353262307235b04fe3248a6d5797e8c779de23a9b6aeec4aaa465969ce4c",
+      "init_hash": "ad30d8b84dc4bc0512cbf659dd7c752f3dc53381547a2d8dd2f2e8b736d4b9c3",
+      "torch": "2.10.0+cpu",
+      "smoke": false
+    },
+    {
+      "fit": 1536,
+      "held": {
+        "frankenstein/0": 64,
+        "frankenstein/1": 64,
+        "frankenstein/2": 64,
+        "sherlock/0": 64,
+        "sherlock/1": 64,
+        "sherlock/2": 64
+      },
+      "fit_hash": "cb95353262307235b04fe3248a6d5797e8c779de23a9b6aeec4aaa465969ce4c",
+      "init_hash": "ad30d8b84dc4bc0512cbf659dd7c752f3dc53381547a2d8dd2f2e8b736d4b9c3",
+      "torch": "2.10.0+cpu",
+      "smoke": false
+    }
+  ],
+  "old": {
+    "frankenstein": {
+      "address_pair": 1.0,
+      "exact_pair": 0.09895833333333333,
+      "other_pair": 0.0,
+      "zero_pair": 0.005208333333333333,
+      "nll_gain": 0.047599991162618004,
+      "negative_unchanged": 1.0,
+      "pairs": 192,
+      "negative_rows": 576,
+      "error_decomposition": {
+        "first": 0.4791666666666667,
+        "letters": 0.3619791666666667,
+        "eos": 0.9192708333333334,
+        "eos_only_fail": 0.013020833333333334,
+        "letters_only_fail": 0.5703125,
+        "both_fail": 0.06770833333333333,
+        "premature": 0.3072916666666667,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.4791666666666667
+        },
+        "letter_2": {
+          "n": 225,
+          "acc": 0.2977777821487851
+        },
+        "letter_3": {
+          "n": 72,
+          "acc": 0.18055556362701786
+        },
+        "letter_4": {
+          "n": 28,
+          "acc": 0.17857143495764052
+        }
+      }
+    },
+    "sherlock": {
+      "address_pair": 1.0,
+      "exact_pair": 0.09375,
+      "other_pair": 0.0,
+      "zero_pair": 0.010416666666666666,
+      "nll_gain": 0.04083124610284964,
+      "negative_unchanged": 1.0,
+      "pairs": 192,
+      "negative_rows": 576,
+      "error_decomposition": {
+        "first": 0.4869791666666667,
+        "letters": 0.34375,
+        "eos": 0.9322916666666666,
+        "eos_only_fail": 0.010416666666666666,
+        "letters_only_fail": 0.5989583333333334,
+        "both_fail": 0.057291666666666664,
+        "premature": 0.2942708333333333,
+        "letter_1": {
+          "n": 384,
+          "acc": 0.4869791666666667
+        },
+        "letter_2": {
+          "n": 227,
+          "acc": 0.286343608855676
+        },
+        "letter_3": {
+          "n": 80,
+          "acc": 0.17500000093132256
+        },
+        "letter_4": {
+          "n": 40,
+          "acc": 0.15000000298023225
+        }
+      }
+    }
+  },
+  "average": {
+    "frankenstein": {
+      "address_pair": 1.0,
+      "exact_pair": 0.4756944444444445,
+      "other_pair": 0.0,
+      "zero_pair": 0.001736111111111111,
+      "nll_gain": 0.12059994621409309,
+      "negative_unchanged": 1.0,
+      "pairs": 192.0,
+      "negative_rows": 576.0,
+      "error_decomposition": {
+        "first": 0.7647569444444443,
+        "letters": 0.640625,
+        "eos": 0.9635416666666666,
+        "eos_only_fail": 0.00954861111111111,
+        "letters_only_fail": 0.3324652777777778,
+        "both_fail": 0.02690972222222222,
+        "premature": 0.14236111111111113
+      },
+      "individual_pass": {
+        "1501": true,
+        "1517": true,
+        "1531": true
+      }
+    },
+    "sherlock": {
+      "address_pair": 1.0,
+      "exact_pair": 0.46527777777777773,
+      "other_pair": 0.001736111111111111,
+      "zero_pair": 0.003472222222222222,
+      "nll_gain": 0.10466414855586159,
+      "negative_unchanged": 1.0,
+      "pairs": 192.0,
+      "negative_rows": 576.0,
+      "error_decomposition": {
+        "first": 0.7543402777777778,
+        "letters": 0.6388888888888888,
+        "eos": 0.9574652777777777,
+        "eos_only_fail": 0.014756944444444446,
+        "letters_only_fail": 0.3333333333333333,
+        "both_fail": 0.027777777777777776,
+        "premature": 0.16666666666666666
+      },
+      "individual_pass": {
+        "1501": true,
+        "1517": true,
+        "1531": true
+      }
+    }
+  },
+  "individual": {
+    "frankenstein": {
+      "1501": {
+        "address_pair": 1.0,
+        "exact_pair": 0.453125,
+        "other_pair": 0.0,
+        "zero_pair": 0.005208333333333333,
+        "nll_gain": 0.12199335545301437,
+        "negative_unchanged": 1.0,
+        "pairs": 192,
+        "negative_rows": 576,
+        "error_decomposition": {
+          "first": 0.7604166666666666,
+          "letters": 0.6276041666666666,
+          "eos": 0.9713541666666666,
+          "eos_only_fail": 0.010416666666666666,
+          "letters_only_fail": 0.3541666666666667,
+          "both_fail": 0.018229166666666668,
+          "premature": 0.1328125,
+          "letter_1": {
+            "n": 384,
+            "acc": 0.7604166666666666
+          },
+          "letter_2": {
+            "n": 225,
+            "acc": 0.5822222320238749
+          },
+          "letter_3": {
+            "n": 72,
+            "acc": 0.3888888917863369
+          },
+          "letter_4": {
+            "n": 28,
+            "acc": 0.39285715350082945
+          }
+        }
+      },
+      "1517": {
+        "address_pair": 1.0,
+        "exact_pair": 0.4947916666666667,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.1204025720556577,
+        "negative_unchanged": 1.0,
+        "pairs": 192,
+        "negative_rows": 576,
+        "error_decomposition": {
+          "first": 0.7734375,
+          "letters": 0.6510416666666666,
+          "eos": 0.953125,
+          "eos_only_fail": 0.013020833333333334,
+          "letters_only_fail": 0.3151041666666667,
+          "both_fail": 0.033854166666666664,
+          "premature": 0.15625,
+          "letter_1": {
+            "n": 384,
+            "acc": 0.7734375
+          },
+          "letter_2": {
+            "n": 225,
+            "acc": 0.6044444518619113
+          },
+          "letter_3": {
+            "n": 72,
+            "acc": 0.34722222273962366
+          },
+          "letter_4": {
+            "n": 28,
+            "acc": 0.3214285799435207
+          }
+        }
+      },
+      "1531": {
+        "address_pair": 1.0,
+        "exact_pair": 0.4791666666666667,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.11940391113360722,
+        "negative_unchanged": 1.0,
+        "pairs": 192,
+        "negative_rows": 576,
+        "error_decomposition": {
+          "first": 0.7604166666666666,
+          "letters": 0.6432291666666666,
+          "eos": 0.9661458333333334,
+          "eos_only_fail": 0.005208333333333333,
+          "letters_only_fail": 0.328125,
+          "both_fail": 0.028645833333333332,
+          "premature": 0.13802083333333334,
+          "letter_1": {
+            "n": 384,
+            "acc": 0.7604166666666666
+          },
+          "letter_2": {
+            "n": 225,
+            "acc": 0.6000000055631002
+          },
+          "letter_3": {
+            "n": 72,
+            "acc": 0.3472222285345197
+          },
+          "letter_4": {
+            "n": 28,
+            "acc": 0.3214285799435207
+          }
+        }
+      }
+    },
+    "sherlock": {
+      "1501": {
+        "address_pair": 1.0,
+        "exact_pair": 0.4479166666666667,
+        "other_pair": 0.0,
+        "zero_pair": 0.010416666666666666,
+        "nll_gain": 0.10422464708487193,
+        "negative_unchanged": 1.0,
+        "pairs": 192,
+        "negative_rows": 576,
+        "error_decomposition": {
+          "first": 0.734375,
+          "letters": 0.625,
+          "eos": 0.9557291666666666,
+          "eos_only_fail": 0.013020833333333334,
+          "letters_only_fail": 0.34375,
+          "both_fail": 0.03125,
+          "premature": 0.15364583333333334,
+          "letter_1": {
+            "n": 384,
+            "acc": 0.734375
+          },
+          "letter_2": {
+            "n": 227,
+            "acc": 0.5947136533680466
+          },
+          "letter_3": {
+            "n": 80,
+            "acc": 0.33749999925494195
+          },
+          "letter_4": {
+            "n": 40,
+            "acc": 0.2750000074505806
+          }
+        }
+      },
+      "1517": {
+        "address_pair": 1.0,
+        "exact_pair": 0.4739583333333333,
+        "other_pair": 0.005208333333333333,
+        "zero_pair": 0.0,
+        "nll_gain": 0.10731981197992961,
+        "negative_unchanged": 1.0,
+        "pairs": 192,
+        "negative_rows": 576,
+        "error_decomposition": {
+          "first": 0.765625,
+          "letters": 0.6510416666666666,
+          "eos": 0.9557291666666666,
+          "eos_only_fail": 0.0234375,
+          "letters_only_fail": 0.328125,
+          "both_fail": 0.020833333333333332,
+          "premature": 0.16666666666666666,
+          "letter_1": {
+            "n": 384,
+            "acc": 0.765625
+          },
+          "letter_2": {
+            "n": 227,
+            "acc": 0.5903083633483769
+          },
+          "letter_3": {
+            "n": 80,
+            "acc": 0.3500000018626451
+          },
+          "letter_4": {
+            "n": 40,
+            "acc": 0.2750000074505806
+          }
+        }
+      },
+      "1531": {
+        "address_pair": 1.0,
+        "exact_pair": 0.4739583333333333,
+        "other_pair": 0.0,
+        "zero_pair": 0.0,
+        "nll_gain": 0.1024479866027832,
+        "negative_unchanged": 1.0,
+        "pairs": 192,
+        "negative_rows": 576,
+        "error_decomposition": {
+          "first": 0.7630208333333334,
+          "letters": 0.640625,
+          "eos": 0.9609375,
+          "eos_only_fail": 0.0078125,
+          "letters_only_fail": 0.328125,
+          "both_fail": 0.03125,
+          "premature": 0.1796875,
+          "letter_1": {
+            "n": 384,
+            "acc": 0.7630208333333334
+          },
+          "letter_2": {
+            "n": 227,
+            "acc": 0.5903083620354993
+          },
+          "letter_3": {
+            "n": 80,
+            "acc": 0.3125000040978193
+          },
+          "letter_4": {
+            "n": 40,
+            "acc": 0.3250000044703484
+          }
+        }
+      }
+    }
+  },
+  "pass_average": true,
+  "pass_1501": true,
+  "promote": true
+}

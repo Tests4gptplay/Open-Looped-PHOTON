@@ -166,7 +166,7 @@ def main(a):
         trace=fit(net,t,seed,2 if a.smoke else 450)
         res=evaluate(m,net,held)
         rec=dict(seed=seed,trace=trace,panels=res,params=sum(p.numel() for p in net.parameters()))
-        (a.out/f"seed-{seed}.json").write_text(json.dumps(rec,separators=(",",":"))+"\\n")
+        (a.out/f"seed-{seed}.json").write_text(json.dumps(rec,separators=(",",":"))+"\n")
         if not a.smoke:
             torch.save(dict(format="cue-natural-v1",state_dict=net.state_dict(),threshold=0.,support=0.,alpha=.009,
                    dim=info["dim"],seed=seed),a.out/f"suffix-{seed}.pt")
