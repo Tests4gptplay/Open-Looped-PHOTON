@@ -168,6 +168,26 @@ def report(head,data,n):
 
 
 @torch.no_grad()
+def report_following(head,data,n):
+    # This arm is a true-address diagnostic only. A learned adjacent pair at
+    # the final two slots cannot legally take a third slot, and is not scored.
+    kv,_,_,src,_,y,_=data
+    oracle=head.value_at(kv,src).argmax(-1)
+    hit=(oracle==y).all(1)
+    out=dict(full_oracle=ratio(hit[:4*n]),oracle_each=(oracle[:4*n]==y[:4*n]).float().mean(0).tolist(),per_field={})
+    r=torch.arange(n)
+    span=src[:n,None]+torch.arange(3)
+    for j in range(3):
+        ii=(j+1)*n+r
+        patch=kv[:n].clone()
+        patch[r[:,None],span]=kv[ii[:,None],span]
+        swapped=head.value_at(patch,src[:n]).argmax(-1)
+        out["per_field"][j]=dict(exact_oracle_pair=ratio(hit[:n]&hit[ii]),
+            exact_value_only_pair=ratio(hit[:n]&(swapped==y[ii]).all(1)))
+    return out
+
+
+@torch.no_grad()
 def changes(f,n):
     kv,_,_,src,_,_,_=f
     original=kv[:n];r=torch.arange(n)
@@ -209,11 +229,7 @@ def main(a):
             head=Probe(ftr[0].size(-1),ftr[1].size(-1),ftr[2].size(-1),span).eval()
             trace=train(head,ftr,seed,2 if a.smoke else 250)
             # The 3-slot score is an oracle-only diagnostic, not a change to Top-2.
-            allr=report(head,ftest,len(test))
-            if span==3:
-                allr={k:v for k,v in allr.items() if k in ("full_oracle","oracle_each","per_field")}
-                for rr in allr["per_field"].values():
-                    rr.pop("exact_learned_pair")
+            allr=report(head,ftest,len(test)) if span==2 else report_following(head,ftest,len(test))
             rep[span]=dict(trace=trace,results=allr)
         results.append(dict(seed=seed,spans=rep))
     print(json.dumps(dict(writer=a.policy,layout=a.phase,pairs_per_field=len(test),fit=len(trr),writer_dig=hashlib.sha256(a.model.read_bytes()).hexdigest(),
