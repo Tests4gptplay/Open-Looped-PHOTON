@@ -1,0 +1,6938 @@
+{
+  "book": "alice",
+  "count": 118,
+  "base_sha": "4c2db4d10667370d4efdcdfeec78232fecdf0d0e63c37693c144bd0093ecb9ca",
+  "cert_sha": "2a292e2825f48a96e4f5c1d37e38e3492a06bb43ace24ed8f23af262f22ed2eb",
+  "native_sha": "86e1d5d92308ed0b97977ead3c95aff0fdb6c79816e31c03f648e2521333dfe6",
+  "certified_blend": {
+    "scores": {
+      "off": {
+        "nll": 3.4752710926330694,
+        "first": 0.05084745762711865,
+        "exact": 0
+      },
+      "live": {
+        "nll": 3.4752710926330694,
+        "first": 0.05084745762711865,
+        "exact": 0
+      },
+      "source": {
+        "nll": 7.02404834233694,
+        "first": 0.06779661016949153,
+        "exact": 0
+      },
+      "foil": {
+        "nll": 7.394575613077288,
+        "first": 0.05084745762711865,
+        "exact": 0
+      }
+    },
+    "paired": {
+      "off": {
+        "gain_nats": -3.5487772497038703,
+        "ci95": [
+          -4.096505584861685,
+          -3.018043225854576
+        ]
+      },
+      "foil": {
+        "gain_nats": 0.37052727074034797,
+        "ci95": [
+          -0.2589168944652587,
+          1.044866173537014
+        ]
+      }
+    },
+    "source_wins": false,
+    "items": [
+      {
+        "id": 685,
+        "target_is_az": false,
+        "source": 5,
+        "foil": 4,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.468099117279053,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.468099117279053,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.670876979827881,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 9.447990417480469,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3106,
+        "target_is_az": false,
+        "source": 4,
+        "foil": 6,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.264436721801758,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.264436721801758,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 6.761784076690674,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 13.392098426818848,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 5097,
+        "target_is_az": false,
+        "source": 35,
+        "foil": 34,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 2.837635040283203,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.837635040283203,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 6.360525131225586,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 5.957681179046631,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4618,
+        "target_is_az": false,
+        "source": 15,
+        "foil": 14,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.7230606079101562,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.7230606079101562,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 16.345596313476562,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.906171798706055,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 5119,
+        "target_is_az": false,
+        "source": 32,
+        "foil": 31,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 2.380847454071045,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.380847454071045,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.168428897857666,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 10.574663162231445,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2422,
+        "target_is_az": false,
+        "source": 24,
+        "foil": 23,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.257193088531494,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.257193088531494,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.810793876647949,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 11.519579887390137,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4014,
+        "target_is_az": false,
+        "source": 46,
+        "foil": 45,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.2610301971435547,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.2610301971435547,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.765012741088867,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.004392147064209,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4879,
+        "target_is_az": false,
+        "source": 32,
+        "foil": 29,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 1.7154686450958252,
+            "first": true,
+            "exact": false
+          },
+          "live": {
+            "nll": 1.7154686450958252,
+            "first": true,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.633395195007324,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 1.7234824895858765,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 984,
+        "target_is_az": false,
+        "source": 45,
+        "foil": 43,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.2657318115234375,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.2657318115234375,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.068348407745361,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.9726755619049072,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1846,
+        "target_is_az": false,
+        "source": 30,
+        "foil": 29,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.2606735229492188,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.2606735229492188,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.4408063888549805,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 9.239798545837402,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2960,
+        "target_is_az": false,
+        "source": 6,
+        "foil": 5,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.463447093963623,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.463447093963623,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 14.492497444152832,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.692911148071289,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3751,
+        "target_is_az": false,
+        "source": 12,
+        "foil": 11,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.501175880432129,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.501175880432129,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.796969413757324,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.769624710083008,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4864,
+        "target_is_az": false,
+        "source": 12,
+        "foil": 11,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.459014892578125,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.459014892578125,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 10.080899238586426,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.706636428833008,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2938,
+        "target_is_az": false,
+        "source": 14,
+        "foil": 13,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.8466928005218506,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.8466928005218506,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 10.02375602722168,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.20764684677124,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4563,
+        "target_is_az": false,
+        "source": 41,
+        "foil": 40,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.4380154609680176,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4380154609680176,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.094778060913086,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.839128494262695,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 352,
+        "target_is_az": false,
+        "source": 38,
+        "foil": 37,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.6886117458343506,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.6886117458343506,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 6.429733753204346,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 5.349633693695068,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4854,
+        "target_is_az": false,
+        "source": 22,
+        "foil": 24,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 1.7044328451156616,
+            "first": true,
+            "exact": false
+          },
+          "live": {
+            "nll": 1.7044328451156616,
+            "first": true,
+            "exact": false
+          },
+          "source": {
+            "nll": 1.3688277006149292,
+            "first": true,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.41266393661499,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 925,
+        "target_is_az": true,
+        "source": 21,
+        "foil": 23,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 7.391783714294434,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 7.391783714294434,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.2628417015075684,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 24.986173629760742,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1416,
+        "target_is_az": false,
+        "source": 30,
+        "foil": 29,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 1.70546293258667,
+            "first": true,
+            "exact": false
+          },
+          "live": {
+            "nll": 1.70546293258667,
+            "first": true,
+            "exact": false
+          },
+          "source": {
+            "nll": 1.8123630285263062,
+            "first": true,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.085557699203491,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1086,
+        "target_is_az": false,
+        "source": 44,
+        "foil": 43,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.725616455078125,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.725616455078125,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 6.889153957366943,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 10.082697868347168,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 133,
+        "target_is_az": true,
+        "source": 26,
+        "foil": 24,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 2.454232931137085,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.454232931137085,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 0.07232436537742615,
+            "first": true,
+            "exact": false
+          },
+          "foil": {
+            "nll": 0.09737342596054077,
+            "first": true,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2471,
+        "target_is_az": false,
+        "source": 28,
+        "foil": 27,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.8444764614105225,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.8444764614105225,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.513277053833008,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.2628607749938965,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 933,
+        "target_is_az": false,
+        "source": 43,
+        "foil": 42,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 2.369107723236084,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.369107723236084,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.4811224937438965,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.5373198986053467,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4834,
+        "target_is_az": false,
+        "source": 11,
+        "foil": 10,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.438300609588623,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.438300609588623,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.390787601470947,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.507818222045898,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 5142,
+        "target_is_az": false,
+        "source": 5,
+        "foil": 4,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.4379024505615234,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4379024505615234,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.008172988891602,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 5.491772651672363,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3032,
+        "target_is_az": false,
+        "source": 5,
+        "foil": 4,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 4.458052158355713,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.458052158355713,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.827303886413574,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.974442005157471,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2156,
+        "target_is_az": false,
+        "source": 21,
+        "foil": 20,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 4.457178592681885,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.457178592681885,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 6.3503570556640625,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.1340742111206055,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4206,
+        "target_is_az": false,
+        "source": 50,
+        "foil": 49,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.471892356872559,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.471892356872559,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.85818099975586,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 10.875616073608398,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3030,
+        "target_is_az": false,
+        "source": 47,
+        "foil": 46,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 4.502803802490234,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.502803802490234,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.572816848754883,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.321365356445312,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1065,
+        "target_is_az": false,
+        "source": 20,
+        "foil": 19,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.4376444816589355,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4376444816589355,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.998572826385498,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.921968460083008,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 5,
+        "target_is_az": false,
+        "source": 28,
+        "foil": 26,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 2.8327980041503906,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.8327980041503906,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.146030902862549,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 5.587082386016846,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1693,
+        "target_is_az": false,
+        "source": 27,
+        "foil": 26,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.445345401763916,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.445345401763916,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.47391939163208,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 11.089279174804688,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 497,
+        "target_is_az": false,
+        "source": 20,
+        "foil": 22,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 1.703861117362976,
+            "first": true,
+            "exact": false
+          },
+          "live": {
+            "nll": 1.703861117362976,
+            "first": true,
+            "exact": false
+          },
+          "source": {
+            "nll": 6.5995073318481445,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.8878064155578613,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 65,
+        "target_is_az": false,
+        "source": 29,
+        "foil": 26,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.4384243488311768,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4384243488311768,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.810856819152832,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.601607322692871,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3022,
+        "target_is_az": false,
+        "source": 34,
+        "foil": 33,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 2.562593460083008,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.562593460083008,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.910611152648926,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.383780479431152,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 291,
+        "target_is_az": false,
+        "source": 23,
+        "foil": 22,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.259732246398926,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.259732246398926,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.887815475463867,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.029818534851074,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1977,
+        "target_is_az": true,
+        "source": 6,
+        "foil": 8,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 2.428222179412842,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.428222179412842,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 0.03550775721669197,
+            "first": true,
+            "exact": false
+          },
+          "foil": {
+            "nll": 0.03621886298060417,
+            "first": true,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 312,
+        "target_is_az": false,
+        "source": 19,
+        "foil": 18,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.442366600036621,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.442366600036621,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.802865505218506,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.120236873626709,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1906,
+        "target_is_az": false,
+        "source": 6,
+        "foil": 5,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.2581915855407715,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.2581915855407715,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.948907375335693,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.646670341491699,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2629,
+        "target_is_az": false,
+        "source": 34,
+        "foil": 33,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.4618475437164307,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4618475437164307,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 11.90187931060791,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.2228195667266846,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1948,
+        "target_is_az": false,
+        "source": 21,
+        "foil": 19,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 4.011833190917969,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.011833190917969,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.2512359619140625,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 5.823281764984131,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4349,
+        "target_is_az": false,
+        "source": 6,
+        "foil": 5,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.4460086822509766,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4460086822509766,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.3856587409973145,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 5.220676422119141,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2794,
+        "target_is_az": false,
+        "source": 37,
+        "foil": 36,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.26068115234375,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.26068115234375,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.15847396850586,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 9.659512519836426,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1432,
+        "target_is_az": false,
+        "source": 33,
+        "foil": 32,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.432886838912964,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.432886838912964,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.821281433105469,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.790579795837402,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 249,
+        "target_is_az": false,
+        "source": 22,
+        "foil": 21,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.4375672340393066,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4375672340393066,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.150468826293945,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.5815300941467285,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4342,
+        "target_is_az": false,
+        "source": 32,
+        "foil": 31,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 2.8408641815185547,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.8408641815185547,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.944204807281494,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.017016410827637,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2131,
+        "target_is_az": false,
+        "source": 21,
+        "foil": 20,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.833681583404541,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.833681583404541,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.064921379089355,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.084419250488281,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1333,
+        "target_is_az": false,
+        "source": 18,
+        "foil": 16,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.4410972595214844,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4410972595214844,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.672779560089111,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 12.206689834594727,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4951,
+        "target_is_az": false,
+        "source": 45,
+        "foil": 44,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.69107723236084,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.69107723236084,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 6.431536674499512,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.458195209503174,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3954,
+        "target_is_az": false,
+        "source": 25,
+        "foil": 24,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.076632976531982,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.076632976531982,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 6.334784030914307,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.247308731079102,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2449,
+        "target_is_az": false,
+        "source": 22,
+        "foil": 21,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 1.7064309120178223,
+            "first": true,
+            "exact": false
+          },
+          "live": {
+            "nll": 1.7064309120178223,
+            "first": true,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.208355903625488,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.7069966793060303,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 682,
+        "target_is_az": false,
+        "source": 21,
+        "foil": 20,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.4423294067382812,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4423294067382812,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.415336608886719,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.412504196166992,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 5086,
+        "target_is_az": false,
+        "source": 11,
+        "foil": 10,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 2.3691210746765137,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.3691210746765137,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.696436882019043,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.872974395751953,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3564,
+        "target_is_az": false,
+        "source": 46,
+        "foil": 45,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.264451503753662,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.264451503753662,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.129141807556152,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.3427414894104,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 723,
+        "target_is_az": false,
+        "source": 30,
+        "foil": 29,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.4456989765167236,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4456989765167236,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.739538192749023,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 5.521759986877441,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3585,
+        "target_is_az": false,
+        "source": 40,
+        "foil": 39,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.2540528774261475,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.2540528774261475,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.707223892211914,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 5.85416316986084,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 947,
+        "target_is_az": false,
+        "source": 7,
+        "foil": 6,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 2.3692102432250977,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.3692102432250977,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.993280410766602,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.336330413818359,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 248,
+        "target_is_az": false,
+        "source": 14,
+        "foil": 13,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.26593017578125,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.26593017578125,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.445433139801025,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.802093505859375,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1548,
+        "target_is_az": false,
+        "source": 31,
+        "foil": 29,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 2.3690989017486572,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.3690989017486572,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 6.69936990737915,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.720606803894043,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1830,
+        "target_is_az": false,
+        "source": 33,
+        "foil": 32,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 4.028915882110596,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.028915882110596,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.104152679443359,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.503277778625488,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3370,
+        "target_is_az": false,
+        "source": 30,
+        "foil": 29,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 2.610931396484375,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.610931396484375,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.700738906860352,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.779692649841309,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1697,
+        "target_is_az": false,
+        "source": 26,
+        "foil": 25,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 2.831869602203369,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.831869602203369,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.213858127593994,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.700753211975098,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2593,
+        "target_is_az": false,
+        "source": 29,
+        "foil": 28,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.445493221282959,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.445493221282959,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.7407948970794678,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.391332626342773,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4420,
+        "target_is_az": true,
+        "source": 14,
+        "foil": 13,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 2.4581403732299805,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.4581403732299805,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 0.012276914902031422,
+            "first": true,
+            "exact": false
+          },
+          "foil": {
+            "nll": 0.6804064512252808,
+            "first": true,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4680,
+        "target_is_az": false,
+        "source": 46,
+        "foil": 45,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.04379940032959,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.04379940032959,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.218207359313965,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 9.040858268737793,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2408,
+        "target_is_az": false,
+        "source": 47,
+        "foil": 49,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.2759037017822266,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.2759037017822266,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.218212604522705,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.40872859954834,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3357,
+        "target_is_az": false,
+        "source": 52,
+        "foil": 51,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.438154935836792,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.438154935836792,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.291116714477539,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.199073553085327,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1264,
+        "target_is_az": false,
+        "source": 7,
+        "foil": 6,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.5013251304626465,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.5013251304626465,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.48876953125,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.97219705581665,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2552,
+        "target_is_az": false,
+        "source": 20,
+        "foil": 19,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 5.8666486740112305,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 5.8666486740112305,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 14.728312492370605,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 10.685269355773926,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4376,
+        "target_is_az": false,
+        "source": 24,
+        "foil": 22,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.7308297157287598,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.7308297157287598,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 6.663352012634277,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 10.702305793762207,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1624,
+        "target_is_az": false,
+        "source": 6,
+        "foil": 5,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 2.6206247806549072,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.6206247806549072,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.3979995250701904,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.762988567352295,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2512,
+        "target_is_az": false,
+        "source": 16,
+        "foil": 14,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.4614551067352295,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4614551067352295,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.806481838226318,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.849367141723633,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3928,
+        "target_is_az": false,
+        "source": 22,
+        "foil": 20,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.822892189025879,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.822892189025879,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 6.09990119934082,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 5.108589172363281,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 444,
+        "target_is_az": false,
+        "source": 7,
+        "foil": 5,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.2572364807128906,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.2572364807128906,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.8226141929626465,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.154195785522461,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1538,
+        "target_is_az": false,
+        "source": 22,
+        "foil": 21,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.503941059112549,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.503941059112549,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.972383499145508,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.330225467681885,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1461,
+        "target_is_az": false,
+        "source": 24,
+        "foil": 23,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.4320125579833984,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4320125579833984,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.556610107421875,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.033845901489258,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3783,
+        "target_is_az": false,
+        "source": 14,
+        "foil": 12,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.2763359546661377,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.2763359546661377,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.011122703552246,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.3114447593688965,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2467,
+        "target_is_az": false,
+        "source": 9,
+        "foil": 8,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.8230459690093994,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.8230459690093994,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 11.573809623718262,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 9.623562812805176,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4323,
+        "target_is_az": false,
+        "source": 16,
+        "foil": 15,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.43764066696167,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.43764066696167,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.619660377502441,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 9.84234619140625,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2823,
+        "target_is_az": false,
+        "source": 46,
+        "foil": 45,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.4404191970825195,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4404191970825195,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.704886436462402,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 9.741421699523926,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4099,
+        "target_is_az": false,
+        "source": 46,
+        "foil": 45,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.7522265911102295,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.7522265911102295,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 10.389250755310059,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 14.261566162109375,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4492,
+        "target_is_az": false,
+        "source": 35,
+        "foil": 34,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.843473434448242,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.843473434448242,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 11.192514419555664,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.2877912521362305,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2273,
+        "target_is_az": false,
+        "source": 28,
+        "foil": 27,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.026823997497559,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.026823997497559,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 6.635390281677246,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.666249990463257,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4491,
+        "target_is_az": false,
+        "source": 37,
+        "foil": 36,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.271548271179199,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.271548271179199,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.233062744140625,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 5.895612716674805,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1751,
+        "target_is_az": false,
+        "source": 50,
+        "foil": 49,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.82645583152771,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.82645583152771,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 11.517627716064453,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 11.26528549194336,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4291,
+        "target_is_az": false,
+        "source": 25,
+        "foil": 24,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.4607326984405518,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4607326984405518,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.8442437648773193,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.0521979331970215,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2101,
+        "target_is_az": false,
+        "source": 18,
+        "foil": 17,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.030821323394775,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.030821323394775,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.822153091430664,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.810935020446777,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2298,
+        "target_is_az": false,
+        "source": 42,
+        "foil": 40,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.443289279937744,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.443289279937744,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.852687358856201,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 9.87711238861084,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1088,
+        "target_is_az": false,
+        "source": 41,
+        "foil": 40,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.4372754096984863,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4372754096984863,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.2924866676330566,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.63435697555542,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3835,
+        "target_is_az": true,
+        "source": 26,
+        "foil": 25,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 2.4580883979797363,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.4580883979797363,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 0.00040844682371243834,
+            "first": true,
+            "exact": false
+          },
+          "foil": {
+            "nll": 0.051269322633743286,
+            "first": true,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 203,
+        "target_is_az": false,
+        "source": 8,
+        "foil": 7,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.257678270339966,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.257678270339966,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.678304195404053,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.256523132324219,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1063,
+        "target_is_az": false,
+        "source": 12,
+        "foil": 11,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 2.6111645698547363,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.6111645698547363,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 6.999415397644043,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.948122978210449,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1228,
+        "target_is_az": false,
+        "source": 51,
+        "foil": 49,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.457000255584717,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.457000255584717,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 10.510424613952637,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.296053886413574,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1027,
+        "target_is_az": false,
+        "source": 22,
+        "foil": 21,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 2.3691859245300293,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.3691859245300293,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.670653820037842,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.356405735015869,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 236,
+        "target_is_az": false,
+        "source": 20,
+        "foil": 19,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 4.506015777587891,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.506015777587891,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.03851842880249,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.729778289794922,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 408,
+        "target_is_az": false,
+        "source": 28,
+        "foil": 27,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.826265811920166,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.826265811920166,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.24476146697998,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 13.454782485961914,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1031,
+        "target_is_az": false,
+        "source": 8,
+        "foil": 7,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.437643527984619,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.437643527984619,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 11.254695892333984,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.16885232925415,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2254,
+        "target_is_az": false,
+        "source": 41,
+        "foil": 44,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.7993969917297363,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.7993969917297363,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.062887191772461,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 11.281230926513672,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3128,
+        "target_is_az": false,
+        "source": 14,
+        "foil": 13,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.7837154865264893,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.7837154865264893,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.558685779571533,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.1455206871032715,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2606,
+        "target_is_az": false,
+        "source": 44,
+        "foil": 43,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.260194778442383,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.260194778442383,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.7380805015563965,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.115543365478516,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1373,
+        "target_is_az": false,
+        "source": 29,
+        "foil": 28,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 4.002422332763672,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.002422332763672,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.277356147766113,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.1088666915893555,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2815,
+        "target_is_az": false,
+        "source": 27,
+        "foil": 26,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.8262014389038086,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.8262014389038086,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 11.037702560424805,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 9.139395713806152,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3338,
+        "target_is_az": false,
+        "source": 28,
+        "foil": 27,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.4454569816589355,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.4454569816589355,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.043366432189941,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.4407548904418945,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 295,
+        "target_is_az": false,
+        "source": 17,
+        "foil": 16,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.502856254577637,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.502856254577637,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.557368278503418,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 10.318641662597656,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4440,
+        "target_is_az": false,
+        "source": 10,
+        "foil": 9,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 2.801755428314209,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.801755428314209,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.832736015319824,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.0303473472595215,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2281,
+        "target_is_az": false,
+        "source": 8,
+        "foil": 6,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 1.703898310661316,
+            "first": true,
+            "exact": false
+          },
+          "live": {
+            "nll": 1.703898310661316,
+            "first": true,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.223201751708984,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 10.979660987854004,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3534,
+        "target_is_az": false,
+        "source": 18,
+        "foil": 17,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 5.035745620727539,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 5.035745620727539,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 10.80681037902832,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 12.80504035949707,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1331,
+        "target_is_az": true,
+        "source": 7,
+        "foil": 6,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 2.4476118087768555,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.4476118087768555,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 0.0006310140597634017,
+            "first": true,
+            "exact": false
+          },
+          "foil": {
+            "nll": 0.1408962607383728,
+            "first": true,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4623,
+        "target_is_az": false,
+        "source": 20,
+        "foil": 18,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.460334777832031,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.460334777832031,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.457282543182373,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 11.5103759765625,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 569,
+        "target_is_az": false,
+        "source": 35,
+        "foil": 34,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 5.849627494812012,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 5.849627494812012,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 20.53131866455078,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 14.330592155456543,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 366,
+        "target_is_az": false,
+        "source": 18,
+        "foil": 17,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.258316993713379,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.258316993713379,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.77110481262207,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 6.968294143676758,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4587,
+        "target_is_az": false,
+        "source": 17,
+        "foil": 16,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.507484436035156,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.507484436035156,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.87165641784668,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.705843925476074,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 669,
+        "target_is_az": true,
+        "source": 13,
+        "foil": 12,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 2.4590165615081787,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.4590165615081787,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 0.003104511881247163,
+            "first": true,
+            "exact": false
+          },
+          "foil": {
+            "nll": 0.027120346203446388,
+            "first": true,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3868,
+        "target_is_az": false,
+        "source": 38,
+        "foil": 37,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 2.3691678047180176,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.3691678047180176,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 9.499223709106445,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 5.54787540435791,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1572,
+        "target_is_az": false,
+        "source": 48,
+        "foil": 46,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.027864456176758,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.027864456176758,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 7.421056270599365,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 9.778057098388672,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4931,
+        "target_is_az": false,
+        "source": 25,
+        "foil": 24,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.441573143005371,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.441573143005371,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.406750679016113,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 7.8639116287231445,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4496,
+        "target_is_az": false,
+        "source": 42,
+        "foil": 41,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.6944446563720703,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.6944446563720703,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.802824974060059,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.1498384475708,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2233,
+        "target_is_az": false,
+        "source": 7,
+        "foil": 5,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 4.059539318084717,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.059539318084717,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 8.695027351379395,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 8.076815605163574,
+            "first": false,
+            "exact": false
+          }
+        }
+      }
+    ]
+  },
+  "prose_native": {
+    "scores": {
+      "off": {
+        "nll": 3.4753111752413086,
+        "first": 0.05084745762711865,
+        "exact": 0
+      },
+      "live": {
+        "nll": 3.568792690665035,
+        "first": 0.05084745762711865,
+        "exact": 0
+      },
+      "source": {
+        "nll": 3.547145501031714,
+        "first": 0.0423728813559322,
+        "exact": 0
+      },
+      "foil": {
+        "nll": 3.5454267243207513,
+        "first": 0.059322033898305086,
+        "exact": 0
+      }
+    },
+    "paired": {
+      "off": {
+        "gain_nats": -0.07183432579040527,
+        "ci95": [
+          -0.1719797102071471,
+          0.01974946361477092
+        ]
+      },
+      "foil": {
+        "gain_nats": -0.001718776710962845,
+        "ci95": [
+          -0.02846319897700164,
+          0.023419026601112496
+        ]
+      }
+    },
+    "source_wins": false,
+    "items": [
+      {
+        "id": 685,
+        "target_is_az": false,
+        "source": 5,
+        "foil": 4,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.468177795410156,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.629249572753906,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.731584072113037,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.829465866088867,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3106,
+        "target_is_az": false,
+        "source": 4,
+        "foil": 6,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.264476776123047,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.0713114738464355,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.2715439796447754,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.285325765609741,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 5097,
+        "target_is_az": false,
+        "source": 35,
+        "foil": 34,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 2.8376095294952393,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.9951438903808594,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.2644989490509033,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.269641399383545,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4618,
+        "target_is_az": false,
+        "source": 15,
+        "foil": 14,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.7230231761932373,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.088067054748535,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.9912078380584717,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.7797343730926514,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 5119,
+        "target_is_az": false,
+        "source": 32,
+        "foil": 31,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 2.381169319152832,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.2096757888793945,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.038221597671509,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 1.9700008630752563,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2422,
+        "target_is_az": false,
+        "source": 24,
+        "foil": 23,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.2572126388549805,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.150315284729004,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.2642621994018555,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.175939559936523,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4014,
+        "target_is_az": false,
+        "source": 46,
+        "foil": 45,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.2610373497009277,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.121984004974365,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.270451545715332,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.214776992797852,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4879,
+        "target_is_az": false,
+        "source": 32,
+        "foil": 29,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 1.715696930885315,
+            "first": true,
+            "exact": false
+          },
+          "live": {
+            "nll": 1.8877273797988892,
+            "first": true,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.4961986541748047,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 1.9032717943191528,
+            "first": true,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 984,
+        "target_is_az": false,
+        "source": 45,
+        "foil": 43,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.2660622596740723,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.9861884117126465,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.2329139709472656,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.0644690990448,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1846,
+        "target_is_az": false,
+        "source": 30,
+        "foil": 29,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.2606582641601562,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.142939567565918,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.139188289642334,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.241632461547852,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2960,
+        "target_is_az": false,
+        "source": 6,
+        "foil": 5,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.463504314422607,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.6305766105651855,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.835737705230713,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.820160388946533,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3751,
+        "target_is_az": false,
+        "source": 12,
+        "foil": 11,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.5011467933654785,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.105620384216309,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.87851619720459,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.95089054107666,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4864,
+        "target_is_az": false,
+        "source": 12,
+        "foil": 11,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.459019660949707,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.615506649017334,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.7313432693481445,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.823871612548828,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2938,
+        "target_is_az": false,
+        "source": 14,
+        "foil": 13,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.847569227218628,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.19334602355957,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.944343090057373,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.9622371196746826,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4563,
+        "target_is_az": false,
+        "source": 41,
+        "foil": 40,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.43803071975708,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.0672240257263184,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.938131332397461,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.998631477355957,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 352,
+        "target_is_az": false,
+        "source": 38,
+        "foil": 37,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.68857479095459,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.7570481300354004,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.233946323394775,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.9664130210876465,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4854,
+        "target_is_az": false,
+        "source": 22,
+        "foil": 24,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 1.7044293880462646,
+            "first": true,
+            "exact": false
+          },
+          "live": {
+            "nll": 1.9718748331069946,
+            "first": true,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.051635980606079,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.3445658683776855,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 925,
+        "target_is_az": true,
+        "source": 21,
+        "foil": 23,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 7.391813278198242,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 9.36519718170166,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 10.154545783996582,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 10.633990287780762,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1416,
+        "target_is_az": false,
+        "source": 30,
+        "foil": 29,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 1.7054259777069092,
+            "first": true,
+            "exact": false
+          },
+          "live": {
+            "nll": 1.9231847524642944,
+            "first": true,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.1592020988464355,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.358292579650879,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1086,
+        "target_is_az": false,
+        "source": 44,
+        "foil": 43,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.725773811340332,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.058783054351807,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.794192314147949,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.8226633071899414,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 133,
+        "target_is_az": true,
+        "source": 26,
+        "foil": 24,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 2.453979015350342,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.1582865715026855,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.1234898567199707,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 1.8468825817108154,
+            "first": true,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2471,
+        "target_is_az": false,
+        "source": 28,
+        "foil": 27,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.8444409370422363,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.8683786392211914,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.9043707847595215,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.9883170127868652,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 933,
+        "target_is_az": false,
+        "source": 43,
+        "foil": 42,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 2.36912202835083,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.2175772190093994,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.0737662315368652,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.0450611114501953,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4834,
+        "target_is_az": false,
+        "source": 11,
+        "foil": 10,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.4383487701416016,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.0725860595703125,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.9924674034118652,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.99896502494812,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 5142,
+        "target_is_az": false,
+        "source": 5,
+        "foil": 4,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.4380300045013428,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.070434093475342,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.914048671722412,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.001126766204834,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3032,
+        "target_is_az": false,
+        "source": 5,
+        "foil": 4,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 4.4581451416015625,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.626659393310547,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.675004005432129,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.822299957275391,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2156,
+        "target_is_az": false,
+        "source": 21,
+        "foil": 20,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 4.457219123840332,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.629993438720703,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.68910026550293,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.692507266998291,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4206,
+        "target_is_az": false,
+        "source": 50,
+        "foil": 49,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.471787929534912,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.653998851776123,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.821005344390869,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.749204635620117,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3030,
+        "target_is_az": false,
+        "source": 47,
+        "foil": 46,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 4.5027923583984375,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.09332799911499,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.9540517330169678,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.9448790550231934,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1065,
+        "target_is_az": false,
+        "source": 20,
+        "foil": 19,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.437716484069824,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.063554286956787,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.0480103492736816,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.9023900032043457,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 5,
+        "target_is_az": false,
+        "source": 28,
+        "foil": 26,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 2.8326191902160645,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.994480609893799,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.365046262741089,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.255556344985962,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1693,
+        "target_is_az": false,
+        "source": 27,
+        "foil": 26,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.4453322887420654,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.644298553466797,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.283855438232422,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.3970069885253906,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 497,
+        "target_is_az": false,
+        "source": 20,
+        "foil": 22,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 1.7038589715957642,
+            "first": true,
+            "exact": false
+          },
+          "live": {
+            "nll": 1.9993470907211304,
+            "first": true,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.516510486602783,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.406216859817505,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 65,
+        "target_is_az": false,
+        "source": 29,
+        "foil": 26,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.4384922981262207,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.673891544342041,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.284189224243164,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.2925376892089844,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3022,
+        "target_is_az": false,
+        "source": 34,
+        "foil": 33,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 2.562392234802246,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.4967103004455566,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.7365808486938477,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.707091808319092,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 291,
+        "target_is_az": false,
+        "source": 23,
+        "foil": 22,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.2597038745880127,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.138866424560547,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.117990493774414,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.066710948944092,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1977,
+        "target_is_az": true,
+        "source": 6,
+        "foil": 8,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 2.4282970428466797,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.0741562843322754,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 1.8842438459396362,
+            "first": true,
+            "exact": false
+          },
+          "foil": {
+            "nll": 1.8234941959381104,
+            "first": true,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 312,
+        "target_is_az": false,
+        "source": 19,
+        "foil": 18,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.442410469055176,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.713761329650879,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.327214002609253,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.399388313293457,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1906,
+        "target_is_az": false,
+        "source": 6,
+        "foil": 5,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.2583203315734863,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.107968807220459,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.258607864379883,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.137083053588867,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2629,
+        "target_is_az": false,
+        "source": 34,
+        "foil": 33,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.4616856575012207,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.681549072265625,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.4135549068450928,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.5111284255981445,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1948,
+        "target_is_az": false,
+        "source": 21,
+        "foil": 19,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 4.0116777420043945,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.167609214782715,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.073765277862549,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.030694484710693,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4349,
+        "target_is_az": false,
+        "source": 6,
+        "foil": 5,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.4461169242858887,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.6861658096313477,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.3017160892486572,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.275099277496338,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2794,
+        "target_is_az": false,
+        "source": 37,
+        "foil": 36,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.260742664337158,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.110662460327148,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.249418258666992,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.241159439086914,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1432,
+        "target_is_az": false,
+        "source": 33,
+        "foil": 32,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.4328393936157227,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.061006546020508,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.987795829772949,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.988581657409668,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 249,
+        "target_is_az": false,
+        "source": 22,
+        "foil": 21,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.437649965286255,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.0602030754089355,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.995751142501831,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.9962165355682373,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4342,
+        "target_is_az": false,
+        "source": 32,
+        "foil": 31,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 2.8409078121185303,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.013742446899414,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.3202526569366455,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.2706151008605957,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2131,
+        "target_is_az": false,
+        "source": 21,
+        "foil": 20,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.8336968421936035,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.8368277549743652,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.8966856002807617,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.8962206840515137,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1333,
+        "target_is_az": false,
+        "source": 18,
+        "foil": 16,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.44114351272583,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.6336188316345215,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.311962842941284,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.3365163803100586,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4951,
+        "target_is_az": false,
+        "source": 45,
+        "foil": 44,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.691060781478882,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.7410874366760254,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.254071235656738,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.281139373779297,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3954,
+        "target_is_az": false,
+        "source": 25,
+        "foil": 24,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.076828956604004,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.949418544769287,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.076902389526367,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.033019065856934,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2449,
+        "target_is_az": false,
+        "source": 22,
+        "foil": 21,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 1.7067822217941284,
+            "first": true,
+            "exact": false
+          },
+          "live": {
+            "nll": 1.9361791610717773,
+            "first": true,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.3427135944366455,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.1828715801239014,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 682,
+        "target_is_az": false,
+        "source": 21,
+        "foil": 20,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.442340850830078,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.686694383621216,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.278010845184326,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.386850595474243,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 5086,
+        "target_is_az": false,
+        "source": 11,
+        "foil": 10,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 2.369135618209839,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.193422794342041,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 1.9637596607208252,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.00616455078125,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3564,
+        "target_is_az": false,
+        "source": 46,
+        "foil": 45,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.2644355297088623,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.980342149734497,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.272691011428833,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.2175655364990234,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 723,
+        "target_is_az": false,
+        "source": 30,
+        "foil": 29,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.4456405639648438,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.630610704421997,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.2787787914276123,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.2988150119781494,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3585,
+        "target_is_az": false,
+        "source": 40,
+        "foil": 39,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.2541799545288086,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.069040298461914,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.1039276123046875,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.086055278778076,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 947,
+        "target_is_az": false,
+        "source": 7,
+        "foil": 6,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 2.369222640991211,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.1899750232696533,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 1.9767764806747437,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 1.9511572122573853,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 248,
+        "target_is_az": false,
+        "source": 14,
+        "foil": 13,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.265781879425049,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.093543529510498,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.2714385986328125,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.113343715667725,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1548,
+        "target_is_az": false,
+        "source": 31,
+        "foil": 29,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 2.3691210746765137,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.1953816413879395,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 1.9520061016082764,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 1.940671682357788,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1830,
+        "target_is_az": false,
+        "source": 33,
+        "foil": 32,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 4.028883934020996,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.620870590209961,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.347385883331299,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.5019731521606445,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3370,
+        "target_is_az": false,
+        "source": 30,
+        "foil": 29,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 2.610950231552124,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.691338062286377,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.587113380432129,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.456613540649414,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1697,
+        "target_is_az": false,
+        "source": 26,
+        "foil": 25,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 2.831117630004883,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.989960193634033,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.2558045387268066,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.187960147857666,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2593,
+        "target_is_az": false,
+        "source": 29,
+        "foil": 28,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.4456915855407715,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.562774896621704,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.541804313659668,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.2882888317108154,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4420,
+        "target_is_az": true,
+        "source": 14,
+        "foil": 13,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 2.458073616027832,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.12943172454834,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 1.8569397926330566,
+            "first": true,
+            "exact": false
+          },
+          "foil": {
+            "nll": 1.852463722229004,
+            "first": true,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4680,
+        "target_is_az": false,
+        "source": 46,
+        "foil": 45,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.044647693634033,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.8988382816314697,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.048821926116943,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.512856483459473,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2408,
+        "target_is_az": false,
+        "source": 47,
+        "foil": 49,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.2758493423461914,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.120831489562988,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.282602787017822,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.140200614929199,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3357,
+        "target_is_az": false,
+        "source": 52,
+        "foil": 51,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.438170909881592,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.0585150718688965,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.0491535663604736,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.036971092224121,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1264,
+        "target_is_az": false,
+        "source": 7,
+        "foil": 6,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.5012617111206055,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.115697383880615,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.863161563873291,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.8786563873291016,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2552,
+        "target_is_az": false,
+        "source": 20,
+        "foil": 19,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 5.866521835327148,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 5.91135311126709,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.5026326179504395,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 5.524521827697754,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4376,
+        "target_is_az": false,
+        "source": 24,
+        "foil": 22,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.7311389446258545,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.031491279602051,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.9657440185546875,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.000144958496094,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1624,
+        "target_is_az": false,
+        "source": 6,
+        "foil": 5,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 2.620403528213501,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.6890835762023926,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.6880593299865723,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.5574069023132324,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2512,
+        "target_is_az": false,
+        "source": 16,
+        "foil": 14,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.4612765312194824,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.5759525299072266,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.340050220489502,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.3233895301818848,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3928,
+        "target_is_az": false,
+        "source": 22,
+        "foil": 20,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.822826862335205,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.811966896057129,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.654184579849243,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.6599581241607666,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 444,
+        "target_is_az": false,
+        "source": 7,
+        "foil": 5,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.257260799407959,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.101231098175049,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.155773639678955,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.110015869140625,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1538,
+        "target_is_az": false,
+        "source": 22,
+        "foil": 21,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.504040241241455,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.072908401489258,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.9308853149414062,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.9613232612609863,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1461,
+        "target_is_az": false,
+        "source": 24,
+        "foil": 23,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.43196439743042,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.0618176460266113,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.8977794647216797,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.88861083984375,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3783,
+        "target_is_az": false,
+        "source": 14,
+        "foil": 12,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.2762410640716553,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.138286113739014,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.279685974121094,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.1534624099731445,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2467,
+        "target_is_az": false,
+        "source": 9,
+        "foil": 8,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.8230996131896973,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.7992100715637207,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.6484456062316895,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.6304714679718018,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4323,
+        "target_is_az": false,
+        "source": 16,
+        "foil": 15,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.4375996589660645,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.0686893463134766,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.9150376319885254,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.996053695678711,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2823,
+        "target_is_az": false,
+        "source": 46,
+        "foil": 45,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.4404401779174805,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.597055435180664,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.281942367553711,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.421335458755493,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4099,
+        "target_is_az": false,
+        "source": 46,
+        "foil": 45,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.7532713413238525,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.048126220703125,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.003145217895508,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.038248062133789,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4492,
+        "target_is_az": false,
+        "source": 35,
+        "foil": 34,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.8440206050872803,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.8659353256225586,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.9136948585510254,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.9807658195495605,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2273,
+        "target_is_az": false,
+        "source": 28,
+        "foil": 27,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.026788711547852,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.9074461460113525,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.0380859375,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.912099838256836,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4491,
+        "target_is_az": false,
+        "source": 37,
+        "foil": 36,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.2717292308807373,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.9872288703918457,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.2500903606414795,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.23506498336792,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1751,
+        "target_is_az": false,
+        "source": 50,
+        "foil": 49,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.8263864517211914,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.812325954437256,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.6493589878082275,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.6324148178100586,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4291,
+        "target_is_az": false,
+        "source": 25,
+        "foil": 24,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.460737943649292,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.649900197982788,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.4223649501800537,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.331634998321533,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2101,
+        "target_is_az": false,
+        "source": 18,
+        "foil": 17,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.030921459197998,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.9376163482666016,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.0382184982299805,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.420952320098877,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2298,
+        "target_is_az": false,
+        "source": 42,
+        "foil": 40,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.443380832672119,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.6586341857910156,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.2796707153320312,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.4112601280212402,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1088,
+        "target_is_az": false,
+        "source": 41,
+        "foil": 40,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.4373373985290527,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.0626280307769775,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.0467214584350586,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.017571449279785,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3835,
+        "target_is_az": true,
+        "source": 26,
+        "foil": 25,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 2.45806884765625,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.2512667179107666,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 1.8944196701049805,
+            "first": true,
+            "exact": false
+          },
+          "foil": {
+            "nll": 1.8491679430007935,
+            "first": true,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 203,
+        "target_is_az": false,
+        "source": 8,
+        "foil": 7,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.257718801498413,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.119570732116699,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.228719711303711,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.096611976623535,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1063,
+        "target_is_az": false,
+        "source": 12,
+        "foil": 11,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 2.611175775527954,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.6855762004852295,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.505934715270996,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.4413726329803467,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1228,
+        "target_is_az": false,
+        "source": 51,
+        "foil": 49,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.457147121429443,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.629701614379883,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.826094627380371,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.831416130065918,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1027,
+        "target_is_az": false,
+        "source": 22,
+        "foil": 21,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 2.3692147731781006,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.197443962097168,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 1.9404553174972534,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 1.9518941640853882,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 236,
+        "target_is_az": false,
+        "source": 20,
+        "foil": 19,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 4.506127834320068,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.109216690063477,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.959465742111206,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.9769225120544434,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 408,
+        "target_is_az": false,
+        "source": 28,
+        "foil": 27,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.826378583908081,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.7691993713378906,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.666647434234619,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.630326747894287,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1031,
+        "target_is_az": false,
+        "source": 8,
+        "foil": 7,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.437605619430542,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.0571999549865723,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.9064278602600098,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.950287342071533,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2254,
+        "target_is_az": false,
+        "source": 41,
+        "foil": 44,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.798708915710449,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.798567771911621,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.6484501361846924,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.4742469787597656,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3128,
+        "target_is_az": false,
+        "source": 14,
+        "foil": 13,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.784785747528076,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.863471508026123,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.914428472518921,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.048078536987305,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2606,
+        "target_is_az": false,
+        "source": 44,
+        "foil": 43,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.260313034057617,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.121162414550781,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.220606327056885,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.126147270202637,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1373,
+        "target_is_az": false,
+        "source": 29,
+        "foil": 28,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 4.001898765563965,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.150013446807861,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.9011993408203125,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.9028127193450928,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2815,
+        "target_is_az": false,
+        "source": 27,
+        "foil": 26,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.8262553215026855,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.7598304748535156,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.468203544616699,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.471200942993164,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3338,
+        "target_is_az": false,
+        "source": 28,
+        "foil": 27,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 3.445371150970459,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.684264659881592,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.2883987426757812,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.387747287750244,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 295,
+        "target_is_az": false,
+        "source": 17,
+        "foil": 16,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 4.50286865234375,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.109601020812988,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.8682961463928223,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.899472713470459,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4440,
+        "target_is_az": false,
+        "source": 10,
+        "foil": 9,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 2.80171537399292,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.253981113433838,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.9594268798828125,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.6378703117370605,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2281,
+        "target_is_az": false,
+        "source": 8,
+        "foil": 6,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 1.7038662433624268,
+            "first": true,
+            "exact": false
+          },
+          "live": {
+            "nll": 1.7940983772277832,
+            "first": true,
+            "exact": false
+          },
+          "source": {
+            "nll": 2.51882266998291,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 2.4114761352539062,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3534,
+        "target_is_az": false,
+        "source": 18,
+        "foil": 17,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 5.035792350769043,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.00541877746582,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.2058186531066895,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.598105430603027,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1331,
+        "target_is_az": true,
+        "source": 7,
+        "foil": 6,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 2.447492837905884,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.1327853202819824,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 1.8618910312652588,
+            "first": true,
+            "exact": false
+          },
+          "foil": {
+            "nll": 1.9136896133422852,
+            "first": true,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4623,
+        "target_is_az": false,
+        "source": 20,
+        "foil": 18,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.460368633270264,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.63084602355957,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.732882976531982,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.830713272094727,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 569,
+        "target_is_az": false,
+        "source": 35,
+        "foil": 34,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 5.8492608070373535,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 5.949288845062256,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 5.498819828033447,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 5.509496688842773,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 366,
+        "target_is_az": false,
+        "source": 18,
+        "foil": 17,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 3.258333206176758,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.116654872894287,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.262651443481445,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.135961055755615,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4587,
+        "target_is_az": false,
+        "source": 17,
+        "foil": 16,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.507696151733398,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 4.104654788970947,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.9269461631774902,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.9086737632751465,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 669,
+        "target_is_az": true,
+        "source": 13,
+        "foil": 12,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 2.4589719772338867,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.179460048675537,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 1.9129807949066162,
+            "first": true,
+            "exact": false
+          },
+          "foil": {
+            "nll": 1.8525633811950684,
+            "first": true,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 3868,
+        "target_is_az": false,
+        "source": 38,
+        "foil": 37,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 2.3691458702087402,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 2.2228875160217285,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 1.9457433223724365,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 1.9771748781204224,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 1572,
+        "target_is_az": false,
+        "source": 48,
+        "foil": 46,
+        "offset": 1,
+        "modes": {
+          "off": {
+            "nll": 4.027837753295898,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.90084171295166,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.288568019866943,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.47340202331543,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4931,
+        "target_is_az": false,
+        "source": 25,
+        "foil": 24,
+        "offset": 2,
+        "modes": {
+          "off": {
+            "nll": 3.4415230751037598,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.6501009464263916,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.2831554412841797,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 3.3919105529785156,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 4496,
+        "target_is_az": false,
+        "source": 42,
+        "foil": 41,
+        "offset": 3,
+        "modes": {
+          "off": {
+            "nll": 3.6945037841796875,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.7791428565979004,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 3.989570140838623,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.243869304656982,
+            "first": false,
+            "exact": false
+          }
+        }
+      },
+      {
+        "id": 2233,
+        "target_is_az": false,
+        "source": 7,
+        "foil": 5,
+        "offset": 0,
+        "modes": {
+          "off": {
+            "nll": 4.060126304626465,
+            "first": false,
+            "exact": false
+          },
+          "live": {
+            "nll": 3.9278228282928467,
+            "first": false,
+            "exact": false
+          },
+          "source": {
+            "nll": 4.49058723449707,
+            "first": false,
+            "exact": false
+          },
+          "foil": {
+            "nll": 4.438470840454102,
+            "first": false,
+            "exact": false
+          }
+        }
+      }
+    ]
+  },
+  "smoke": false
+}
