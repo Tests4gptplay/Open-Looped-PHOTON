@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Opt-in visible-prefix natural continuation
+
+- A naturally observed word prefix addresses two latent slots. A conservative probability mix clears the held correct/wrong/survey gate; the more aggressive mode does not. [Tested checkpoint, opt-in command and limitations](docs/NATURAL_PREFIX_ADDRESS.md). No default change.
+
 ## 2026-12-10 — Natural write held fixed: routing and utility gate
 
 - Replayed and froze the previous readouts. Recalibrating the old gate turns off all contributions; utility gating is rarely useful and the reranker fails to improve held source selection. [Analysis, calibration and raw controls](docs/NATURAL_ROUTING_GUARD.md). Default unchanged.

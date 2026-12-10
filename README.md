@@ -78,6 +78,8 @@ A separately trained Top-2 index reached 100% on held-out synthetic record rearr
 
 A matched width experiment compares 15,872- and 80,480-parameter full-alphabet Top-2 readers on the same frozen 43,001-parameter base. [Results and reproducible experimental models](docs/TOP2_WIDTH.md). The default remains unchanged.
 
+A [tested opt-in natural-prefix predictor](docs/NATURAL_PREFIX_ADDRESS.md) uses a visible unfinished word prefix to address two historical slots. It improves the qualifying cases without changing default generation; it is not general semantic retrieval.
+
 ## License
 
 The original code and from-scratch checkpoints distributed in this repository are licensed under [Apache-2.0](LICENSE). Open Looped-PHOTON is an independent research project, not a Qwen release, and these checkpoints contain no Qwen weights. Third-party dependencies, referenced papers, and training texts are not licensed by this repository; their own terms apply.
