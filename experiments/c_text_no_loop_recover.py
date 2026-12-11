@@ -140,7 +140,12 @@ def pilot(w):
 def write_pilot_seal(w, p):
     import torch
     d = torch.load(p, weights_only=True, mmap=True, map_location="cpu")
-    if d["step"] != 20 or d["report"] != read(w/"r0-pilot.json"):
+    # Checkpoint stores numeric held-book keys; JSON represents them as strings.
+    embedded = json.loads(json.dumps(d["report"]))
+    report = read(w/"r0-pilot.json")
+    # This one measurement is collected after the checkpoint is written.
+    report.pop("peak_rss_kib_after_optional_save", None)
+    if d["step"] != 20 or embedded != report:
         raise ValueError("pilot report and checkpoint disagree")
     seal = w/"pilot-replay-verified.json"
     write(seal, dict(step=20, checkpoint_sha256=sha(p), trace_exact=True, held_exact=True))
