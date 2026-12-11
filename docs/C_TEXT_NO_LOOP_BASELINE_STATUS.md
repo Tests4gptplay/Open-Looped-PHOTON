@@ -38,7 +38,21 @@ prepared budget, not a claim that those updates have been trained.
 | 1,536-update checkpoint | 195,072 scored expansion tokens; four-book held NLL **6.7279** and PPL ratio **23.99×** vs Qwen | Runner checksum and reopen passed. SHA-256 `662502d6f88cb7bc52645a9e417d6c7f2c41e84177288e279406122ea5ff6c97`; workspace only. |
 | 2,048-update checkpoint | 260,096 scored expansion tokens; four-book held NLL **6.5852** and PPL ratio **20.80×** vs Qwen | Runner checksum and reopen passed. SHA-256 `2953bdb5b8dac69c3f362e2570d60539d8262f7e8b7ae719f8c1ca49d624cd76`; workspace only. |
 
-### Workspace availability update
+### Latest verified recovery state (2026-12-11 01:26 UTC)
+
+A later reset returned the workspace to sealed update 176 again. Training
+restarted and the new recovery entry point independently verified the live
+update-208 checkpoint (SHA-256
+`b43a6ebf4bc90a60835526b3f4cfc93ee310a5b9b7c550d47f284629a4e8d587`),
+including the optimizer cursor, at 01:26 UTC. Its most recent evaluation is
+update 192, NLL 7.6242. Update 2,048 and the Qwen figures below are real
+historical evaluations, not restorable weights currently on this workspace.
+
+The [recovery procedure and frozen training settings](C_TEXT_0P6B_WORKSPACE_RECOVERY.md)
+are enough to rerun the baseline against its published checks. No weights are
+uploaded; full resets require replay, not instant restore.
+
+### Earlier workspace availability notes
 
 A later workspace attachment returned the older sealed update-176 checkpoint,
 not the previously verified update-1,024 or update-1,040 restorable files.
