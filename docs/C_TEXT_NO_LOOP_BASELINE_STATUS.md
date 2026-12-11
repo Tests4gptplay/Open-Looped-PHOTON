@@ -36,6 +36,7 @@ training windows, source hashes, and all holdouts are identical. It is a
 prepared budget, not a claim that those updates have been trained.
 
 | 1,536-update checkpoint | 195,072 scored expansion tokens; four-book held NLL **6.7279** and PPL ratio **23.99×** vs Qwen | Runner checksum and reopen passed. SHA-256 `662502d6f88cb7bc52645a9e417d6c7f2c41e84177288e279406122ea5ff6c97`; workspace only. |
+| 2,048-update checkpoint | 260,096 scored expansion tokens; four-book held NLL **6.5852** and PPL ratio **20.80×** vs Qwen | Runner checksum and reopen passed. SHA-256 `2953bdb5b8dac69c3f362e2570d60539d8262f7e8b7ae719f8c1ca49d624cd76`; workspace only. |
 
 ### Workspace availability update
 
@@ -70,6 +71,11 @@ on the same 64 windows lowered the Text C NLL by 0.2377 and the PPL ratio
 from 30.43× to 23.99×. All four books still exceed the readiness threshold.
 The original Qwen window scores were reused only after verifying the complete
 append-only manifest relationship and exact holdout identity.
+
+The [update-2,048 follow-up](../results/c-text-corpus-scale/qwen3-0p6b-base-vs-r0-update2048.json)
+further lowered NLL to 6.5852 (Qwen still 3.5501). The PPL ratio is 20.80×,
+with zero of four books meeting the per-book threshold. Training exposures
+remain very different; this is not evidence of architectural inferiority.
 
 Manifest reproduction: run `experiments/c_text_corpus_scale.py freeze` with
 the frozen source records and `--steps 1024` (the default 16 windows per book).
