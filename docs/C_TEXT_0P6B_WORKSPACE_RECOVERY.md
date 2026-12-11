@@ -1,13 +1,72 @@
-# 0.6B no-Loop training: workspace interruption and replay
+# Restore the no-Loop 0.6B CPU baseline
 
-## What was observed
+The baseline is **rebuildable from source and frozen inputs**, not backed up as
+weights. Use the [rolling baseline](C_TEXT_NO_LOOP_BASELINE_STATUS.md) to
+distinguish measured historical milestones from the last weights seen on disk.
+A matching checkpoint can resume directly. After complete loss of the work
+directory, recovery means replaying training from the seeded pilot, not
+downloading the original weights. Rebuilt checkpoints may have different file
+hashes despite identical training and evaluation values.
 
-- The original CPU experiment reported all 256 updates per arm and its raw metrics are in [the expanded-corpus report](C_TEXT_CORPUS_SCALE_RESULTS.md).
-- The subsequent no-Loop 1,024-update run was observed through update 384 (48,768 scored tokens). Its four held-book mean loss was 7.3902 nats/token and the local checkpoint was written and integrity-checked. There is no surviving public raw log or checkpoint for that milestone; this is an operational observation, not a new reproducible benchmark result.
-- After a cloud workspace restart on 2026-12-10 (UTC), the training directory, local checkpoints and temporary dependencies were absent. The repository and published result JSON remained available. No separate 0.6B checkpoint has been verified restorable; do not claim the previous cursor resumed. An older small-model backup is not compatible with the 0.6B geometry.
+## Rebuild after a complete reset
 
-## Recovery
+From the repository root, on Linux with Python 3.12, a compatible CPU and enough
+space for the old and new model checkpoints during replacement:
 
-Rebuild the no-Loop step-20 pilot from the frozen source bytes, original seed and official pinned tokenizer, then require exact replay of all saved input hashes, training losses, gradient norms and held scores before starting the expanded corpus again. Subsequent runs must record actual cursor, weights, optimizer and RNG state. Staged evaluation with Qwen3-0.6B-Base remains the first stage; neither a systems smoke test nor earlier raw loss from a different benchmark proves parity. Do not start Loop before the no-Loop gate and independent confirmation.
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==2.10.0+cpu'
+python -m pip install 'tokenizers==0.22.1' 'numpy==2.5.5'
 
-Git holds source, manifests, reports and measured numbers, not checkpoints. A separate private, independently readable backup is still required to survive loss of the cloud workspace.
+W="$PWD/no-loop-local"
+python experiments/c_text_no_loop_recover.py prepare --workdir "$W"
+python experiments/c_text_no_loop_recover.py train --workdir "$W" --until 2048
+python experiments/c_text_no_loop_recover.py verify --workdir "$W"
+```
+
+Keep the work directory out of Git. Only one trainer should use it. The
+entry point downloads public source files if absent, rejects changed source
+bytes, freezes both manifests against the published SHA-256 values, and
+checks the rebuilt pilot against its published inputs, losses, gradient norms,
+and both held evaluations. The optimizer and RNG are carried forward in the
+checkpoint. Each batch of 16 updates publishes a checksum and recovery cursor.
+Use the same `train` command on a surviving work directory to resume from its
+verified cursor; a torn or mismatched checkpoint is rejected rather than silently
+counted. Preserve suspect files and use a fresh directory if no seal matches.
+The command makes no remote writes and does not upload or publish any weights.
+
+## Effective baseline configuration
+
+| Setting | Value |
+|---|---|
+| Model | Text C, 604,438,528 unique parameters, FP32 CPU, no Loop (0 refinements) |
+| Pilot | Seed 14017, 20 steps on frozen inputs; check [published raw pilot](../results/c-text-cpu-scale-pilot/r0.json) |
+| Expansion | Context 128, 127 scored tokens/update, one fixed window/update |
+| Optimizer | PyTorch Adafactor, learning rate 0.002; global grad clip 2.0 |
+| Runtime | PyTorch 2.10.0+cpu, tokenizers 0.22.1, 8 compute threads, deterministic algorithms |
+| Training ordering | Seed 488193. 6,144-update manifest appends to the exact 1,024 prefix. Change takes effect after update 1,024; model/optimizer/LR/holdouts unchanged. |
+| Holdout | Same fixed 64 windows across four books, 8,128 scored tokens, eval seed 827410 |
+| External reference | Qwen3-0.6B-Base revision `da87bfb608c14b7cf20ba1ce41287e8de496c0cd`, [verified fixed reference scores](../results/c-text-corpus-scale/qwen3-0p6b-base-64-windows.json) |
+| Gate | Overall PPL ratio ≤1.10 and at least 3/4 books ≤1.15, then independent validation. No Loop starts automatically. |
+
+At evaluation milestones, the runner verifies any available published held-book
+means before making a new same-window comparison. A CPU or library change that
+breaks exact replay must be logged as a different run; it is not silently treated
+as the same baseline. The holdout is not used for optimizer updates.
+
+## What recovery has actually verified
+
+- Running direct replay on the Dot CPU rebuilt the 20-step pilot exactly and
+  reproduced the four published held-book means at update 1,024 on a second run.
+  The first extended run went on to the independently reported update-2,048
+  comparison. The [latest evaluation data](C_TEXT_NO_LOOP_BASELINE_STATUS.md)
+  remain published across workspace resets.
+- After the most recent rollback, the available checkpoint was update 176. The
+  continuation was restarted from there.
+- The new entry point was checked on that live recovery: 22 source digests
+  passed, clean manifest output reproduced both expected hashes, the existing
+  rebuilt pilot reloaded and matched the published trace and both holdouts, and
+  the entry point verified the update-208 checkpoint digest, optimizer cursor
+  and evaluation cursor. A separate full training run via the new entry point
+  was not started alongside the active trainer.
