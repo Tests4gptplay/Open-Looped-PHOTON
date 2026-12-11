@@ -46,7 +46,12 @@ def run(a):
         ck=torch.load(a.resume,weights_only=True,map_location='cpu',mmap=True)
         assert ck['format']=='text-c-replay-resume-v1'
         r=ck['result']
-        assert r['cpu_threads']==a.threads
+        if r['cpu_threads'] != a.threads:
+            if not a.allow_thread_transition:
+                raise ValueError("CPU thread count changed without explicit permission")
+            r.setdefault('cpu_thread_transitions', []).append(dict(
+                after_update=len(r['trace']), previous=r['cpu_threads'], current=a.threads))
+            r['cpu_threads'] = a.threads
         if meta != r['manifest_sha256']:
             if a.previous_manifest is None:
                 raise ValueError("resume manifest changed without an explicit previous manifest")
@@ -165,6 +170,7 @@ if __name__=='__main__':
         p.add_argument('--'+name,type=Path)
     p.add_argument('--until',required=True,type=int)
     p.add_argument('--threads',default=8,type=int)
+    p.add_argument('--allow-thread-transition',action='store_true')
     a=p.parse_args()
     if bool(a.resume)==bool(a.pilot):
         p.error('specify exactly one of --pilot, --resume')

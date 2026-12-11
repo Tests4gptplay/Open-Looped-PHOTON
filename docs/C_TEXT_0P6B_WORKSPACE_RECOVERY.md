@@ -70,3 +70,26 @@ as the same baseline. The holdout is not used for optimizer updates.
   the entry point verified the update-208 checkpoint digest, optimizer cursor
   and evaluation cursor. A separate full training run via the new entry point
   was not started alongside the active trainer.
+
+## Explicit CPU thread change (2026-12-11)
+
+The reference replay still defaults to eight compute threads. To switch from an
+existing sealed checkpoint, choose six logical CPUs allowed by the current host:
+
+```sh
+taskset -c 0-5 python experiments/c_text_no_loop_recover.py train \
+  --workdir "$W" --until 6144 --threads 6 --allow-thread-transition
+```
+
+To reproduce the observed transition from an empty workspace, first rebuild
+through update 176 with the default eight threads. The transition does not
+change the model, optimizer, RNG or data order, and records both thread counts
+and the checkpoint boundary. Floating-point reductions may differ. Treat this
+as a separate numerical continuation; do not replace published eight-thread
+results with scores from this run.
+
+The live transition resumed at 176, scored the same held windows at 192 and
+sealed the new checkpoint. The first 16 steps had a 4.56 s active median, versus
+4.07 s for the preceding eight-thread block on different updates. That is not a
+controlled speed comparison. The held NLL means differed by up to 0.000028.
+No model weights were uploaded.

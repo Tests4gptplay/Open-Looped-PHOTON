@@ -181,7 +181,7 @@ def inspect(w):
         old = read(publish)
         matched = {b: r["mean_nll"] for b, r in value["by_book"].items()} == {
             b: r["student_nll"] for b, r in old["by_book"].items()}
-        if not matched:
+        if not matched and not any(t["after_update"] < last for t in result.get("cpu_thread_transitions", [])):
             raise ValueError("the checkpoint does not reproduce the published held-book means")
     return dict(**s, eval_update=last, held_nll=statistics.mean(
         b["mean_nll"] for b in value["by_book"].values()),
@@ -199,7 +199,7 @@ def compare(w, step, n, report):
         a["ppl_ratio"] <= 1.15 for a in val["by_book"].values()) >= 3
 
 
-def train(w, target):
+def train(w, target, threads, allow_thread_transition):
     import torch
     if str(torch.__version__) != "2.10.0+cpu":
         raise ValueError("use the pinned CPU torch version")
@@ -228,7 +228,8 @@ def train(w, target):
                     return
                 flags += ["--previous-manifest", checked_manifest(w, 1024)]
         execute("c_text_corpus_replay_resume.py", "--data", w/"data", "--manifest",
-                checked_manifest(w, n), "--until", step, "--save", p, "--out", report, *flags)
+                checked_manifest(w, n), "--until", step, "--save", p, "--out", report, "--threads", threads,
+                *(["--allow-thread-transition"] if allow_thread_transition else []), *flags)
         cursor = step
         if step in EVAL_STEPS:
             print(json.dumps(inspect(w)), flush=True)
@@ -242,12 +243,14 @@ def main():
     p.add_argument("mode", choices=("prepare", "verify", "train"))
     p.add_argument("--workdir", type=Path, required=True)
     p.add_argument("--until", type=int, default=2048)
+    p.add_argument("--threads", type=int, choices=(6, 8), default=8)
+    p.add_argument("--allow-thread-transition", action="store_true")
     a = p.parse_args()
     if a.until % 16 or not 16 <= a.until <= 6144:
         p.error("--until must be a multiple of 16 between 16 and 6144")
     w = a.workdir.resolve()
     w.mkdir(parents=True, exist_ok=True)
-    os.environ.update(OMP_NUM_THREADS="8", MKL_NUM_THREADS="8", MALLOC_ARENA_MAX="2",
+    os.environ.update(OMP_NUM_THREADS=str(a.threads), MKL_NUM_THREADS=str(a.threads), MALLOC_ARENA_MAX="2",
                       TOKENIZERS_PARALLELISM="false", PYTHONDONTWRITEBYTECODE="1")
     if a.mode == "verify":
         prepare_data(w, False)
@@ -260,7 +263,7 @@ def main():
         if a.mode == "prepare":
             setup(w)
         else:
-            train(w, a.until)
+            train(w, a.until, a.threads, a.allow_thread_transition)
 
 
 if __name__ == "__main__":
