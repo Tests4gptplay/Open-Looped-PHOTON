@@ -1,0 +1,86 @@
+{
+  "checkpoint_update": 208,
+  "checkpoint_sha256": "d73a443e591bb74e70f72ef0b16fe0d8a22b3baf527b155ac9c294383b582375",
+  "method": "greedy, up to 20 tokens, all prompts reported",
+  "samples": [
+    {
+      "prompt": "The letter arrived on a rainy morning. When Ada opened it,",
+      "ids": [
+        11,
+        198,
+        198,
+        11,
+        11,
+        11,
+        279,
+        198,
+        198,
+        11,
+        11,
+        11,
+        11,
+        198,
+        198,
+        11,
+        11,
+        11,
+        279,
+        198
+      ],
+      "continuation": ",\n\n,,, the\n\n,,,,\n\n,,, the\n"
+    },
+    {
+      "prompt": "A market opens in a small town every Saturday. The baker",
+      "ids": [
+        198,
+        198,
+        11,
+        11,
+        279,
+        11,
+        323,
+        11,
+        198,
+        279,
+        11,
+        11,
+        279,
+        279,
+        198,
+        11,
+        11,
+        11,
+        323,
+        198
+      ],
+      "continuation": "\n\n,, the, and,\n the,, the the\n,,, and\n"
+    },
+    {
+      "prompt": "Rain forms when water droplets in a cloud",
+      "ids": [
+        11,
+        323,
+        198,
+        11,
+        279,
+        198,
+        198,
+        11,
+        11,
+        323,
+        198,
+        198,
+        279,
+        11,
+        11,
+        279,
+        279,
+        198,
+        11,
+        11
+      ],
+      "continuation": ", and\n, the\n\n,, and\n\n the,, the the\n,,"
+    }
+  ],
+  "scope": "Early qualitative smoke test only; no external generation score, baseline claim, or prompting sweep. The prompts were fixed before running greedy decode. Every output is present, including malformed and repetitive text. Text C no-Loop, six CPU compute threads since update 176; sample inference used one CPU thread. The prototype's historical eight-thread checkpoint at update 2048 was not tested here."
+}
